@@ -1,0 +1,93 @@
+{
+  "name": "fibula",
+  "initial": 0,
+  "title": "Explore the fibula",
+  "hint": "Rotate to find the landmark. Use Knee or Ankle to zoom in.",
+  "height": 415,
+  "width": 185,
+  "smoothTags": false,
+  "tolerance": 3,
+  "header": "<header><div class=\"logo\">Landmark</div><span>Lower leg　/　Left fibula</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Medial</button><button>Lateral</button><button>Top</button><button>Bottom</button></nav><div class=\"detail\"><button id=\"knee\">Knee +</button><button id=\"ankle\">Ankle +</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b>Left fibula · 3D",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Left tibia FMA24478 and fibula FMA24481. Reoriented, smoothed and compressed. Meshes and previews share this license. Highlighted regions are approximate.",
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966
+  ],
+  "studyHint": "Select a landmark below or drag to rotate. Use Top and Bottom to see the joint surfaces.",
+  "labels": [
+    "Head of fibula",
+    "Apex of fibular head",
+    "Tibial articular facet of fibula",
+    "Neck of fibula",
+    "Fibular shaft",
+    "Interosseous border of fibula",
+    "Lateral malleolus",
+    "Talar facet of lateral malleolus"
+  ],
+  "anchor": [
+    [
+      33,
+      77,
+      -1
+    ],
+    [
+      31,
+      64,
+      -23
+    ],
+    [
+      17,
+      70,
+      -14
+    ],
+    [
+      27,
+      99,
+      -5
+    ],
+    [
+      28,
+      201,
+      -10
+    ],
+    [
+      14,
+      257,
+      -17
+    ],
+    [
+      23,
+      397,
+      -8
+    ],
+    [
+      8,
+      391,
+      -16
+    ]
+  ],
+  "side": [
+    0,
+    1,
+    2,
+    0,
+    0,
+    2,
+    0,
+    2
+  ],
+  "facts": [
+    "The expanded upper end of the fibula lies just below the outer knee. The biceps femoris tendon attaches here.",
+    "Also called the styloid process, this projection rises from the posterolateral part of the fibular head.",
+    "This upper, medial facet on the fibular head meets the tibia at the proximal tibiofibular joint.",
+    "The common fibular nerve winds around this narrow region below the head, where it lies close to the skin.",
+    "This slender central segment provides attachment for muscles of the leg, including the fibularis muscles.",
+    "This ridge faces the tibia and anchors the fibular side of the interosseous membrane.",
+    "This outer ankle prominence extends farther down than the medial malleolus. It forms the lateral wall of the ankle mortise.",
+    "The smooth inner face of the lateral malleolus meets the lateral surface of the talus."
+  ]
+}

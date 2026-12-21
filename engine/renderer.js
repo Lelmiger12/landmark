@@ -1,16 +1,32 @@
 // Model data uses fixed point coordinates (64 units per model unit).
 const { labels, facts, anchor, side, turns } = config;
-const pair = config.name === "both",
-  forearm = pair || config.name === "radius" || config.name === "ulna";
+const pair = config.name === "both" || config.name === "leg",
+  forearm =
+    config.name === "both" ||
+    config.name === "radius" ||
+    config.name === "ulna";
 let split = false;
 function offset(x) {
   return x > 0 ? 32 : -32;
 }
 function world(x) {
+  if (config.name === "tibia") return x + 10;
+  if (config.name === "fibula") return x - 23;
   return !forearm || (pair && !split) ? x : x - offset(x);
 }
-function spreadX(x) {
+function spreadX(x, vertex) {
+  if (config.name === "leg")
+    return split ? (vertex >= config.fibulaStart ? 54 : -39) : 0;
   return pair && split ? offset(x) * 1.35 : 0;
+}
+if (
+  config.name === "leg" ||
+  config.name === "tibia" ||
+  config.name === "fibula"
+) {
+  config.fibulaStart =
+    config.name === "fibula" ? 0 : atob(meshes[0].positions).length / 6;
+  config.fibulaOffset ??= 0;
 }
 function unpack(key, Type) {
   let arrays = meshes.map(
@@ -20,15 +36,15 @@ function unpack(key, Type) {
   if (key === "positions" && config.positionFactor)
     return Float32Array.from(arrays[0], (v) => v * config.positionFactor);
   if (!pair) return arrays[0];
-  const [radius, ulna] = arrays;
-  // Triangles in the second mesh index vertices after the radius.
+  const [one, two] = arrays;
+  // Triangles in the second mesh index vertices after the first mesh.
   if (key === "faces") {
     const start = atob(meshes[0].positions).length / 6;
-    for (let i = 0; i < ulna.length; i++) ulna[i] += start;
+    for (let i = 0; i < two.length; i++) two[i] += start;
   }
-  const joined = new Type(radius.length + ulna.length);
-  joined.set(radius);
-  joined.set(ulna, radius.length);
+  const joined = new Type(one.length + two.length);
+  joined.set(one);
+  joined.set(two, one.length);
   return joined;
 }
 const P = unpack("positions", Int16Array),
@@ -130,7 +146,7 @@ function paintBone() {
       y = P[i + 1] / 64 - 229,
       z = P[i + 2] / 64,
       t = z * c - x * s;
-    V[i] = W * 0.5 + dx + (x * c + z * s + spreadX(raw)) * scale;
+    V[i] = W * 0.5 + dx + (x * c + z * s + spreadX(raw, i / 3)) * scale;
     V[i + 1] = H * 0.5 + dy + (p * y - q * t) * scale;
     V[i + 2] = q * y + p * t;
     x = N[i] / 125;
@@ -184,6 +200,7 @@ function paintBone() {
                   (h * P[A + 1] + f * P[B + 1] + g * P[C + 1]) / 64,
                   (h * P[A + 2] + f * P[B + 2] + g * P[C + 2]) / 64,
                   h * N[A + 2] + f * N[B + 2] + g * N[C + 2],
+                  a,
                 )),
           lit = id >= 0 && id === focusID;
         let m =
