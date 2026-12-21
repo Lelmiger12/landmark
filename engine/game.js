@@ -89,30 +89,35 @@ function preview(i) {
   redraw();
 }
 setupViews();
+function studyItems() {
+  return typeof practicePool === "function" ? practicePool() : all;
+}
 function list() {
   $("list").replaceChildren();
   $("listTitle").textContent =
     state === "study"
       ? "Explore all " +
-        labels.length +
-        (config.starts ? " bones" : " landmarks")
+        studyItems().length +
+        (config.surface ? " targets" : config.starts ? " bones" : " landmarks")
       : state === "quiz"
         ? "Found · " + finished.length + " / " + total
         : "Review your answers";
   if (state === "quiz" && !finished.length)
     $("list").textContent = "Your correct answers will appear here.";
-  for (let i of state === "study" ? all : [...finished].reverse()) {
+  const entries = state === "study" ? studyItems() : [...finished].reverse();
+  for (let [position, i] of entries.entries()) {
     let b = document.createElement("button");
     b.className = "line" + (i === selected ? " on" : "");
     b.innerHTML =
       '<span style="color:' +
       (scores[i] ? colors[scores[i]] : "#a3b6c9") +
       '">' +
-      (scores[i] ? "●" : String(i + 1).padStart(2, "0")) +
+      (scores[i] ? "●" : String(position + 1).padStart(2, "0")) +
       "</span>" +
       labels[i] +
       "<i>↗</i>";
     b.onclick = () => show(i);
+    if (config.surface && state === "quiz") b.disabled = true;
     $("list").append(b);
   }
 }
@@ -167,9 +172,10 @@ function status() {
         : "Practice missed (" +
           finished.filter((i) => scores[i] > 1).length +
           ")　→";
+  if (typeof handStatus === "function") handStatus();
   list();
 }
-function begin(pool = all) {
+function begin(pool = studyItems()) {
   queue = [...pool];
   for (let i = queue.length - 1; i > 0; i--) {
     let j = Math.floor(Math.random() * (i + 1));
@@ -226,7 +232,9 @@ function guess(i) {
   status();
 }
 function hit(x, y) {
-  if (config.starts) return map[Math.floor(y) * W + Math.floor(x)] ?? -1;
+  if (config.starts)
+    return Math.max(-1, map[Math.floor(y) * W + Math.floor(x)] ?? -1);
+  if (config.hitRegion) return config.hitRegion(x, y);
   let id = -1,
     near = ratio * 12;
   if (dots || tries >= 3)
@@ -347,7 +355,9 @@ $("study").onclick = () => {
   redraw();
 };
 $("start").onclick = () =>
-  begin($("again").hidden ? all : finished.filter((i) => scores[i] > 1));
+  begin(
+    $("again").hidden ? studyItems() : finished.filter((i) => scores[i] > 1),
+  );
 $("again").onclick = () => begin();
 setInterval(() => {
   if (state === "quiz") tick();

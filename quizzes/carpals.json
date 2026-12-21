@@ -2,15 +2,15 @@
   "name": "carpals",
   "initial": 0,
   "title": "Explore the carpals",
-  "hint": "Select the named bone. Rotate the wrist or spread the bones to see hidden surfaces.",
+  "hint": "Find the named carpal. The blue-gray hand bones are guides and do not count as guesses.",
   "height": 495,
   "width": 490,
   "smoothTags": true,
   "tolerance": 3,
   "header": "<header><div class=\"logo\">Landmark</div><span>Wrist\u3000/\u3000Right hand</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
-  "views": "<nav id=\"views\"><button>Palmar</button><button>Dorsal</button><button>Radial</button><button>Ulnar</button></nav><div class=\"detail\"><button id=\"spread\" aria-pressed=\"false\">Spread bones</button></div>",
+  "views": "<nav id=\"views\"><button>Palmar</button><button>Dorsal</button><button>Radial</button><button>Ulnar</button></nav><div class=\"detail\"><button id=\"hand\">Wrist only</button><button id=\"spread\" aria-pressed=\"false\">Spread bones</button></div>",
   "axis": "<div class=\"axis\"><b id=\"angle\">Palmar</b>Right wrist \u00b7 Fingers up",
-  "credit": "<footer><a href=\"https://commons.wikimedia.org/wiki/File:BodyParts3D_Hand_bones.stl\" target=\"_blank\" rel=\"noopener\">Hand bones</a> \u00b7 BodyParts3D \u00a9 The Database Center for Life Science (DBCLS). Right wrist extracted, smoothed, reoriented and spaced for study. Adapted mesh and preview licensed under CC BY-SA 2.1 Japan. <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">License</a>",
+  "credit": "<footer><a href=\"https://commons.wikimedia.org/wiki/File:BodyParts3D_Hand_bones.stl\" target=\"_blank\" rel=\"noopener\">Hand bones</a> \u00b7 BodyParts3D \u00a9 The Database Center for Life Science (DBCLS). Right hand resurfaced, simplified and reoriented. Carpals spaced for study. Adapted mesh and preview licensed under CC BY-SA 2.1 Japan. <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">License</a>",
   "turns": [
     0,
     3.141592653589793,
@@ -99,5 +99,7 @@
     16510,
     19262
   ],
-  "studyHint": "Drag to rotate the wrist. Select a bone or spread the two rows apart to see how they fit together."
+  "studyHint": "Use the thumb to orient the hand. Select an ivory wrist bone or choose Wrist only for a closer look.",
+  "contextStart": 22014,
+  "positionFactor": 3
 }
