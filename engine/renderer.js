@@ -33,7 +33,7 @@ const P = unpack("positions", Int16Array),
   N = unpack("normals", Int8Array),
   F = unpack("faces", Uint16Array);
 meshes = null;
-const V = new Float32Array(P.length),
+const V = new Float32Array(P.length + 3 * labels.length),
   lum = new Float32Array(P.length / 3),
   tag = new Int8Array(P.length / 3),
   pins = labels.map(() => -1),
@@ -42,7 +42,7 @@ for (let i = 0; i < P.length; i += 3) {
   let x = P[i] / 64,
     y = P[i + 1] / 64,
     z = P[i + 2] / 64,
-    j = zone(x, y, z, N[i + 2]);
+    j = zone(x, y, z, N[i + 2], i / 3);
   tag[i / 3] = j;
   if (j < 0) continue;
   let a = anchor[j],
@@ -93,6 +93,7 @@ function render() {
     mask = labels.map(() => []);
     for (let k = 0; k < map.length; k++)
       if (map[k] >= 0) mask[map[k]].push(k * 4);
+    if (typeof placeVisiblePins === "function") placeVisiblePins(mask);
   }
   if (oldFocus === focusID) return;
   if (oldFocus >= 0)

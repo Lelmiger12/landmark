@@ -1,0 +1,103 @@
+{
+  "name": "carpals",
+  "initial": 0,
+  "title": "Explore the carpals",
+  "hint": "Select the named bone. Rotate the wrist or spread the bones to see hidden surfaces.",
+  "height": 495,
+  "width": 490,
+  "smoothTags": true,
+  "tolerance": 3,
+  "header": "<header><div class=\"logo\">Landmark</div><span>Wrist\u3000/\u3000Right hand</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Palmar</button><button>Dorsal</button><button>Radial</button><button>Ulnar</button></nav><div class=\"detail\"><button id=\"spread\" aria-pressed=\"false\">Spread bones</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Palmar</b>Right wrist \u00b7 Fingers up",
+  "credit": "<footer><a href=\"https://commons.wikimedia.org/wiki/File:BodyParts3D_Hand_bones.stl\" target=\"_blank\" rel=\"noopener\">Hand bones</a> \u00b7 BodyParts3D \u00a9 The Database Center for Life Science (DBCLS). Right wrist extracted, smoothed, reoriented and spaced for study. Adapted mesh and preview licensed under CC BY-SA 2.1 Japan. <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">License</a>",
+  "turns": [
+    0,
+    3.141592653589793,
+    -1.5707963267948966,
+    1.5707963267948966
+  ],
+  "labels": [
+    "Scaphoid",
+    "Lunate",
+    "Triquetrum",
+    "Pisiform",
+    "Trapezium",
+    "Trapezoid",
+    "Capitate",
+    "Hamate"
+  ],
+  "facts": [
+    "Proximal row, thumb side. This boat-shaped bone meets the radius and links the two carpal rows.",
+    "Proximal row, between the scaphoid and triquetrum. Its crescent-shaped surface cradles the head of the capitate.",
+    "Proximal row, little-finger side. Look behind the pisiform in the dorsal view to see this three-sided bone.",
+    "This pea-shaped bone sits in the flexor carpi ulnaris tendon on the palm side of the triquetrum.",
+    "Distal row, thumb side. Its saddle joint with the first metacarpal helps the thumb move across the palm.",
+    "Distal row, between the trapezium and capitate. This small wedge supports the index metacarpal.",
+    "The largest carpal sits in the distal row in line with the middle finger. Its rounded head fits into the lunate.",
+    "Distal row, little-finger side. Its hook projects toward the palm, and its distal surface meets the ring and little finger metacarpals."
+  ],
+  "side": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+  ],
+  "anchor": [
+    [
+      48,
+      298,
+      -48
+    ],
+    [
+      -97,
+      287,
+      -50
+    ],
+    [
+      -169,
+      218,
+      -18
+    ],
+    [
+      -180,
+      219,
+      71
+    ],
+    [
+      143,
+      228,
+      25
+    ],
+    [
+      91,
+      165,
+      -33
+    ],
+    [
+      -2,
+      199,
+      -46
+    ],
+    [
+      -102,
+      171,
+      -29
+    ]
+  ],
+  "starts": [
+    0,
+    2752,
+    5504,
+    8256,
+    11008,
+    13759,
+    16510,
+    19262
+  ],
+  "studyHint": "Drag to rotate the wrist. Select a bone or spread the two rows apart to see how they fit together."
+}

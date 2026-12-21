@@ -93,7 +93,9 @@ function list() {
   $("list").replaceChildren();
   $("listTitle").textContent =
     state === "study"
-      ? "Explore all " + labels.length + " landmarks"
+      ? "Explore all " +
+        labels.length +
+        (config.starts ? " bones" : " landmarks")
       : state === "quiz"
         ? "Found · " + finished.length + " / " + total
         : "Review your answers";
@@ -137,7 +139,9 @@ function status() {
     state === "study"
       ? "Interactive anatomy　/　3D"
       : state === "quiz"
-        ? "Find the landmark"
+        ? config.starts
+          ? "Find the bone"
+          : "Find the landmark"
         : "Round complete";
   $("title").textContent =
     state === "study"
@@ -150,7 +154,8 @@ function status() {
           " on the first try";
   $("hint").textContent =
     state === "study"
-      ? "Drag the bone to rotate it. Tap a region or choose a landmark below to examine it."
+      ? config.studyHint ||
+        "Drag the bone to rotate it. Tap a region or choose a landmark below to examine it."
       : state === "quiz"
         ? config.hint
         : "Select any answer below to review its location.";
@@ -221,6 +226,7 @@ function guess(i) {
   status();
 }
 function hit(x, y) {
+  if (config.starts) return map[Math.floor(y) * W + Math.floor(x)] ?? -1;
   let id = -1,
     near = ratio * 12;
   if (dots || tries >= 3)
