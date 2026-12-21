@@ -1,0 +1,650 @@
+{
+  "header": "<header><div class=\"logo\">Landmark</div><span>Right foot</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "tolerance": 3,
+  "smoothTags": true,
+  "name": "foot",
+  "title": "Explore the foot",
+  "initial": 0,
+  "width": 255,
+  "height": 510,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966
+  ],
+  "views": "<nav id=\"views\"><button>Dorsal</button><button>Plantar</button><button>Medial</button><button>Lateral</button></nav><div class=\"detail\"><select id=\"set\" aria-label=\"Practice set\"><option value=\"all\">All 39</option><option value=\"0\">Bones · 19</option><option value=\"1\">Joints · 14</option><option value=\"2\">Landmarks · 6</option></select></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Dorsal</b>Right foot · Toes up",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Right foot. Reoriented, selectively subdivided and compressed. Adapted meshes and previews share this license. Highlighted regions are approximate.",
+  "boneStarts": [
+    16351,
+    18796,
+    20427,
+    21944,
+    23405,
+    25123,
+    29337,
+    32063,
+    34509,
+    36699,
+    38997,
+    40303,
+    41573,
+    42615,
+    43205,
+    46419,
+    47353,
+    48023,
+    48749
+  ],
+  "joints": [
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      13,
+      18
+    ]
+  ],
+  "axes": [
+    [
+      -0.00044077104982852093,
+      -0.00694081118231043,
+      -0.0037990218247588416,
+      1.5556501119787716
+    ],
+    [
+      0.0003746211237666275,
+      -0.005580687986682284,
+      -0.0031852920865247905,
+      1.425211459323039
+    ],
+    [
+      0.0009779916682596727,
+      -0.006309418003868123,
+      -0.0030488438866450285,
+      1.5526642456044284
+    ],
+    [
+      0.001784430369058252,
+      -0.006476868210769422,
+      -0.0024932315991103753,
+      1.656870798011442
+    ],
+    [
+      0.0022546143862041622,
+      -0.006231554128455725,
+      -0.0014619708174655908,
+      1.755539840519549
+    ],
+    [
+      0.004217939065184379,
+      -0.014267313079758653,
+      -0.002405966909850758,
+      1.8141563212002045
+    ],
+    [
+      0.004331096529906256,
+      -0.01655357936425098,
+      -0.002462682921333837,
+      1.8003871192049328
+    ],
+    [
+      0.004389290784683275,
+      -0.01679453794029667,
+      -0.0013187724853519797,
+      1.9289925951032063
+    ],
+    [
+      0.007430131927711741,
+      -0.017089207105090574,
+      -0.00321800743000922,
+      1.903416851612305
+    ],
+    [
+      0.006757646401624007,
+      -0.017632754790178187,
+      -0.0017282555437574223,
+      2.345122056012234
+    ],
+    [
+      0.007884762087930318,
+      -0.029869144919956753,
+      -0.002629762630386395,
+      1.6619555612208459
+    ],
+    [
+      0.006498783227520726,
+      -0.030364726158806716,
+      -0.00160330210257602,
+      1.8827730681215178
+    ],
+    [
+      0.011412706792746448,
+      -0.0347054634424331,
+      0.0029166183186188047,
+      2.8264386749730424
+    ],
+    [
+      0.05603008654288907,
+      -0.013851277549932359,
+      0.0018193035756737983,
+      -2.4547223009037262
+    ],
+    [
+      0.006458139016468636,
+      -0.018083777883608664,
+      -0.001586752533696805,
+      1.2948776333613998
+    ],
+    [
+      0.01096089112211717,
+      -0.03726566836175019,
+      -0.0073704230243120845,
+      0.661216446743072
+    ],
+    [
+      0.0011445671749003232,
+      -0.04361571367778716,
+      -0.004709197612443553,
+      1.544587408609824
+    ],
+    [
+      0.007890690194897609,
+      -0.04294684529946698,
+      -0.013473213282478854,
+      1.6603206731442748
+    ],
+    [
+      0.0056748316599694116,
+      -0.048143881271279804,
+      -0.008087480867265594,
+      4.1147785807776245
+    ]
+  ],
+  "labels": [
+    "Metatarsal I",
+    "Metatarsal II",
+    "Metatarsal III",
+    "Metatarsal IV",
+    "Metatarsal V",
+    "Great toe proximal phalanx",
+    "Second toe proximal phalanx",
+    "Third toe proximal phalanx",
+    "Fourth toe proximal phalanx",
+    "Little toe proximal phalanx",
+    "Second toe middle phalanx",
+    "Third toe middle phalanx",
+    "Fourth toe middle phalanx",
+    "Little toe middle phalanx",
+    "Great toe distal phalanx",
+    "Second toe distal phalanx",
+    "Third toe distal phalanx",
+    "Fourth toe distal phalanx",
+    "Little toe distal phalanx",
+    "Great toe MTP joint",
+    "Second toe MTP joint",
+    "Third toe MTP joint",
+    "Fourth toe MTP joint",
+    "Little toe MTP joint",
+    "Great toe IP joint",
+    "Second toe PIP joint",
+    "Third toe PIP joint",
+    "Fourth toe PIP joint",
+    "Little toe PIP joint",
+    "Second toe DIP joint",
+    "Third toe DIP joint",
+    "Fourth toe DIP joint",
+    "Little toe DIP joint",
+    "Metatarsal II · base",
+    "Metatarsal II · shaft",
+    "Metatarsal II · head",
+    "Second toe proximal phalanx · base",
+    "Second toe proximal phalanx · shaft",
+    "Second toe proximal phalanx · head"
+  ],
+  "facts": [
+    "The stout bone behind the hallux carries load during push-off. Two sesamoids normally lie under its head.",
+    "The base sits in a recess between the cuneiforms. It helps stabilize the Lisfranc joint complex.",
+    "The central ray meets the lateral cuneiform at its base. Its head supports the ball of the foot.",
+    "This ray lies between the central and outer rays. Its base meets the cuboid.",
+    "The outermost ray has a prominent tuberosity at its base. Fibularis brevis attaches there.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the innermost ray.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray next to the hallux.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the central ray.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray beside the smallest digit.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the outermost ray.",
+    "This short segment sits between two interphalangeal joints. Follow the ray next to the hallux.",
+    "This short segment sits between two interphalangeal joints. Follow the central ray.",
+    "This short segment sits between two interphalangeal joints. Follow the ray beside the smallest digit.",
+    "This short segment sits between two interphalangeal joints. Follow the outermost ray.",
+    "This terminal segment supports the nail and tip. Follow the innermost ray.",
+    "This terminal segment supports the nail and tip. Follow the ray next to the hallux.",
+    "This terminal segment supports the nail and tip. Follow the central ray.",
+    "This terminal segment supports the nail and tip. Follow the ray beside the smallest digit.",
+    "This terminal segment supports the nail and tip. Follow the outermost ray.",
+    "This joint is at the ball of the foot, where a long bone meets the first toe segment. Extension here helps tension the plantar fascia during push-off.",
+    "This joint is at the ball of the foot, where a long bone meets the first toe segment.",
+    "This joint is at the ball of the foot, where a long bone meets the first toe segment.",
+    "This joint is at the ball of the foot, where a long bone meets the first toe segment.",
+    "This joint is at the ball of the foot, where a long bone meets the first toe segment.",
+    "The hallux has only one hinge between its two phalanges.",
+    "This hinge joins the first and middle segments of a lesser digit.",
+    "This hinge joins the first and middle segments of a lesser digit.",
+    "This hinge joins the first and middle segments of a lesser digit.",
+    "This hinge joins the first and middle segments of a lesser digit.",
+    "This hinge joins the middle and terminal segments of a lesser digit.",
+    "This hinge joins the middle and terminal segments of a lesser digit.",
+    "This hinge joins the middle and terminal segments of a lesser digit.",
+    "This hinge joins the middle and terminal segments of a lesser digit.",
+    "The proximal end faces the heel. It meets the intermediate cuneiform.",
+    "The elongated central portion connects the two expanded ends.",
+    "The rounded distal end faces the tip of the toe. It meets the proximal phalanx.",
+    "The proximal end faces the heel. It meets the second metatarsal head.",
+    "The elongated central portion connects the two expanded ends.",
+    "The rounded distal end faces the tip of the toe. It meets the middle phalanx."
+  ],
+  "anchor": [
+    [
+      -51.21,
+      171.59,
+      -26.84
+    ],
+    [
+      -15.98,
+      185.32,
+      -14.18
+    ],
+    [
+      6.59,
+      188.81,
+      -22.41
+    ],
+    [
+      22.65,
+      203.16,
+      -32.7
+    ],
+    [
+      40.52,
+      227.38,
+      -44.24
+    ],
+    [
+      -47.65,
+      88.21,
+      -56.69
+    ],
+    [
+      -5.04,
+      87.65,
+      -55.72
+    ],
+    [
+      22.69,
+      101.76,
+      -59.46
+    ],
+    [
+      47.91,
+      119.22,
+      -60.04
+    ],
+    [
+      72.58,
+      142.3,
+      -65.27
+    ],
+    [
+      4.9,
+      45.54,
+      -62.92
+    ],
+    [
+      33.21,
+      58.3,
+      -64.79
+    ],
+    [
+      60.35,
+      81.93,
+      -65.43
+    ],
+    [
+      81.81,
+      111.38,
+      -68.58
+    ],
+    [
+      -33.53,
+      38.51,
+      -65.53
+    ],
+    [
+      9.98,
+      21.74,
+      -67.82
+    ],
+    [
+      40.44,
+      33.67,
+      -68.4
+    ],
+    [
+      65.62,
+      62.63,
+      -68.64
+    ],
+    [
+      85.9,
+      96.17,
+      -69.07
+    ],
+    [
+      -49.43,
+      129.9,
+      -41.76
+    ],
+    [
+      -10.51,
+      136.49,
+      -34.95
+    ],
+    [
+      14.64,
+      145.28,
+      -40.93
+    ],
+    [
+      35.28,
+      161.19,
+      -46.37
+    ],
+    [
+      56.55,
+      184.84,
+      -54.76
+    ],
+    [
+      -40.59,
+      63.36,
+      -61.11
+    ],
+    [
+      -0.07,
+      66.6,
+      -59.32
+    ],
+    [
+      27.95,
+      80.03,
+      -62.12
+    ],
+    [
+      54.13,
+      100.58,
+      -62.73
+    ],
+    [
+      77.19,
+      126.84,
+      -66.92
+    ],
+    [
+      7.44,
+      33.64,
+      -65.37
+    ],
+    [
+      36.83,
+      45.99,
+      -66.6
+    ],
+    [
+      62.99,
+      72.28,
+      -67.04
+    ],
+    [
+      83.85,
+      103.78,
+      -68.82
+    ],
+    [
+      -15.98,
+      185.32,
+      -14.18
+    ],
+    [
+      -15.98,
+      185.32,
+      -14.18
+    ],
+    [
+      -15.98,
+      185.32,
+      -14.18
+    ],
+    [
+      -5.04,
+      87.65,
+      -55.72
+    ],
+    [
+      -5.04,
+      87.65,
+      -55.72
+    ],
+    [
+      -5.04,
+      87.65,
+      -55.72
+    ]
+  ],
+  "side": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "aliases": {
+    "Great toe proximal phalanx": [
+      "proximal phalanx of Great toe"
+    ],
+    "Second toe proximal phalanx": [
+      "proximal phalanx of Second toe"
+    ],
+    "Third toe proximal phalanx": [
+      "proximal phalanx of Third toe"
+    ],
+    "Fourth toe proximal phalanx": [
+      "proximal phalanx of Fourth toe"
+    ],
+    "Little toe proximal phalanx": [
+      "proximal phalanx of Little toe"
+    ],
+    "Second toe middle phalanx": [
+      "middle phalanx of Second toe"
+    ],
+    "Third toe middle phalanx": [
+      "middle phalanx of Third toe"
+    ],
+    "Fourth toe middle phalanx": [
+      "middle phalanx of Fourth toe"
+    ],
+    "Little toe middle phalanx": [
+      "middle phalanx of Little toe"
+    ],
+    "Great toe distal phalanx": [
+      "distal phalanx of Great toe"
+    ],
+    "Second toe distal phalanx": [
+      "distal phalanx of Second toe"
+    ],
+    "Third toe distal phalanx": [
+      "distal phalanx of Third toe"
+    ],
+    "Fourth toe distal phalanx": [
+      "distal phalanx of Fourth toe"
+    ],
+    "Little toe distal phalanx": [
+      "distal phalanx of Little toe"
+    ],
+    "Great toe MTP joint": [
+      "MTP of Great toe",
+      "I MTP",
+      "MTP I"
+    ],
+    "Second toe MTP joint": [
+      "MTP of Second toe",
+      "II MTP",
+      "MTP II"
+    ],
+    "Third toe MTP joint": [
+      "MTP of Third toe",
+      "III MTP",
+      "MTP III"
+    ],
+    "Fourth toe MTP joint": [
+      "MTP of Fourth toe",
+      "IV MTP",
+      "MTP IV"
+    ],
+    "Little toe MTP joint": [
+      "MTP of Little toe",
+      "V MTP",
+      "MTP V"
+    ],
+    "Great toe IP joint": [
+      "IP of Great toe",
+      "I IP",
+      "IP I"
+    ],
+    "Second toe PIP joint": [
+      "PIP of Second toe",
+      "II PIP",
+      "PIP II"
+    ],
+    "Third toe PIP joint": [
+      "PIP of Third toe",
+      "III PIP",
+      "PIP III"
+    ],
+    "Fourth toe PIP joint": [
+      "PIP of Fourth toe",
+      "IV PIP",
+      "PIP IV"
+    ],
+    "Little toe PIP joint": [
+      "PIP of Little toe",
+      "V PIP",
+      "PIP V"
+    ],
+    "Second toe DIP joint": [
+      "DIP of Second toe",
+      "II DIP",
+      "DIP II"
+    ],
+    "Third toe DIP joint": [
+      "DIP of Third toe",
+      "III DIP",
+      "DIP III"
+    ],
+    "Fourth toe DIP joint": [
+      "DIP of Fourth toe",
+      "IV DIP",
+      "DIP IV"
+    ],
+    "Little toe DIP joint": [
+      "DIP of Little toe",
+      "V DIP",
+      "DIP V"
+    ]
+  },
+  "hint": "Select the named structure.",
+  "studyHint": "Choose a practice set. Blue-gray bones are guides."
+}

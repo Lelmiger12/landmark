@@ -30,7 +30,11 @@ function setupViews() {
   const rest = P.slice(),
     button = $("spread");
   // Additional separation keeps the pisiform clear of the triquetrum.
-  const shifts = [
+  const foot = config.name === "tarsals";
+  const shifts = foot ? [
+    [-43, 23, 16], [62, 29, -15], [-36, -12, 5], [73, 5, 0],
+    [-45, -46, 0], [-5, -52, 0], [27, -46, 0],
+  ] : [
     [32, 35, 3],
     [-6, 46, 2],
     [-52, 17, -12],
@@ -46,9 +50,9 @@ function setupViews() {
   function frameHand() {
     button.textContent = split ? "Bring together" : "Spread bones";
     button.setAttribute("aria-pressed", String(split));
-    hand.textContent = full ? "Wrist only" : "Full hand";
+    hand.textContent = foot ? (full ? "Tarsals only" : "Full foot") : full ? "Wrist only" : "Full hand";
     config.faceLimit = full ? F.length : cutoff;
-    const center = [110, -530, 230];
+    const center = foot ? [0, 0, 0] : [110, -530, 230];
     for (let i = 0; i < P.length; i++) {
       const id = tag[Math.floor(i / 3)];
       const shift = full
@@ -56,10 +60,10 @@ function setupViews() {
         : split && id >= 0
           ? shifts[id][i % 3]
           : 0;
-      P[i] = rest[i] + 64 * shift;
+      P[i] = rest[i] + 64 * (shift + (foot && !full ? [42, split ? -81 : -71, 0][i % 3] : 0));
     }
-    config.width = full ? 1190 : split ? 640 : 490;
-    config.height = full ? 1750 : split ? 640 : 495;
+    config.width = foot ? (split ? 350 : 255) : full ? 1190 : split ? 640 : 490;
+    config.height = foot ? (full ? 510 : split ? 370 : 290) : full ? 1750 : split ? 640 : 495;
     zoom = 1;
     dx = dy = 0;
     preview(-1);
@@ -84,7 +88,7 @@ function placeVisiblePins(regions) {
     const v = P.length + 3 * i;
     pins[i] = v;
     V[v] = -1;
-    if (pixels.length < Math.max(24 * ratio * ratio, scale * scale * 300))
+    if (pixels.length < Math.max(24 * ratio * ratio, scale * scale * (config.name === "tarsals" ? 35 : 300)))
       return;
     let x = 0,
       y = 0;

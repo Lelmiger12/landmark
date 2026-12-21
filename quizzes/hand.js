@@ -8,10 +8,12 @@ function zone(x, y, z, nz, vertex) {
     : config.boneStarts.findLastIndex((start) => vertex >= start);
 }
 function setupViews() {
-  for (let i = 0; i < P.length; i += 3) {
-    P[i] -= 110 * 64;
-    P[i + 1] += 530 * 64;
-    P[i + 2] -= 230 * 64;
+  if (config.name === "hand") {
+    for (let i = 0; i < P.length; i += 3) {
+      P[i] -= 110 * 64;
+      P[i + 1] += 530 * 64;
+      P[i + 2] -= 230 * 64;
+    }
   }
   // Interpolate axial position across each triangle for smooth study regions.
   const along = new Float32Array(tag.length);
@@ -42,7 +44,7 @@ function setupViews() {
       top = Math.floor(y);
     const id = map[top * W + left] ?? -1;
     if (id >= 0 || layer !== 1) return Math.max(id, -1);
-    for (let r = 1; r <= Math.max(4 * ratio, scale * 16); r++) {
+    for (let r = 1; r <= Math.max(4 * ratio, scale * (config.name === "foot" ? 6 : 16)); r++) {
       for (let step of [W, 1, W + 1, W - 1]) {
         const a = map[top * W + left - r * step];
         if (a >= 19 && map[top * W + left + r * step] === a) return a;
@@ -69,6 +71,7 @@ function activate(i) {
   selected = -1;
 }
 function handStatus() {
+  const foot = config.name === "foot";
   $("set").disabled = state === "quiz";
   if (state === "quiz") {
     activate(queue[0]);
@@ -80,15 +83,15 @@ function handStatus() {
     $("hint").textContent = [
       "Select the whole bone. Rotate or zoom for a closer look.",
       "Select where the two bones meet. Either side of the joint counts.",
-      "Choose the base, shaft or head on the index finger or its metacarpal.",
+      foot ? "Choose the base, shaft or head along the second ray." : "Choose the base, shaft or head on the index finger or its metacarpal.",
     ][layer];
   } else if (state === "study") {
     activate(config.initial);
     selected = config.initial;
     $("hint").textContent = [
       "Tap a bone or choose a practice set. Blue-gray bones are guides.",
-      "Choose where two bones meet. MCP, PIP, DIP and thumb IP joints are included.",
-      "Explore the base, shaft and head of metacarpal II and the index proximal phalanx.",
+      foot ? "Choose where two bones meet. Practice MTP, PIP, DIP and great toe IP joints." : "Choose where two bones meet. MCP, PIP, DIP and thumb IP joints are included.",
+      foot ? "Explore the second metatarsal and the proximal phalanx of the second toe." : "Explore the base, shaft and head of metacarpal II and the index proximal phalanx.",
     ][layer];
   }
   redraw();
@@ -123,7 +126,7 @@ function placeVisiblePins(regions) {
     const v = P.length + 3 * i;
     pins[i] = v;
     V[v] = -1;
-    if (pixels.length < Math.max(10 * ratio * ratio, scale * scale * 60))
+    if (pixels.length < Math.max(10 * ratio * ratio, scale * scale * (config.name === "foot" ? 6 : 60)))
       return;
     let x = 0,
       y = 0;

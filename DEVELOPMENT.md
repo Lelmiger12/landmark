@@ -63,3 +63,11 @@ Check all 22 targets in mixed and individual rounds with and without dots. Test 
 Regular mode retains the timed location game. In Hard mode, players choose an unanswered dot and name it with Enter. A selected dot stays active until answered or revealed. The first miss masks label words in an anatomy clue. The second gives a spelling pattern. The third reveals the answer. Scores 1–3 record the successful try, and 4 records a reveal. Scores above 1 are included in Practice missed. Reduced-motion preferences suppress the 500 ms shake.
 
 Keep accepted terminology in acceptedNames and aliases in engine/game.js. The hand cycles through bones, joints and landmark layers in that order so overlapping surfaces are unambiguous. Check blank input, keyboard repeat, missed-only rounds, the hint sequence, hover privacy, locating a hidden dot and switching back through Study mode. Test both phone and desktop layouts and the saved offline copy.
+
+## Right hip bone, patella and foot
+
+The hip and patella use quizzes/regions.js. Each region contains a radius and a path in model coordinates. The patella also uses surface orientation to separate its posterior facets and ridge. The obturator foramen target follows the bone around the opening. Use the lateral view for the sciatic notches and the medial view for the auricular surface.
+
+The right foot model lives in models/tarsals.json. Its FMA array lists the source identifiers in mesh order. The first seven meshes use the carpal viewer for the full foot, isolated tarsals and spread views. The remaining meshes use the hand viewer with local axes running from base to head. The foot includes 19 bones, 14 joints and six landmarks along ray II. Test all three layers, especially the two interphalangeal joints of toe V. Quiz-specific typed variants live in the aliases field of each quiz.
+
+Source meshes are from [BodyParts3D via Kevin Mattheus Moerman](https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/main/assets/BodyParts3D_data/stl). BodyParts3D © The Database Center for Life Science, [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). The reoriented, selectively subdivided and compressed meshes and derived previews use the same license. Regions are educational approximations.
