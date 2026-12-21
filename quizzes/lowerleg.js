@@ -120,3 +120,36 @@ function setupViews() {
       draw();
     };
 }
+
+// Keep the two proximal facet dots on their own painted regions. Work in
+// screen pixels so they separate by a similar amount at different zooms.
+function placeVisiblePins(regions) {
+  if (!pair || split) return;
+  const tibia = 6,
+    fibula = config.fibulaOffset + 2;
+  if (!regions[tibia].length || !regions[fibula].length) return;
+  const a = pins[tibia],
+    b = pins[fibula];
+  const gap = Math.hypot(V[b] - V[a], V[b + 1] - V[a + 1]);
+  const shift = (21 * ratio - gap) / 2;
+  if (shift <= 0) return;
+  for (const id of [tibia, fibula]) {
+    const pin = pins[id],
+      sign = id === tibia ? 1 : -1;
+    const targetX = V[pin] + sign * shift * 0.48;
+    const targetY = V[pin + 1] - sign * shift * 0.9;
+    let closest = Infinity;
+    for (const byte of regions[id]) {
+      const k = byte / 4,
+        x = k % W,
+        y = Math.floor(k / W);
+      const distance = (x - targetX) ** 2 + (y - targetY) ** 2;
+      if (distance < closest) {
+        closest = distance;
+        V[pin] = x;
+        V[pin + 1] = y;
+        V[pin + 2] = depth[k];
+      }
+    }
+  }
+}
