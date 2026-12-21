@@ -1,0 +1,173 @@
+{
+  "name": "scapula",
+  "initial": 0,
+  "title": "Explore the scapula",
+  "hint": "Rotate to locate the target. Use Socket or Blade for a closer look.",
+  "height": 570,
+  "width": 510,
+  "smoothTags": true,
+  "tolerance": 2.4,
+  "header": "<header><div class=\"logo\">Landmark</div><span>Upper limb　/　Right scapula</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Medial</button><button>Lateral</button><button>Superior</button></nav><div class=\"detail\"><button id=\"hip\">Socket +</button><button id=\"knee\">Blade +</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b>Right scapula · 3D",
+  "credit": "<footer>Adapted from <a href=\"https://commons.wikimedia.org/wiki/File:Human_scapula_1.stl\" target=\"_blank\" rel=\"noopener\">Human scapula</a> by Eric Bauer and the donor-based undergraduate human anatomy lab at Elon University · <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Study edition with small openings in the blade digitally filled. These areas are reconstructed. Mesh simplified, rescaled, reoriented and annotated for this quiz. Study regions are approximate, especially the smaller ridges and grooves. Check fine details against your course atlas.",
+  "turns": [
+    0,
+    3.141592653589793,
+    -1.5707963267948966,
+    1.5707963267948966,
+    0
+  ],
+  "labels": [
+    "Acromion",
+    "Articular facet for clavicle",
+    "Coracoid process",
+    "Glenoid cavity",
+    "Infraglenoid tubercle",
+    "Scapular notch",
+    "Lateral margin",
+    "Superior margin",
+    "Superior angle",
+    "Subscapular fossa",
+    "Oblique ridge",
+    "Medial margin",
+    "Inferior angle",
+    "Supraspinous fossa",
+    "Spine of scapula",
+    "Infraspinous fossa",
+    "Lateral angle",
+    "Spinoglenoid notch"
+  ],
+  "facts": [
+    "The acromion is the broad end of the scapular spine. It forms the bony roof over the shoulder joint.",
+    "A facet is a small joint surface. The outer end of the clavicle meets this facet to form the acromioclavicular (AC) joint.",
+    "Coracoid means beak-shaped. The short head of biceps and coracobrachialis start here, and pectoralis minor attaches here.",
+    "This shallow socket meets the head of the humerus at the shoulder joint. The lateral view shows the full articular surface.",
+    "Infra means below, and a tubercle is a small bump. The long head of triceps begins here.",
+    "Also called the suprascapular notch, this opening carries the suprascapular nerve beneath the superior transverse scapular ligament.",
+    "The lateral or axillary border runs from below the socket toward the inferior angle. The teres muscles attach along this side.",
+    "Superior means toward the top. This short border runs from the superior angle toward the base of the coracoid process.",
+    "An angle is where two borders meet. The superior and medial borders meet here near the attachment of levator scapulae.",
+    "A fossa is a hollow in a bone. Subscapularis begins in this one and helps rotate the upper arm inward.",
+    "Oblique means slanting. Ridges on the front of the blade give attachment to tendinous fibers of subscapularis.",
+    "The medial or vertebral border is the edge nearest the spine. Serratus anterior attaches along its rib-facing side and holds the scapula against the chest wall.",
+    "The medial and lateral borders converge here. This tip swings outward as the scapula rotates upward during an overhead reach.",
+    "Supra means above. This hollow above the scapular spine is where supraspinatus begins, helping lift the arm out to the side.",
+    "This raised ridge divides the posterior surface into two fossae. It anchors parts of the trapezius and deltoid muscles.",
+    "Infra means below. Infraspinatus originates in this fossa below the scapular spine and rotates the upper arm outward.",
+    "The lateral angle is the thickened outer corner of the scapula. It supports the glenoid cavity and transfers force from the upper arm to the blade.",
+    "This notch lies between the scapular spine and the glenoid. The suprascapular nerve passes through it on its way to infraspinatus."
+  ],
+  "side": [
+    0,
+    0,
+    0,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "anchor": [
+    [
+      -181,
+      26,
+      -10
+    ],
+    [
+      -141,
+      15,
+      -4
+    ],
+    [
+      -130,
+      63,
+      105
+    ],
+    [
+      -116,
+      141,
+      19
+    ],
+    [
+      -126,
+      185,
+      13
+    ],
+    [
+      -27,
+      91,
+      26
+    ],
+    [
+      -7,
+      248,
+      9
+    ],
+    [
+      38,
+      47,
+      39
+    ],
+    [
+      96,
+      26,
+      54
+    ],
+    [
+      82,
+      142,
+      -15
+    ],
+    [
+      144,
+      288,
+      -18
+    ],
+    [
+      191,
+      272,
+      -5
+    ],
+    [
+      145,
+      429,
+      17
+    ],
+    [
+      100,
+      57,
+      15
+    ],
+    [
+      -21,
+      66,
+      -78
+    ],
+    [
+      88,
+      193,
+      -27
+    ],
+    [
+      -89,
+      128,
+      2
+    ],
+    [
+      -61,
+      119,
+      -35
+    ]
+  ]
+}

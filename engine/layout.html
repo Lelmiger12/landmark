@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{name}}</title>
+<style>{{css}}</style>
+<body class="{{name}}"><main>{{header}}</header>
+<div class="layout"><div class="stage"><canvas id="model" aria-label="Rotatable {{name}}. Drag to rotate, scroll to zoom. Use the landmark list to study."></canvas>{{views}}<div class="tools"><button id="plus" aria-label="Zoom in">+</button><button id="fit" title="Reset orientation and zoom">100%</button><button id="minus" aria-label="Zoom out">−</button><button id="pan" title="Toggle pan mode" aria-label="Toggle pan mode">✥</button></div>{{axis}}</div></div>
+<aside><div class="panel primary"><div class="prompt"><div id="stats" class="row" hidden><span id="count"></span><span id="acc"></span><span id="time"></span></div><small id="tag">3D anatomy　/　{{count}} landmarks</small><h1 id="title">Explore the {{name}}</h1><p id="hint"></p><button class="cta" id="start">Start quiz　→</button><button id="again" hidden>Play all {{count}}</button><div class="row legend"><span><b style="color:#51e69a">●</b> First try</span><span><b style="color:#ffce50">●</b> Second</span><span><b style="color:#ff737f">●</b> Third or later</span></div></div>
+<div id="learn" aria-live="polite"><small id="caption">Landmark notes</small><h2 id="term"></h2><p id="note"></p></div></div>
+<div class="panel collection"><small id="listTitle">Explore all {{count}} landmarks</small><div id="list"></div></div></aside></div>
+<p id="bottom">Drag to rotate　·　Scroll or pinch to zoom　·　Right-drag or use ✥ to pan　·　Double-click to reset</p>
+{{credit}}</footer></main>

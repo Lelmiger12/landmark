@@ -1,0 +1,212 @@
+{
+  "name": "humerus",
+  "initial": 3,
+  "title": "Explore the humerus",
+  "hint": "Rotate to locate the target. Use Shoulder or Elbow for a closer look.",
+  "height": 493,
+  "width": 176,
+  "smoothTags": false,
+  "tolerance": 3,
+  "header": "<header><div class=\"logo\">Landmark</div><span>Upper limb　/　Left humerus</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Medial</button><button>Lateral</button></nav><div class=\"detail\"><button id=\"hip\">Shoulder +</button><button id=\"knee\">Elbow +</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b>Left humerus · 3D",
+  "credit": "<footer>Adapted from <a href=\"https://commons.wikimedia.org/wiki/File:Human_humerus_2.stl\" target=\"_blank\" rel=\"noopener\">Human humerus</a> by Eric Bauer and the donor-based undergraduate human anatomy lab at Elon University · <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Mesh simplified, mirrored for a left anterior view, rescaled, reoriented and annotated for this quiz. Study regions are approximate, especially the smaller ridges and grooves. Check fine details against your course atlas.",
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966
+  ],
+  "labels": [
+    "Head",
+    "Anatomical neck",
+    "Surgical neck",
+    "Greater tubercle",
+    "Lesser tubercle",
+    "Intertubercular sulcus",
+    "Anteromedial surface",
+    "Anterolateral surface",
+    "Medial border",
+    "Anterior border",
+    "Deltoid tuberosity",
+    "Nutrient foramen",
+    "Medial supracondylar ridge",
+    "Lateral supracondylar ridge",
+    "Coronoid fossa",
+    "Radial fossa",
+    "Medial epicondyle",
+    "Lateral epicondyle",
+    "Trochlea",
+    "Capitulum",
+    "Posterior surface",
+    "Radial groove",
+    "Olecranon fossa"
+  ],
+  "facts": [
+    "The head forms the ball of the shoulder joint. It fits into the glenoid cavity you studied on the scapula.",
+    "The anatomical neck borders the articular surface of the head. Much of the shoulder joint capsule attaches along this margin.",
+    "The surgical neck is where the upper end narrows into the shaft. The axillary nerve passes close behind it.",
+    "A tubercle is a raised bump. Supraspinatus, infraspinatus and teres minor insert on this one.",
+    "The subscapularis tendon attaches here. That rotator cuff muscle turns the upper arm inward.",
+    "A sulcus is a groove. The tendon of the long head of biceps runs through this channel, also called the bicipital groove.",
+    "Anteromedial means toward the front and midline. Coracobrachialis attaches near the middle of the inner shaft, and brachialis arises farther down.",
+    "Anterolateral means toward the front and outside. The lower part of this surface gives origin to brachialis, an elbow flexor.",
+    "The medial border separates the anteromedial and posterior surfaces. It gives attachment to the medial intermuscular septum.",
+    "The anterior border separates the two forward-facing surfaces of the shaft. Its upper part continues from the lateral lip of the bicipital groove.",
+    "A tuberosity is a roughened prominence. The deltoid inserts here and pulls on the humerus to help lift the arm.",
+    "A small opening lets a blood vessel enter the shaft. This marker shows a typical location on the anteromedial surface, since the exact opening varies and is difficult to see on this scan.",
+    "Supracondylar means above a condyle. This ridge continues down from the medial border toward the medial epicondyle.",
+    "This ridge runs toward the lateral epicondyle. Brachioradialis and extensor carpi radialis longus originate along it.",
+    "A fossa is a hollow. The coronoid process of the ulna moves into this space as the elbow bends.",
+    "The front edge of the head of the radius enters this hollow when you bend your elbow.",
+    "An epicondyle is a projection above a condyle. Many wrist and finger flexors share a tendon that originates here.",
+    "Several forearm extensor muscles share a common tendon that attaches to this outer prominence.",
+    "Trochlea means pulley. It fits into the trochlear notch of the ulna to form the hinge of the elbow.",
+    "Capitulum means little head. It meets the head of the radius, which turns during forearm rotation.",
+    "The lateral and medial heads of triceps originate on the back of the humerus, above and below the radial groove respectively.",
+    "The radial nerve travels with the deep artery of the arm in this groove. Its course is marked approximately because the groove is subtle in this photograph.",
+    "This deep hollow receives the olecranon when you straighten your elbow. The small opening here resembles an olecranon aperture, a variation that can connect this fossa to the coronoid fossa."
+  ],
+  "side": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    2,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "anchor": [
+    [
+      -24,
+      25,
+      -31
+    ],
+    [
+      -6,
+      47,
+      -32
+    ],
+    [
+      3,
+      73,
+      16
+    ],
+    [
+      17,
+      30,
+      23
+    ],
+    [
+      -22,
+      35,
+      22
+    ],
+    [
+      -11,
+      41,
+      21
+    ],
+    [
+      1,
+      152,
+      6
+    ],
+    [
+      17,
+      264,
+      -7
+    ],
+    [
+      -6,
+      127,
+      -2
+    ],
+    [
+      10,
+      183,
+      7
+    ],
+    [
+      21,
+      212,
+      -6
+    ],
+    [
+      -2,
+      260,
+      -7
+    ],
+    [
+      -17,
+      398,
+      -4
+    ],
+    [
+      19,
+      400,
+      -6
+    ],
+    [
+      -9,
+      416,
+      0
+    ],
+    [
+      16,
+      417,
+      1
+    ],
+    [
+      -36,
+      430,
+      1
+    ],
+    [
+      34,
+      428,
+      12
+    ],
+    [
+      -11,
+      439,
+      16
+    ],
+    [
+      17,
+      440,
+      25
+    ],
+    [
+      3,
+      294,
+      -27
+    ],
+    [
+      9,
+      199,
+      -21
+    ],
+    [
+      -3,
+      419,
+      -5
+    ]
+  ]
+}
