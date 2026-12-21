@@ -226,7 +226,8 @@ function guess(i) {
   status();
 }
 function hit(x, y) {
-  if (config.starts) return map[Math.floor(y) * W + Math.floor(x)] ?? -1;
+  if (config.starts)
+    return Math.max(-1, map[Math.floor(y) * W + Math.floor(x)] ?? -1);
   let id = -1,
     near = ratio * 12;
   if (dots || tries >= 3)

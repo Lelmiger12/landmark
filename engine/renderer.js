@@ -17,6 +17,8 @@ function unpack(key, Type) {
     (mesh) =>
       new Type(Uint8Array.from(atob(mesh[key]), (c) => c.charCodeAt(0)).buffer),
   );
+  if (key === "positions" && config.positionFactor)
+    return Float32Array.from(arrays[0], (v) => v * config.positionFactor);
   if (!pair) return arrays[0];
   const [radius, ulna] = arrays;
   // Triangles in the second mesh index vertices after the radius.
@@ -80,7 +82,9 @@ let savedPose = "",
   oldFocus = -1,
   oldFrame;
 function render() {
-  const pose = [yaw, pitch, zoom, dx, dy, W, H, split].join("/");
+  const pose = [yaw, pitch, zoom, dx, dy, W, H, split, config.faceLimit].join(
+    "/",
+  );
   if (oldFrame !== frame || savedPose !== pose) {
     let target = focusID;
     focusID = -1;
@@ -142,7 +146,7 @@ function paintBone() {
       79 + 138 * light + 22 * Math.max(0, nz) + 49 * Math.max(0, nx - 0.55),
     );
   }
-  for (let i = 0; i < F.length; i += 3) {
+  for (let i = 0; i < (config.faceLimit ?? F.length); i += 3) {
     let a = F[i],
       b = F[i + 1],
       d = F[i + 2],
@@ -187,6 +191,14 @@ function paintBone() {
           lum[d] * g +
           (((l * 13) % 89) / 89 - 0.5) * 6;
         l *= 4;
+        if (id === -2) {
+          // Hand context is visible but never a quiz target.
+          pixels[l] = m * 0.49;
+          pixels[l + 1] = m * 0.64;
+          pixels[l + 2] = m * 0.73;
+          pixels[l + 3] = 255;
+          continue;
+        }
         pixels[l] = lit ? m * 0.29 : m * 1.04;
         pixels[l + 1] = lit ? m * 1.06 : m;
         pixels[l + 2] = lit ? m * 0.94 : m * 0.932;

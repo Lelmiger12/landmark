@@ -1,5 +1,6 @@
 // BodyParts3D meshes are contiguous, in proximal then distal row order.
 function zone(x, y, z, nz, vertex) {
+  if (vertex >= config.contextStart) return -2;
   return config.starts.findLastIndex((start) => vertex >= start);
 }
 function updateAngle() {
@@ -39,19 +40,43 @@ function setupViews() {
     [-12, -72, -6],
     [-56, -51, 0],
   ];
-  button.onclick = () => {
-    split = !split;
+  const hand = $("hand");
+  const cutoff = F.findIndex((vertex) => vertex >= config.contextStart);
+  let full = true;
+  function frameHand() {
     button.textContent = split ? "Bring together" : "Spread bones";
     button.setAttribute("aria-pressed", String(split));
-    for (let i = 0; i < P.length; i++)
-      P[i] = rest[i] + (split ? 64 * shifts[tag[Math.floor(i / 3)]][i % 3] : 0);
-    config.width = split ? 640 : 490;
-    config.height = split ? 640 : 495;
+    hand.textContent = full ? "Wrist only" : "Full hand";
+    config.faceLimit = full ? F.length : cutoff;
+    const center = [110, -530, 230];
+    for (let i = 0; i < P.length; i++) {
+      const id = tag[Math.floor(i / 3)];
+      const shift = full
+        ? -center[i % 3]
+        : split && id >= 0
+          ? shifts[id][i % 3]
+          : 0;
+      P[i] = rest[i] + 64 * shift;
+    }
+    config.width = full ? 1190 : split ? 640 : 490;
+    config.height = full ? 1750 : split ? 640 : 495;
     zoom = 1;
     dx = dy = 0;
     preview(-1);
-    draw();
+  }
+  let beforeSpread = true;
+  button.onclick = () => {
+    if (!split) beforeSpread = full;
+    split = !split;
+    full = split ? false : beforeSpread;
+    frameHand();
   };
+  hand.onclick = () => {
+    full = !full;
+    split = false;
+    frameHand();
+  };
+  frameHand();
 }
 // Keep dots inside the visible silhouette, even on overlapping bones.
 function placeVisiblePins(regions) {
@@ -59,7 +84,7 @@ function placeVisiblePins(regions) {
     const v = P.length + 3 * i;
     pins[i] = v;
     V[v] = -1;
-    if (pixels.length < Math.max(90 * ratio * ratio, scale * scale * 300))
+    if (pixels.length < Math.max(24 * ratio * ratio, scale * scale * 300))
       return;
     let x = 0,
       y = 0;

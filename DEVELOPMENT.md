@@ -35,3 +35,9 @@ The eight extracted surfaces were resurfaced, smoothed, simplified, oriented fin
 The starts array gives the first vertex of each carpal in label order. No triangle spans bones. The renderer uses visible pixels to position each dot, so a hidden bone does not put a dot on its neighbor. Reference matches in label order are scaphoid (FMA 24435), lunate (24437), triquetrum (24439), pisiform (24441), trapezium (24443), trapezoid (23725), capitate (24446) and hamate (24448).
 
 Verify all eight targets in both grouped and spread mode. From the palmar view with fingers up, the thumb side is on the right. Switch to dorsal to see the triquetrum without the pisiform in front of it.
+
+### Hand context
+
+The same BodyParts3D file supplies the five metacarpals and 14 phalanges. These blue-gray guides follow the eight carpals in the mesh. The first guide vertex is contextStart. Guide triangles must follow all target triangles. A tag of -2 renders the guides without adding answers or attempts. Wrist only and Spread bones omit guide faces. The positionFactor of 3 allows the entire hand to fit the signed 16-bit format. Multiply decoded positions by that factor before applying the usual 1/64 scale.
+
+Test all eight bones at full size, wrist only and spread. Click a finger during a quiz and verify the attempt count stays unchanged. Return to full hand and check the thumb is on the right in palmar view and on the left in dorsal view.
