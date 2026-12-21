@@ -420,3 +420,14 @@ body.clavicle nav#views {
     padding: 6px 5px;
   }
 }
+
+.carpals #views {
+  display: grid;
+  grid-template-columns: auto auto;
+}
+@media (max-width: 800px) {
+  .carpals .tools {
+    display: flex;
+    bottom: 6px;
+  }
+}

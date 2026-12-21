@@ -25,3 +25,13 @@ Use an existing quiz with similar geometry as a template. Add the model, configu
 2. On desktop and mobile, select every study item and check the highlighted surface and notes. Verify the mixed forearm views show both bones.
 3. Test a wrong guess, retry, score, review, and exit. Cancel an exit once. Switch quizzes during loading.
 4. Download an offline copy, disconnect, and open a quiz from the downloaded file.
+
+## Carpal model
+
+The right wrist comes from [BodyParts3D Hand bones](https://commons.wikimedia.org/wiki/File:BodyParts3D_Hand_bones.stl), © The Database Center for Life Science (DBCLS). The adapted mesh and highlighted homepage preview are licensed under [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Keep these credits and links with the assets.
+
+The eight extracted surfaces were resurfaced, smoothed, simplified, oriented fingers up and slightly separated for visibility. Spread bones exaggerates that spacing. The model is for identification, not distance measurements.
+
+The starts array gives the first vertex of each carpal in label order. No triangle spans bones. The renderer uses visible pixels to position each dot, so a hidden bone does not put a dot on its neighbor. Reference matches in label order are scaphoid (FMA 24435), lunate (24437), triquetrum (24439), pisiform (24441), trapezium (24443), trapezoid (23725), capitate (24446) and hamate (24448).
+
+Verify all eight targets in both grouped and spread mode. From the palmar view with fingers up, the thumb side is on the right. Switch to dorsal to see the triquetrum without the pisiform in front of it.
