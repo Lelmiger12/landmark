@@ -1,0 +1,520 @@
+{
+  "header": "<header><div class=\"logo\">Landmark</div><span>Right hip bone</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "tolerance": 3,
+  "smoothTags": true,
+  "name": "hip",
+  "title": "Explore the hip bone",
+  "initial": 0,
+  "width": 360,
+  "height": 500,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966
+  ],
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Lateral</button><button>Medial</button></nav>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b>Right hip bone",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Right hip bone. Reoriented, selectively subdivided and compressed. Adapted meshes and previews share this license. Highlighted regions are approximate.",
+  "labels": [
+    "Iliac crest",
+    "Anterior superior iliac spine",
+    "Anterior inferior iliac spine",
+    "Posterior superior iliac spine",
+    "Posterior inferior iliac spine",
+    "Greater sciatic notch",
+    "Ischial spine",
+    "Lesser sciatic notch",
+    "Ischial tuberosity",
+    "Acetabulum",
+    "Iliac fossa",
+    "Auricular surface",
+    "Pubic symphyseal surface",
+    "Superior pubic ramus",
+    "Inferior pubic ramus",
+    "Obturator foramen",
+    "Gluteal surface of ilium"
+  ],
+  "facts": [
+    "The curved upper rim spans the front and back spines. It provides attachment for the abdominal wall.",
+    "This palpable front point anchors sartorius and the inguinal ligament.",
+    "The straight head of rectus femoris originates just above the hip socket.",
+    "This rear projection lies deep to a common lower-back dimple.",
+    "This smaller rear projection sits just above the greater sciatic notch.",
+    "The larger indentation above the ischial spine becomes a passage for the piriformis and sciatic nerve when bridged by ligaments.",
+    "This sharp projection separates the two sciatic notches. The sacrospinous ligament attaches here.",
+    "The smaller indentation below the spine guides the obturator internus tendon.",
+    "This rough sitting surface bears weight when seated and anchors most hamstrings.",
+    "The cup on the outer surface receives the femoral head. All three parts of the hip bone contribute to it.",
+    "This broad internal concavity gives origin to iliacus, a hip flexor.",
+    "This ear-shaped area meets the sacrum at the sacroiliac joint.",
+    "This medial face meets the opposite pubis across a fibrocartilaginous disc.",
+    "The upper bar of the pubis links its body to the hip socket.",
+    "The lower branch runs from the pubic body toward the ischium.",
+    "The highlighted rim outlines a large opening between the pubis and ischium. A membrane covers most of it.",
+    "The broad outer wing provides origins for the gluteal muscles."
+  ],
+  "anchor": [
+    [
+      -88.0,
+      33.0,
+      2.0
+    ],
+    [
+      -107.2,
+      154.0,
+      121.0
+    ],
+    [
+      -67.3,
+      239.0,
+      75.0
+    ],
+    [
+      18.2,
+      133.0,
+      -123.0
+    ],
+    [
+      21.0,
+      208.0,
+      -68.0
+    ],
+    [
+      -16.8,
+      230.0,
+      -27.0
+    ],
+    [
+      35.7,
+      303.0,
+      -64.0
+    ],
+    [
+      2.3,
+      326.0,
+      -59.0
+    ],
+    [
+      -4.8,
+      399.0,
+      -53.0
+    ],
+    [
+      23.1,
+      303.0,
+      25.0
+    ],
+    [
+      -47.5,
+      118.0,
+      -1.0
+    ],
+    [
+      40.2,
+      167.0,
+      -86.0
+    ],
+    [
+      122.4,
+      350.0,
+      114.0
+    ],
+    [
+      60.0,
+      327.0,
+      104.7
+    ],
+    [
+      101.0,
+      391.0,
+      71.8
+    ],
+    [
+      46.5,
+      379.0,
+      -22.0
+    ],
+    [
+      -28.8,
+      139.0,
+      -21.0
+    ]
+  ],
+  "side": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    0,
+    0,
+    3,
+    2
+  ],
+  "aliases": {
+    "Anterior superior iliac spine": [
+      "ASIS"
+    ],
+    "Anterior inferior iliac spine": [
+      "AIIS"
+    ],
+    "Posterior superior iliac spine": [
+      "PSIS"
+    ],
+    "Posterior inferior iliac spine": [
+      "PIIS"
+    ],
+    "Ischial tuberosity": [
+      "sit bone"
+    ],
+    "Acetabulum": [
+      "acetabular socket"
+    ],
+    "Auricular surface": [
+      "auricular surface of ilium"
+    ],
+    "Pubic symphyseal surface": [
+      "symphyseal surface",
+      "symphysial surface",
+      "pubic symphysis"
+    ],
+    "Superior pubic ramus": [
+      "superior ramus of pubis"
+    ],
+    "Inferior pubic ramus": [
+      "inferior ramus of pubis"
+    ],
+    "Gluteal surface of ilium": [
+      "gluteal surface"
+    ]
+  },
+  "regions": [
+    [
+      15,
+      [
+        6.7,
+        95.0,
+        -111.0
+      ],
+      [
+        1.8,
+        69.0,
+        -82.0
+      ],
+      [
+        -26.5,
+        47.0,
+        -56.0
+      ],
+      [
+        -63.5,
+        30.0,
+        -26.0
+      ],
+      [
+        -88.0,
+        33.0,
+        2.0
+      ],
+      [
+        -108.7,
+        47.0,
+        36.0
+      ],
+      [
+        -118.9,
+        71.0,
+        69.0
+      ],
+      [
+        -118.5,
+        104.0,
+        101.0
+      ]
+    ],
+    [
+      24,
+      [
+        -107.2,
+        154.0,
+        121.0
+      ]
+    ],
+    [
+      19,
+      [
+        -67.3,
+        239.0,
+        75.0
+      ]
+    ],
+    [
+      22,
+      [
+        18.2,
+        133.0,
+        -123.0
+      ]
+    ],
+    [
+      17,
+      [
+        21.0,
+        208.0,
+        -68.0
+      ]
+    ],
+    [
+      11,
+      [
+        7.0,
+        206.0,
+        -47.0
+      ],
+      [
+        -4.2,
+        216.0,
+        -34.0
+      ],
+      [
+        -16.8,
+        230.0,
+        -27.0
+      ],
+      [
+        -26.4,
+        251.0,
+        -35.0
+      ],
+      [
+        -4.0,
+        283.0,
+        -50.0
+      ]
+    ],
+    [
+      13,
+      [
+        35.7,
+        303.0,
+        -64.0
+      ]
+    ],
+    [
+      9,
+      [
+        10.3,
+        318.0,
+        -57.0
+      ],
+      [
+        2.3,
+        326.0,
+        -59.0
+      ],
+      [
+        -4.7,
+        335.0,
+        -62.0
+      ]
+    ],
+    [
+      35,
+      [
+        -7.3,
+        381.0,
+        -56.0
+      ],
+      [
+        -4.8,
+        399.0,
+        -53.0
+      ],
+      [
+        5.4,
+        415.0,
+        -46.0
+      ]
+    ],
+    [
+      55,
+      [
+        24.9,
+        300.0,
+        1.0
+      ],
+      [
+        23.1,
+        303.0,
+        25.0
+      ],
+      [
+        12.7,
+        306.0,
+        51.0
+      ]
+    ],
+    [
+      67,
+      [
+        -72.6,
+        129.0,
+        35.0
+      ],
+      [
+        -47.5,
+        118.0,
+        -1.0
+      ],
+      [
+        -3.4,
+        117.0,
+        -26.0
+      ]
+    ],
+    [
+      29,
+      [
+        59.6,
+        139.0,
+        -105.0
+      ],
+      [
+        40.2,
+        167.0,
+        -86.0
+      ],
+      [
+        47.0,
+        190.0,
+        -65.0
+      ]
+    ],
+    [
+      18,
+      [
+        120.7,
+        339.0,
+        123.0
+      ],
+      [
+        122.4,
+        350.0,
+        114.0
+      ],
+      [
+        121.5,
+        361.0,
+        104.0
+      ]
+    ],
+    [
+      15,
+      [
+        39.0,
+        313.0,
+        91.1
+      ],
+      [
+        60.0,
+        327.0,
+        104.7
+      ],
+      [
+        82.0,
+        336.0,
+        125.0
+      ]
+    ],
+    [
+      14,
+      [
+        110.0,
+        369.0,
+        108.5
+      ],
+      [
+        101.0,
+        391.0,
+        71.8
+      ],
+      [
+        84.0,
+        405.0,
+        45.0
+      ]
+    ],
+    [
+      9,
+      [
+        87.5,
+        345.0,
+        73.0
+      ],
+      [
+        33.5,
+        329.0,
+        49.0
+      ],
+      [
+        35.4,
+        336.0,
+        19.0
+      ],
+      [
+        39.5,
+        356.0,
+        -9.0
+      ],
+      [
+        46.5,
+        379.0,
+        -22.0
+      ],
+      [
+        70.5,
+        395.0,
+        -4.0
+      ],
+      [
+        97.1,
+        391.0,
+        36.0
+      ],
+      [
+        103.6,
+        370.0,
+        59.0
+      ]
+    ],
+    [
+      61,
+      [
+        -5.2,
+        140.0,
+        -56.0
+      ],
+      [
+        -28.8,
+        139.0,
+        -21.0
+      ],
+      [
+        -76.7,
+        146.0,
+        24.0
+      ]
+    ]
+  ],
+  "hint": "Rotate the model to find the named landmark.",
+  "studyHint": "Select a dot or choose a landmark below to see its location."
+}

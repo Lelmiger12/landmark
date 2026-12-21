@@ -421,35 +421,35 @@ body.clavicle nav#views {
   }
 }
 
-.hand #views,
-.carpals #views {
+:is(.hand, .foot) #views,
+:is(.carpals, .tarsals, .hip, .patella) #views {
   display: grid;
   grid-template-columns: auto auto;
 }
 @media (max-width: 800px) {
-  .hand .tools,
-  .carpals .tools {
+  :is(.hand, .foot) .tools,
+  :is(.carpals, .tarsals, .hip, .patella) .tools {
     display: flex;
     bottom: 6px;
   }
 }
 
-.hand #set {
+:is(.hand, .foot) #set {
   padding: 9px 6px;
   font-size: 12px;
 }
-.hand #set:disabled {
+:is(.hand, .foot) #set:disabled {
   opacity: 0.8;
 }
-.hand .line:disabled {
+:is(.hand, .foot) .line:disabled {
   opacity: 1;
   cursor: default;
 }
-.hand h1 {
+:is(.hand, .foot) h1 {
   font-size: clamp(21px, 2vw, 26px);
 }
 @media (max-width: 400px) {
-  .hand #set {
+  :is(.hand, .foot) #set {
     max-width: 115px;
     font-size: 11px;
   }
@@ -547,5 +547,16 @@ body.clavicle nav#views {
   }
   .recalling .prompt {
     padding: 12px;
+  }
+}
+
+/* Leave the crest and lower pole clear of the view and zoom controls. */
+@media (max-width: 800px) {
+  :is(.hip, .patella) #views {
+    grid-template-columns: repeat(4, auto);
+  }
+  :is(.hip, .patella) canvas {
+    top: 44px;
+    height: calc(100% - 94px);
   }
 }

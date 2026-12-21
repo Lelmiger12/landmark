@@ -42,6 +42,8 @@ function normalizeName(value) {
     .replace(/[^a-z0-9]+/g, " ")
     .trim()
     .replace(/^(the|a) /, "")
+    .replace(/\bmetatarsophalangeal\b/g, "mtp")
+    .replace(/\b(big toe|hallux)\b/g, "great toe")
     .replace(/\bmetacarpophalangeal\b/g, "mcp")
     .replace(/\bproximal interphalangeal\b/g, "pip")
     .replace(/\bdistal interphalangeal\b/g, "dip")
@@ -54,8 +56,10 @@ function normalizeName(value) {
         ["i", "ii", "iii", "iv", "v"][parseInt(x) - 1] ||
         { first: "i", second: "ii", third: "iii", fourth: "iv", fifth: "v" }[x],
     )
-    .replace(/\b(i{1,3}|iv|v) metacarpal\b/g, "metacarpal $1")
-    .replace(/\b(mcp|pip|dip|ip) joint\b/g, "$1")
+    .replace(/\b(i{1,3}|iv|v) (metacarpal|metatarsal)\b/g, "$2 $1")
+    .replace(/\b(mcp|mtp|pip|dip|ip) joint\b/g, "$1")
+    .replace(/\bi toe\b/g, "great toe")
+    .replace(/\bv toe\b/g, "little toe")
     .replace(/\bof (?:the )?/g, "")
     .trim();
 }
@@ -96,7 +100,7 @@ const adjectives = {
   clavicle: "clavicular",
 };
 function acceptedNames(label) {
-  const names = [label, ...(aliases[label] || [])];
+  const names = [label, ...(config.aliases?.[label] || aliases[label] || [])];
   const base = label.toLowerCase();
   if (base.includes("margin")) names.push(base.replace("margin", "border"));
   if (base.includes(" · "))
