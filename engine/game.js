@@ -18,12 +18,275 @@ let state = "study",
   total = labels.length,
   wrong = new Set(),
   pending = false;
+// Typed recall uses the same timer, review list, score colors and practice pool.
+let hard = false,
+  target = -1,
+  savedDots = true;
+const recalling = () => hard && state === "quiz";
+const answer = $("answer");
+const chooseMode = (value) => {
+  hard = value;
+  $("regular").setAttribute("aria-pressed", String(!hard));
+  $("hard").setAttribute("aria-pressed", String(hard));
+  status();
+};
+$("regular").onclick = () => chooseMode(false);
+$("hard").onclick = () => chooseMode(true);
+
+function normalizeName(value) {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/['’]s\b/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+    .replace(/^(the|a) /, "")
+    .replace(/\bmetacarpophalangeal\b/g, "mcp")
+    .replace(/\bproximal interphalangeal\b/g, "pip")
+    .replace(/\bdistal interphalangeal\b/g, "dip")
+    .replace(/\binterphalangeal\b/g, "ip")
+    .replace(/\b(pinky|pinkie|small finger)\b/g, "little")
+    .replace(/\b(index|middle|ring|little) finger\b/g, "$1")
+    .replace(
+      /\b(first|second|third|fourth|fifth|[1-5](?:st|nd|rd|th)?)\b/g,
+      (x) =>
+        ["i", "ii", "iii", "iv", "v"][parseInt(x) - 1] ||
+        { first: "i", second: "ii", third: "iii", fourth: "iv", fifth: "v" }[x],
+    )
+    .replace(/\b(i{1,3}|iv|v) metacarpal\b/g, "metacarpal $1")
+    .replace(/\b(mcp|pip|dip|ip) joint\b/g, "$1")
+    .replace(/\bof (?:the )?/g, "")
+    .trim();
+}
+const aliases = {
+  "Glenoid cavity": ["glenoid fossa"],
+  "Scapular notch": ["suprascapular notch"],
+  "Spine of scapula": ["scapular spine", "spine"],
+  "Intertubercular sulcus": ["bicipital groove", "intertubercular groove"],
+  "Radial groove": ["spiral groove"],
+  "Dorsal tubercle of radius (Lister’s)": [
+    "Lister's tubercle",
+    "dorsal tubercle of radius",
+    "dorsal tubercle",
+  ],
+  Olecranon: ["olecranon process"],
+  Triquetrum: ["triquetral"],
+  "Tibial tuberosity": ["tibial tubercle"],
+  "Inferior articular surface of tibia": ["tibial plafond"],
+  "Anterior border of tibia": ["tibial crest", "anterior crest of tibia"],
+  "Apex of fibular head": ["styloid process of fibula"],
+  "Groove for subclavius muscle": [
+    "subclavian groove",
+    "groove for subclavius",
+  ],
+  "Impression for costoclavicular ligament": [
+    "costoclavicular impression",
+    "rhomboid fossa",
+  ],
+};
+const adjectives = {
+  radius: "radial",
+  ulna: "ulnar",
+  tibia: "tibial",
+  fibula: "fibular",
+  femur: "femoral",
+  humerus: "humeral",
+  scapula: "scapular",
+  clavicle: "clavicular",
+};
+function acceptedNames(label) {
+  const names = [label, ...(aliases[label] || [])];
+  const base = label.toLowerCase();
+  if (base.includes("margin")) names.push(base.replace("margin", "border"));
+  if (base.includes(" · "))
+    names.push(base.split(" · ").reverse().join(" of "));
+  const digit = base.match(/^(thumb|index|middle|ring|little) (.+)$/);
+  if (digit) names.push(digit[2] + " of " + digit[1]);
+  for (const [bone, adj] of Object.entries(adjectives)) {
+    const suffix = " of " + bone;
+    if (base.endsWith(suffix)) {
+      const short = base.slice(0, -suffix.length);
+      names.push(adj + " " + short);
+      if (config.name === bone) names.push(short);
+    }
+    if (base.startsWith(adj + " ")) {
+      const short = base.slice(adj.length + 1);
+      names.push(short + suffix);
+      if (config.name === bone) names.push(short);
+    }
+    if (config.name === bone && !base.includes(adj) && !base.includes(bone)) {
+      names.push(adj + " " + base, base + suffix);
+    }
+  }
+  return new Set(names.map(normalizeName));
+}
+const answers = labels.map(acceptedNames);
+function clue(i) {
+  const words = labels[i]
+    .toLowerCase()
+    .match(/[a-z]+/g)
+    .filter((w) => w.length > 2 && !["the", "for"].includes(w));
+  const sentence = facts[i].split(/(?<=\.)\s/)[0];
+  return sentence.replace(
+    new RegExp("\\b(?:" + words.join("|") + ")\\b", "gi"),
+    "____",
+  );
+}
+function spelling(i) {
+  return labels[i].replace(/[A-Za-z]+/g, (word) =>
+    /^(of|for|the)$/i.test(word)
+      ? word
+      : word[0].toUpperCase() + "_".repeat(word.length - 1),
+  );
+}
+function feedback(message, kind = "") {
+  $("feedback").textContent = message;
+  $("feedback").dataset.kind = kind;
+}
+function hardStatus() {
+  const live = recalling();
+  $("difficulty").hidden = state !== "study";
+  $("recall").hidden = !live;
+  $("mode").hidden = live;
+  document.body.classList.toggle("recalling", live);
+  if (!hard) return;
+  if (state === "study") {
+    $("hint").textContent =
+      "Pick a dot, type its name and press Enter. You get three tries and a hint after each miss.";
+    $("start").textContent = "Start hard mode　→";
+    return;
+  }
+  const missed = finished.filter((i) => scores[i] === 4).length;
+  $("count").textContent = finished.length + " / " + total + " completed";
+  if (!live) {
+    dots = savedDots;
+    $("hint").textContent =
+      total -
+      missed +
+      " of " +
+      total +
+      " named within three tries. " +
+      missed +
+      " revealed. Select an answer to review it.";
+    if (last >= 0)
+      $("caption").textContent =
+        scores[last] === 4
+          ? "Answer revealed"
+          : "Correct · Try " + scores[last] + " of 3";
+    return;
+  }
+  const group = config.surface ? ["Bones", "Joints", "Landmarks"][layer] : "";
+  $("tag").textContent = "Hard mode" + (group ? "　/　" + group : "");
+  $("title").textContent = target < 0 ? "Choose a dot" : "Name this structure";
+  $("hint").textContent =
+    target < 0
+      ? "Select a white dot on the model. Rotate to find more."
+      : "Type your answer and press Enter.";
+  answer.hidden = target < 0;
+  $("locate").textContent =
+    target < 0 ? "Find an unanswered dot" : "Show selected dot";
+  $("caption").textContent =
+    last < 0
+      ? "Hard mode"
+      : scores[last] === 4
+        ? "Answer revealed"
+        : "Last answer";
+  if (last < 0) {
+    $("term").textContent = "Three tries per dot";
+    $("note").textContent =
+      "A miss unlocks a hint. After three misses, the answer appears here for review.";
+  }
+}
+function chooseDot(i) {
+  if (target >= 0) {
+    answer.focus();
+    return;
+  }
+  if (!queue.includes(i)) return;
+  target = i;
+  hover = -1;
+  tries = 0;
+  answer.value = "";
+  feedback("Try 1 of 3");
+  hardStatus();
+  redraw();
+  answer.focus();
+}
+$("locate").onclick = () => {
+  const previous = last;
+  show(target < 0 ? queue[0] : target);
+  last = previous;
+  explain(previous);
+  selected = -1;
+  preview(-1);
+  const hint = $("hint").textContent;
+  hardStatus();
+  if (tries) $("hint").textContent = hint;
+  if (target >= 0) answer.focus();
+};
+function shake() {
+  const panel = document.querySelector("main");
+  panel.getAnimations().forEach((a) => a.cancel());
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
+    panel.animate(
+      [0, -6, 6, -5, 5, -3, 3, 0].map((x) => ({
+        transform: "translateX(" + x + "px)",
+      })),
+      { duration: 500 },
+    );
+}
+answer.onkeydown = (e) => {
+  if (e.key !== "Enter" || e.isComposing) return;
+  e.preventDefault();
+  if (e.repeat || !recalling() || target < 0 || !answer.value.trim()) return;
+  const i = target,
+    ok = answers[i].has(normalizeName(answer.value));
+  tries++;
+  answer.value = "";
+  if (!ok) {
+    shake();
+    if (tries < 3) {
+      feedback("Incorrect · Next try " + (tries + 1) + " of 3", "wrong");
+      $("hint").textContent =
+        tries === 1 ? "Hint 1 · " + clue(i) : "Hint 2 · " + spelling(i);
+      return;
+    }
+  }
+  scores[i] = ok ? tries : 4;
+  finished.push(i);
+  queue.splice(queue.indexOf(i), 1);
+  last = i;
+  target = -1;
+  selected = -1;
+  hover = -1;
+  answer.blur();
+  const result = ok
+    ? "Correct · Try " + tries + " of 3"
+    : "Incorrect · 3 of 3 used";
+  feedback(result + " · " + labels[i], ok ? "correct" : "wrong");
+  tries = 0;
+  if (!queue.length) {
+    tick();
+    state = "done";
+  }
+  explain(last);
+  preview(-1);
+  status();
+  if (state === "done") {
+    $("caption").textContent = result + (ok ? "" : " · Answer revealed");
+    $("hint").textContent =
+      result + " · " + labels[i] + ". " + $("hint").textContent;
+  }
+};
+
 function draw() {
   pending = false;
-  focusID = hover >= 0 ? hover : selected;
+  focusID = recalling() ? target : hover >= 0 ? hover : selected;
   render();
   ctx.putImageData(frame, 0, 0);
   for (let i of all) {
+    if (recalling() && !scores[i] && !queue.includes(i)) continue;
     let hint = state === "quiz" && tries >= 3 && i === queue[0];
     if (!visible(i) || (!dots && !hint && i !== focusID && !scores[i]))
       continue;
@@ -33,7 +296,9 @@ function draw() {
       r = ratio * (i === focusID ? 5.4 : zoom > 1.5 ? 4.8 : 3.6);
     ctx.beginPath();
     ctx.arc(x, y, r, 0, 7);
-    ctx.fillStyle = wrong.has(i) ? "#798b9c" : colors[scores[i] || 0];
+    ctx.fillStyle = wrong.has(i)
+      ? "#798b9c"
+      : colors[Math.min(3, scores[i] || 0)];
     ctx.fill();
     ctx.lineWidth = ratio * 1.7;
     ctx.strokeStyle = "#173447";
@@ -83,6 +348,11 @@ function explain(i) {
     $("term").textContent = "What does it do?";
 }
 function preview(i) {
+  if (recalling()) {
+    hover = -1;
+    redraw();
+    return;
+  }
   if (hover === i && i >= 0) return;
   hover = i;
   explain(i >= 0 ? i : last);
@@ -100,24 +370,25 @@ function list() {
         studyItems().length +
         (config.surface ? " targets" : config.starts ? " bones" : " landmarks")
       : state === "quiz"
-        ? "Found · " + finished.length + " / " + total
+        ? (hard ? "Completed · " : "Found · ") + finished.length + " / " + total
         : "Review your answers";
   if (state === "quiz" && !finished.length)
-    $("list").textContent = "Your correct answers will appear here.";
+    $("list").textContent = "Your answers will appear here.";
   const entries = state === "study" ? studyItems() : [...finished].reverse();
   for (let [position, i] of entries.entries()) {
     let b = document.createElement("button");
     b.className = "line" + (i === selected ? " on" : "");
     b.innerHTML =
       '<span style="color:' +
-      (scores[i] ? colors[scores[i]] : "#a3b6c9") +
+      (scores[i] ? colors[Math.min(3, scores[i])] : "#a3b6c9") +
       '">' +
       (scores[i] ? "●" : String(position + 1).padStart(2, "0")) +
       "</span>" +
       labels[i] +
       "<i>↗</i>";
+    if (scores[i] === 4) b.append(" · Revealed");
     b.onclick = () => show(i);
-    if (config.surface && state === "quiz") b.disabled = true;
+    if ((config.surface || hard) && state === "quiz") b.disabled = true;
     $("list").append(b);
   }
 }
@@ -173,13 +444,22 @@ function status() {
           finished.filter((i) => scores[i] > 1).length +
           ")　→";
   if (typeof handStatus === "function") handStatus();
+  hardStatus();
   list();
 }
 function begin(pool = studyItems()) {
+  if (hard && state === "study") savedDots = dots;
   queue = [...pool];
   for (let i = queue.length - 1; i > 0; i--) {
     let j = Math.floor(Math.random() * (i + 1));
     [queue[i], queue[j]] = [queue[j], queue[i]];
+  }
+  if (hard && config.surface) queue.sort((a, b) => section(a) - section(b));
+  if (hard) {
+    dots = true;
+    target = -1;
+    feedback("");
+    answer.value = "";
   }
   total = queue.length;
   state = "quiz";
@@ -188,6 +468,7 @@ function begin(pool = studyItems()) {
   scores = [];
   wrong.clear();
   tries = 0;
+  if (hard) explain(-1);
   started = performance.now();
   tick();
   view();
@@ -201,6 +482,7 @@ function guess(i) {
     list();
     return;
   }
+  if (recalling()) return chooseDot(i);
   if (scores[i] || wrong.has(i)) return;
   if (i !== queue[0]) {
     wrong.add(i);
@@ -232,6 +514,20 @@ function guess(i) {
   status();
 }
 function hit(x, y) {
+  if (recalling()) {
+    let best = ratio * 12,
+      id = -1;
+    for (const i of queue) {
+      if (!visible(i)) continue;
+      const a = pins[i],
+        d = Math.hypot(V[a] - x, V[a + 1] - y);
+      if (d < best) {
+        best = d;
+        id = i;
+      }
+    }
+    return id;
+  }
   if (config.starts)
     return Math.max(-1, map[Math.floor(y) * W + Math.floor(x)] ?? -1);
   if (config.hitRegion) return config.hitRegion(x, y);
@@ -343,6 +639,11 @@ $("mode").onclick = () => {
   redraw();
 };
 $("study").onclick = () => {
+  if (hard) {
+    if (state !== "study") dots = savedDots;
+    target = -1;
+    answer.value = "";
+  }
   state = "study";
   scores = [];
   finished = [];

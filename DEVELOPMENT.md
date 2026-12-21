@@ -57,3 +57,9 @@ Tibia, Fibula and Tibia + Fibula share quizzes/lowerleg.js. The leg card loads b
 The left [tibia](https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/blob/main/assets/BodyParts3D_data/stl/FMA24478.stl) and [fibula](https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/blob/main/assets/BodyParts3D_data/stl/FMA24481.stl) are BodyParts3D, © The Database Center for Life Science licensed under [CC Attribution-Share Alike 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). STL conversion by Kevin Mattheus Moerman. The adapted meshes and rendered previews use the same license. Geometry was smoothed with one Loop subdivision, reoriented from source coordinates to (x − 85, 452 − z, −y − 70), and compressed. The 14 tibial and 8 fibular highlights are approximate educational regions, especially subtle ridges and articular margins.
 
 Check all 22 targets in mixed and individual rounds with and without dots. Test Knee and Ankle zoom, separation, orientation presets, the retry round, and offline loading. The two leg models are fetched only when needed.
+
+## Regular and Hard mode
+
+Regular mode retains the timed location game. In Hard mode, players choose an unanswered dot and name it with Enter. A selected dot stays active until answered or revealed. The first miss masks label words in an anatomy clue. The second gives a spelling pattern. The third reveals the answer. Scores 1–3 record the successful try, and 4 records a reveal. Scores above 1 are included in Practice missed. Reduced-motion preferences suppress the 500 ms shake.
+
+Keep accepted terminology in acceptedNames and aliases in engine/game.js. The hand cycles through bones, joints and landmark layers in that order so overlapping surfaces are unambiguous. Check blank input, keyboard repeat, missed-only rounds, the hint sequence, hover privacy, locating a hidden dot and switching back through Study mode. Test both phone and desktop layouts and the saved offline copy.
