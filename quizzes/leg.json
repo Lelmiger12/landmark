@@ -1,0 +1,21 @@
+{
+  "name": "leg",
+  "initial": 0,
+  "title": "Explore the lower leg",
+  "hint": "Rotate to find the landmark. Use Knee or Ankle to zoom in.",
+  "height": 415,
+  "width": 185,
+  "smoothTags": false,
+  "tolerance": 3,
+  "header": "<header><div class=\"logo\">Landmark</div><span>Lower leg　/　Left tibia + fibula</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Medial</button><button>Lateral</button><button>Top</button><button>Bottom</button></nav><div class=\"detail\"><button id=\"knee\">Knee +</button><button id=\"ankle\">Ankle +</button><button id=\"split\" aria-pressed=\"false\">Separate</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b>Left tibia + fibula · 3D",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Left tibia FMA24478 and fibula FMA24481. Reoriented, smoothed and compressed. Meshes and previews share this license. Highlighted regions are approximate.",
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966
+  ],
+  "studyHint": "Select a landmark below or drag to rotate. Use Top and Bottom to see the joint surfaces."
+}

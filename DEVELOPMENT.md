@@ -49,3 +49,11 @@ Hand reuses models/carpals.json and the same CC BY-SA 2.1 Japan attribution for 
 Keep boneStarts and axes in mesh order. Each axis maps a point in the centered hand to a fraction along that bone from proximal to distal. The end regions are approximate study targets. Joint selection covers the adjacent ends and the narrow gap between them. For the six landmark questions, the index metacarpal and index proximal phalanx demonstrate the base, shaft and head. These regions are not measurements of cartilage or clinical joint margins.
 
 Test each practice set and All 39 on phone and desktop layouts. Check that switching layers keeps the score, retries and last-answer notes. Verify both Hand and Carpals load offline from a single copy of the model.
+
+## Lower leg
+
+Tibia, Fibula and Tibia + Fibula share quizzes/lowerleg.js. The leg card loads both individual configurations in tibia-first order and combines the targets. Keep the two model files in the same coordinate frame. Only the individual camera centers and the optional separation control change their relative display. The medial, lateral, top and bottom presets separate the pair so the facing surfaces can be selected. Anterior and posterior restore the aligned view.
+
+The left [tibia](https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/blob/main/assets/BodyParts3D_data/stl/FMA24478.stl) and [fibula](https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/blob/main/assets/BodyParts3D_data/stl/FMA24481.stl) are BodyParts3D, © The Database Center for Life Science licensed under [CC Attribution-Share Alike 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). STL conversion by Kevin Mattheus Moerman. The adapted meshes and rendered previews use the same license. Geometry was smoothed with one Loop subdivision, reoriented from source coordinates to (x − 85, 452 − z, −y − 70), and compressed. The 14 tibial and 8 fibular highlights are approximate educational regions, especially subtle ridges and articular margins.
+
+Check all 22 targets in mixed and individual rounds with and without dots. Test Knee and Ankle zoom, separation, orientation presets, the retry round, and offline loading. The two leg models are fetched only when needed.

@@ -454,3 +454,13 @@ body.clavicle nav#views {
     font-size: 11px;
   }
 }
+
+:is(.tibia, .fibula, .leg) #views {
+  display: grid;
+  grid-template-columns: auto auto;
+}
+@media (max-width: 800px) {
+  :is(.tibia, .fibula, .leg) #views {
+    grid-template-columns: auto;
+  }
+}
