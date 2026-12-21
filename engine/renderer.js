@@ -175,8 +175,9 @@ function paintBone() {
           l = j * W + k;
         if (depth[l] >= Z) continue;
         depth[l] = Z;
-        let id = (map[l] =
-            config.smoothTags && tag[a] === tag[b] && tag[b] === tag[d]
+        let id = (map[l] = config.surface
+            ? config.surface(a, b, d, h, f, g)
+            : config.smoothTags && tag[a] === tag[b] && tag[b] === tag[d]
               ? tag[a]
               : zone(
                   (h * P[A] + f * P[B] + g * P[C]) / 64,

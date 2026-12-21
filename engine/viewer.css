@@ -421,13 +421,36 @@ body.clavicle nav#views {
   }
 }
 
+.hand #views,
 .carpals #views {
   display: grid;
   grid-template-columns: auto auto;
 }
 @media (max-width: 800px) {
+  .hand .tools,
   .carpals .tools {
     display: flex;
     bottom: 6px;
+  }
+}
+
+.hand #set {
+  padding: 9px 6px;
+  font-size: 12px;
+}
+.hand #set:disabled {
+  opacity: 0.8;
+}
+.hand .line:disabled {
+  opacity: 1;
+  cursor: default;
+}
+.hand h1 {
+  font-size: clamp(21px, 2vw, 26px);
+}
+@media (max-width: 400px) {
+  .hand #set {
+    max-width: 115px;
+    font-size: 11px;
   }
 }

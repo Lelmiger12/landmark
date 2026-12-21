@@ -1,0 +1,537 @@
+{
+  "name": "hand",
+  "initial": 0,
+  "title": "Explore the hand",
+  "hint": "Select the named structure. Blue-gray bones are guides.",
+  "height": 1750,
+  "width": 1190,
+  "smoothTags": true,
+  "tolerance": 3,
+  "header": "<header><div class=\"logo\">Landmark</div><span>Right hand</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Palmar</button><button>Dorsal</button><button>Radial</button><button>Ulnar</button></nav><div class=\"detail\"><select id=\"set\" aria-label=\"Practice set\"><option value=\"all\">All 39</option><option value=\"0\">Bones · 19</option><option value=\"1\">Joints · 14</option><option value=\"2\">Landmarks · 6</option></select></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Palmar</b>Right hand · Fingers up",
+  "credit": "<footer><a href=\"https://commons.wikimedia.org/wiki/File:BodyParts3D_Hand_bones.stl\" target=\"_blank\" rel=\"noopener\">Hand bones</a> · BodyParts3D © The Database Center for Life Science (DBCLS). Right hand resurfaced, simplified and reoriented. Carpals spaced for study. Adapted mesh and preview licensed under CC BY-SA 2.1 Japan. <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">License</a>",
+  "turns": [
+    0,
+    3.141592653589793,
+    -1.5707963267948966,
+    1.5707963267948966
+  ],
+  "labels": [
+    "Metacarpal I",
+    "Metacarpal II",
+    "Metacarpal III",
+    "Metacarpal IV",
+    "Metacarpal V",
+    "Thumb proximal phalanx",
+    "Index proximal phalanx",
+    "Middle proximal phalanx",
+    "Ring proximal phalanx",
+    "Little proximal phalanx",
+    "Index middle phalanx",
+    "Middle middle phalanx",
+    "Ring middle phalanx",
+    "Little middle phalanx",
+    "Thumb distal phalanx",
+    "Index distal phalanx",
+    "Middle distal phalanx",
+    "Ring distal phalanx",
+    "Little distal phalanx",
+    "Thumb MCP joint",
+    "Index MCP joint",
+    "Middle MCP joint",
+    "Ring MCP joint",
+    "Little MCP joint",
+    "Thumb IP joint",
+    "Index PIP joint",
+    "Middle PIP joint",
+    "Ring PIP joint",
+    "Little PIP joint",
+    "Index DIP joint",
+    "Middle DIP joint",
+    "Ring DIP joint",
+    "Little DIP joint",
+    "Metacarpal II · base",
+    "Metacarpal II · shaft",
+    "Metacarpal II · head",
+    "Index proximal phalanx · base",
+    "Index proximal phalanx · shaft",
+    "Index proximal phalanx · head"
+  ],
+  "facts": [
+    "The thumb metacarpal meets the trapezium at a saddle joint that allows opposition.",
+    "The index metacarpal meets the trapezoid at its base. Its head forms the index knuckle.",
+    "The middle finger’s metacarpal aligns with the capitate and forms a stable central support.",
+    "The ring finger’s metacarpal moves slightly at its base to help cup the palm.",
+    "The little finger’s metacarpal meets the hamate. Its mobility helps the palm wrap around objects.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the thumb IP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "The tip bone supports the nail bed and extends from the thumb IP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The metacarpophalangeal joint connects the metacarpal head to the base of the proximal phalanx. This is the knuckle.",
+    "The metacarpophalangeal joint connects the metacarpal head to the base of the proximal phalanx. This is the knuckle.",
+    "The metacarpophalangeal joint connects the metacarpal head to the base of the proximal phalanx. This is the knuckle.",
+    "The metacarpophalangeal joint connects the metacarpal head to the base of the proximal phalanx. This is the knuckle.",
+    "The metacarpophalangeal joint connects the metacarpal head to the base of the proximal phalanx. This is the knuckle.",
+    "The thumb has one interphalangeal joint, between its proximal and distal phalanges.",
+    "The proximal interphalangeal joint is the hinge between the proximal and middle phalanges.",
+    "The proximal interphalangeal joint is the hinge between the proximal and middle phalanges.",
+    "The proximal interphalangeal joint is the hinge between the proximal and middle phalanges.",
+    "The proximal interphalangeal joint is the hinge between the proximal and middle phalanges.",
+    "The distal interphalangeal joint connects the middle and distal phalanges, closest to the nail.",
+    "The distal interphalangeal joint connects the middle and distal phalanges, closest to the nail.",
+    "The distal interphalangeal joint connects the middle and distal phalanges, closest to the nail.",
+    "The distal interphalangeal joint connects the middle and distal phalanges, closest to the nail.",
+    "The proximal end meets the wrist at the trapezoid.",
+    "The shaft is the elongated middle portion between the base and head.",
+    "The distal end forms part of the index MCP joint.",
+    "The proximal end meets the second metacarpal head at the MCP joint.",
+    "The shaft is the elongated middle portion between the base and head.",
+    "The distal end forms part of the index PIP joint."
+  ],
+  "side": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "anchor": [
+    [
+      177.8,
+      613.41,
+      -119.12
+    ],
+    [
+      56.91,
+      418.8,
+      -189.94
+    ],
+    [
+      -65.53,
+      413.8,
+      -208.35
+    ],
+    [
+      -179.37,
+      427.95,
+      -202.02
+    ],
+    [
+      -283.14,
+      455.24,
+      -172.96
+    ],
+    [
+      312.19,
+      396.35,
+      0.7
+    ],
+    [
+      178.83,
+      28.38,
+      -63.92
+    ],
+    [
+      -9.81,
+      24.78,
+      -31.6
+    ],
+    [
+      -182.03,
+      67.92,
+      -37.77
+    ],
+    [
+      -335.28,
+      148.54,
+      -36.98
+    ],
+    [
+      254.58,
+      -167.29,
+      69.62
+    ],
+    [
+      28.22,
+      -209.46,
+      128.7
+    ],
+    [
+      -171.3,
+      -159.3,
+      123.08
+    ],
+    [
+      -367.36,
+      -34.13,
+      81.05
+    ],
+    [
+      374.91,
+      239.04,
+      98.6
+    ],
+    [
+      291.32,
+      -261.37,
+      195.86
+    ],
+    [
+      49.8,
+      -333.66,
+      265.54
+    ],
+    [
+      -164.99,
+      -258.5,
+      261.57
+    ],
+    [
+      -381.99,
+      -145.19,
+      174.21
+    ],
+    [
+      276.35,
+      498.89,
+      -42.27
+    ],
+    [
+      130.22,
+      155.85,
+      -120.12
+    ],
+    [
+      -32.93,
+      167.39,
+      -114.09
+    ],
+    [
+      -186.43,
+      202.07,
+      -115.57
+    ],
+    [
+      -321.54,
+      258.36,
+      -94.48
+    ],
+    [
+      353.26,
+      301.15,
+      62.16
+    ],
+    [
+      227.28,
+      -110.45,
+      9.34
+    ],
+    [
+      13.24,
+      -129.18,
+      64.61
+    ],
+    [
+      -175.86,
+      -82.25,
+      52.36
+    ],
+    [
+      -356.28,
+      24.92,
+      35.42
+    ],
+    [
+      284.76,
+      -228.36,
+      145.11
+    ],
+    [
+      42.61,
+      -301.96,
+      212.39
+    ],
+    [
+      -164.44,
+      -243.1,
+      210.99
+    ],
+    [
+      -380.17,
+      -109.64,
+      135.59
+    ],
+    [
+      -5.56,
+      632.42,
+      -230.09
+    ],
+    [
+      61.31,
+      404.32,
+      -210.71
+    ],
+    [
+      119.98,
+      193.45,
+      -129.72
+    ],
+    [
+      143.68,
+      138.93,
+      -109.66
+    ],
+    [
+      182.64,
+      13.0,
+      -69.45
+    ],
+    [
+      220.66,
+      -94.41,
+      2.04
+    ]
+  ],
+  "studyHint": "Select a bone, or choose a practice set to explore joints and landmarks. Blue-gray bones are guides.",
+  "positionFactor": 3,
+  "boneStarts": [
+    22014,
+    22626,
+    23201,
+    23777,
+    24364,
+    24964,
+    25576,
+    26188,
+    26800,
+    27412,
+    28024,
+    28636,
+    29248,
+    29860,
+    30472,
+    31084,
+    31696,
+    32308,
+    32920
+  ],
+  "axes": [
+    [
+      0.001645834665129795,
+      -0.0016963626841102035,
+      0.0011255127386592672,
+      1.407955718799461
+    ],
+    [
+      0.0004685855232407268,
+      -0.0016565981999303082,
+      0.0003693044139126659,
+      1.2202679087224477
+    ],
+    [
+      0.00022725568008691549,
+      -0.0017215501998235948,
+      0.0005794723517350425,
+      1.3449009401718481
+    ],
+    [
+      -5.994448740428154e-05,
+      -0.0019707787026216044,
+      0.0005786898078639104,
+      1.4336312959989925
+    ],
+    [
+      -0.00039656391363745557,
+      -0.002069223283071205,
+      0.0006249583729850388,
+      1.4424270917975206
+    ],
+    [
+      0.001447414150882158,
+      -0.003279296523011989,
+      0.0017132885704441692,
+      1.3228500669412526
+    ],
+    [
+      0.000876946379900288,
+      -0.002682684252572022,
+      0.0012607811770494312,
+      0.4640558482716951
+    ],
+    [
+      0.0003638731630269124,
+      -0.0023463393266684837,
+      0.0014203271587129459,
+      0.5753147935195888
+    ],
+    [
+      9.399059411500575e-05,
+      -0.002607965073342557,
+      0.0013827184516484268,
+      0.7058039390918465
+    ],
+    [
+      -0.00046937067918653523,
+      -0.0031692559651909204,
+      0.0016247782597443973,
+      0.827411945515008
+    ],
+    [
+      0.0013162161065426307,
+      -0.003252303681174199,
+      0.0034659036471404218,
+      -0.6539054471627926
+    ],
+    [
+      0.0005033118840934185,
+      -0.0031265494846737267,
+      0.002565444492455725,
+      -0.5382227646509619
+    ],
+    [
+      0.00023977327733985685,
+      -0.00302388087406539,
+      0.002826187234820396,
+      -0.3300440880795765
+    ],
+    [
+      -0.0009467992869964869,
+      -0.004301335944561486,
+      0.003298452663600284,
+      -0.317412594837828
+    ],
+    [
+      0.0017710327397417438,
+      -0.0040899458925577736,
+      0.002200367994923071,
+      0.5187985733315872
+    ],
+    [
+      0.0009613602681469094,
+      -0.0037641719471311545,
+      0.005122920328801075,
+      -1.8342802907727342
+    ],
+    [
+      0.0006875514299710797,
+      -0.0036700700450705537,
+      0.005449036898456546,
+      -2.2655159514482235
+    ],
+    [
+      0.00038286509254826975,
+      -0.00303890106766376,
+      0.007042110877724845,
+      -2.1373353377760735
+    ],
+    [
+      -0.0007788289819766475,
+      -0.00507488310185755,
+      0.005511734546339449,
+      -1.5473356034961157
+    ]
+  ],
+  "joints": [
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      13,
+      18
+    ]
+  ]
+}

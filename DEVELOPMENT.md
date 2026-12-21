@@ -41,3 +41,11 @@ Verify all eight targets in both grouped and spread mode. From the palmar view w
 The same BodyParts3D file supplies the five metacarpals and 14 phalanges. These blue-gray guides follow the eight carpals in the mesh. The first guide vertex is contextStart. Guide triangles must follow all target triangles. A tag of -2 renders the guides without adding answers or attempts. Wrist only and Spread bones omit guide faces. The positionFactor of 3 allows the entire hand to fit the signed 16-bit format. Multiply decoded positions by that factor before applying the usual 1/64 scale.
 
 Test all eight bones at full size, wrist only and spread. Click a finger during a quiz and verify the attempt count stays unchanged. Return to full hand and check the thumb is on the right in palmar view and on the left in dorsal view.
+
+## Hand quiz
+
+Hand reuses models/carpals.json and the same CC BY-SA 2.1 Japan attribution for its preview. Its 39 targets are grouped by index. Bones occupy 0–18, joints 19–32 and example landmarks 33–38. The menu filters the study list and round pool. In mixed rounds the active question chooses the layer because a joint and bone can share a surface.
+
+Keep boneStarts and axes in mesh order. Each axis maps a point in the centered hand to a fraction along that bone from proximal to distal. The end regions are approximate study targets. Joint selection covers the adjacent ends and the narrow gap between them. For the six landmark questions, the index metacarpal and index proximal phalanx demonstrate the base, shaft and head. These regions are not measurements of cartilage or clinical joint margins.
+
+Test each practice set and All 39 on phone and desktop layouts. Check that switching layers keeps the score, retries and last-answer notes. Verify both Hand and Carpals load offline from a single copy of the model.
