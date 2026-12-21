@@ -1,0 +1,100 @@
+{
+  "name": "clavicle",
+  "initial": 1,
+  "title": "Explore the clavicle",
+  "hint": "Rotate to locate the target. Use Acromial + or Sternal + for a closer look.",
+  "height": 245,
+  "width": 525,
+  "smoothTags": false,
+  "tolerance": 3,
+  "header": "<header><div class=\"logo\">Landmark</div><span>Upper limb　/　Right clavicle</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Superior</button><button>Inferior</button><button>Anterior</button><button>Posterior</button><button>Lateral</button><button>Medial</button></nav><div class=\"detail\"><button id=\"hip\">Acromial +</button><button id=\"knee\">Sternal +</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Superior</b>Right clavicle · 3D",
+  "credit": "<footer>Adapted from <a href=\"https://commons.wikimedia.org/wiki/File:Human_clavicle.stl\" target=\"_blank\" rel=\"noopener\">Human clavicle</a> by Eric Bauer and the donor-based undergraduate human anatomy lab at Elon University · <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Mesh simplified, rescaled, reoriented and annotated for this quiz. Study regions are approximate, especially the smaller ridges and grooves. Check fine details against your course atlas.",
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966
+  ],
+  "labels": [
+    "Acromial facet",
+    "Body of clavicle",
+    "Sternal articular surface",
+    "Posterior margin",
+    "Anterior margin",
+    "Trapezoid line",
+    "Conoid tubercle",
+    "Groove for subclavius muscle",
+    "Impression for costoclavicular ligament"
+  ],
+  "facts": [
+    "A facet is a joint surface. This one meets the acromion of the scapula to form the acromioclavicular joint.",
+    "The body, or shaft, acts as a strut between the sternum and shoulder blade. Its S-shaped curve helps hold the shoulder out from the chest.",
+    "Sternal means toward the breastbone. This surface meets the manubrium at the sternoclavicular joint, the upper limb’s bony connection to the trunk.",
+    "A margin is a border. The trapezius attaches to the posterior margin of the outer third of the clavicle.",
+    "The deltoid attaches along the front of the outer third. Pectoralis major attaches farther toward the sternum.",
+    "The trapezoid part of the coracoclavicular ligament attaches along this line. It extends forward and outward from the conoid tubercle.",
+    "A tubercle is a small bony prominence. The conoid part of the coracoclavicular ligament attaches here, just behind and medial to the trapezoid line.",
+    "The subclavian groove is a shallow channel where subclavius inserts. This muscle helps steady the clavicle against the pull of the upper limb.",
+    "An impression is a marked area on the bone. The costoclavicular ligament connects this area to the first rib and its cartilage, limiting upward movement of the clavicle."
+  ],
+  "side": [
+    4,
+    0,
+    5,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "anchor": [
+    [
+      -222,
+      241,
+      0
+    ],
+    [
+      4,
+      244,
+      14
+    ],
+    [
+      223,
+      225,
+      1
+    ],
+    [
+      -73,
+      193,
+      5
+    ],
+    [
+      63,
+      267,
+      4
+    ],
+    [
+      -156,
+      218,
+      -13
+    ],
+    [
+      -108,
+      194,
+      -22
+    ],
+    [
+      10,
+      247,
+      -16
+    ],
+    [
+      141,
+      230,
+      -21
+    ]
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "both",
+  "initial": 0,
+  "title": "Explore the forearm",
+  "hint": "Rotate to locate the target. Use Elbow or Wrist for a closer look.",
+  "height": 493,
+  "width": 176,
+  "smoothTags": false,
+  "tolerance": 3,
+  "header": "<header><div class=\"logo\">Landmark</div><span>Forearm　/　Left radius + ulna</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Medial</button><button>Lateral</button></nav><div class=\"detail\"><button id=\"hip\">Elbow +</button><button id=\"knee\">Wrist +</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b>Left radius + ulna · 3D",
+  "credit": "<footer>Adapted from <a href=\"https://commons.wikimedia.org/wiki/File:Human_radius.stl\" target=\"_blank\" rel=\"noopener\">Human radius</a> and <a href=\"https://commons.wikimedia.org/wiki/File:Human_ulna.stl\" target=\"_blank\" rel=\"noopener\">Human ulna</a> by Eric Bauer and the donor-based undergraduate human anatomy lab at Elon University · <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Mesh simplified, mirrored for a left anterior view, rescaled, reoriented and annotated for this quiz. The bones are spaced apart for study. Side views rotate them separately to keep both visible. Study regions are approximate, especially the smaller ridges and grooves. Check fine details against your course atlas.",
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966
+  ]
+}

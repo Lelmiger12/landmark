@@ -1,0 +1,212 @@
+{
+  "name": "femur",
+  "initial": 0,
+  "title": "Explore the femur",
+  "hint": "Rotate to locate the target. Use Hip or Knee for a closer look.",
+  "height": 493,
+  "width": 176,
+  "smoothTags": false,
+  "tolerance": 3,
+  "header": "<header><div class=\"logo\">Landmark</div><span>Lower limb　/　Right femur</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Medial</button><button>Lateral</button></nav><div class=\"detail\"><button id=\"hip\">Hip +</button><button id=\"knee\">Knee +</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b>Right femur · 3D",
+  "credit": "<footer>Adapted from <a href=\"https://commons.wikimedia.org/wiki/File:Human_femur.stl\" target=\"_blank\" rel=\"noopener\">Human femur</a> by Eric Bauer and the donor-based undergraduate human anatomy lab at Elon University · <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Mesh simplified, rescaled, reoriented and annotated for this quiz. Study regions are approximate, especially the smaller ridges and grooves. Check fine details against your course atlas.",
+  "turns": [
+    0,
+    3.141592653589793,
+    -1.5707963267948966,
+    1.5707963267948966
+  ],
+  "labels": [
+    "Femoral head",
+    "Femoral neck",
+    "Greater trochanter",
+    "Lesser trochanter",
+    "Intertrochanteric line",
+    "Intertrochanteric crest",
+    "Gluteal tuberosity",
+    "Linea aspera",
+    "Popliteal surface",
+    "Lateral epicondyle",
+    "Medial epicondyle",
+    "Patellar surface",
+    "Intercondylar fossa",
+    "Lateral condyle",
+    "Medial condyle",
+    "Fovea capitis",
+    "Trochanteric fossa",
+    "Obturator externus groove",
+    "Quadrate tubercle",
+    "Pectineal line",
+    "Spiral line",
+    "Medial supracondylar line",
+    "Lateral supracondylar line"
+  ],
+  "facts": [
+    "The head is the rounded ball of the hip joint. It fits into the acetabulum, the socket in the pelvis.",
+    "The neck is the narrower bridge between the head and shaft. It transfers load from the hip joint to the shaft.",
+    "A trochanter is a large projection found on the femur. Gluteus medius and minimus attach here and help keep the pelvis level when you stand on one leg.",
+    "This smaller trochanter is the attachment site for the iliopsoas tendon. The iliopsoas helps lift your thigh toward your trunk.",
+    "Intertrochanteric means “between the trochanters.” This ridge on the front of the femur anchors part of the hip joint capsule.",
+    "A crest is a prominent ridge. This one connects the two trochanters on the back of the femur, opposite the intertrochanteric line on the front.",
+    "A tuberosity is a roughened prominence where tissue attaches. Part of the gluteus maximus inserts here and helps extend the hip.",
+    "Linea aspera means “rough line.” Several thigh muscles, including the adductors, attach along this ridge.",
+    "Popliteal refers to the back of the knee. This triangular surface between the two supracondylar lines forms part of the floor of the popliteal fossa.",
+    "An epicondyle is a projection above a condyle. The lateral collateral ligament (LCL) attaches here and helps stabilize the outer side of the knee.",
+    "An epicondyle is a projection above a condyle. The medial collateral ligament (MCL) attaches near this prominence and helps stabilize the inner knee.",
+    "The patella, or kneecap, glides along this smooth groove as the knee bends and straightens.",
+    "A fossa is a hollow, and intercondylar means “between the condyles.” The ACL and PCL attach to opposite walls of this deep notch.",
+    "A condyle is a rounded joint surface. This outer condyle meets the tibia as the knee bends and straightens.",
+    "A condyle is a rounded joint surface. This inner condyle meets the tibia and transmits load across the knee.",
+    "Fovea means a small pit, and capitis means “of the head.” The ligament of the femoral head attaches in this pit.",
+    "A fossa is a depression or hollow in a bone. The obturator externus tendon attaches here, helping turn the thigh outward.",
+    "A groove is a narrow channel. The obturator externus tendon follows this channel on its way to the trochanteric fossa.",
+    "A tubercle is a small raised bump. The quadratus femoris muscle attaches here and helps rotate the thigh outward.",
+    "This ridge below the lesser trochanter anchors the pectineus muscle, which helps flex the hip and draw the thigh inward.",
+    "This ridge curves around the upper shaft toward the linea aspera. Its winding course gives the spiral line its name.",
+    "Supracondylar means “above a condyle.” This inner branch of the linea aspera forms the medial edge of the popliteal surface.",
+    "Supracondylar means “above a condyle.” This outer branch of the linea aspera forms the lateral edge of the popliteal surface."
+  ],
+  "side": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1
+  ],
+  "anchor": [
+    [
+      23,
+      21,
+      34
+    ],
+    [
+      5,
+      40,
+      17
+    ],
+    [
+      -30,
+      36,
+      8
+    ],
+    [
+      3,
+      82,
+      -20
+    ],
+    [
+      -10,
+      54,
+      12
+    ],
+    [
+      -11,
+      68,
+      -22
+    ],
+    [
+      -22,
+      114,
+      -15
+    ],
+    [
+      -14,
+      233,
+      0
+    ],
+    [
+      -6,
+      391,
+      -2
+    ],
+    [
+      -36,
+      422,
+      5
+    ],
+    [
+      36,
+      424,
+      3
+    ],
+    [
+      -3,
+      433,
+      22
+    ],
+    [
+      0,
+      433,
+      -12
+    ],
+    [
+      -25,
+      432,
+      -33
+    ],
+    [
+      24,
+      433,
+      -30
+    ],
+    [
+      40,
+      26,
+      14
+    ],
+    [
+      -18,
+      39,
+      -15
+    ],
+    [
+      -3,
+      44,
+      -8
+    ],
+    [
+      -17,
+      56,
+      -26
+    ],
+    [
+      -11,
+      116,
+      -10
+    ],
+    [
+      -4,
+      102,
+      -1
+    ],
+    [
+      2,
+      380,
+      -1
+    ],
+    [
+      -20,
+      367,
+      1
+    ]
+  ]
+}

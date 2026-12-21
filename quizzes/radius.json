@@ -1,0 +1,100 @@
+{
+  "name": "radius",
+  "initial": 0,
+  "title": "Explore the radius",
+  "hint": "Rotate to locate the target. Use Elbow or Wrist for a closer look.",
+  "height": 493,
+  "width": 176,
+  "smoothTags": false,
+  "tolerance": 3,
+  "header": "<header><div class=\"logo\">Landmark</div><span>Forearm　/　Left radius</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Medial</button><button>Lateral</button></nav><div class=\"detail\"><button id=\"hip\">Elbow +</button><button id=\"knee\">Wrist +</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b>Left radius · 3D",
+  "credit": "<footer>Adapted from <a href=\"https://commons.wikimedia.org/wiki/File:Human_radius.stl\" target=\"_blank\" rel=\"noopener\">Human radius</a> by Eric Bauer and the donor-based undergraduate human anatomy lab at Elon University · <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Mesh simplified, mirrored for a left anterior view, rescaled, reoriented and annotated for this quiz. Study regions are approximate, especially the smaller ridges and grooves. Check fine details against your course atlas.",
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966
+  ],
+  "labels": [
+    "Head of radius",
+    "Neck of radius",
+    "Radial tuberosity",
+    "Shaft of radius",
+    "Interosseous border of radius",
+    "Ulnar notch of radius",
+    "Radial styloid process",
+    "Dorsal tubercle of radius (Lister’s)",
+    "Posterior border of radius"
+  ],
+  "facts": [
+    "The disc-shaped head meets the capitulum of the humerus. Its rim, the articular circumference, turns against the radial notch of the ulna inside the annular ligament.",
+    "The neck is the narrow segment between the head and radial tuberosity. The supinator wraps around the proximal radius just below the head.",
+    "A tuberosity is a roughened attachment area. The biceps brachii tendon inserts here, helping bend the elbow and turn the palm upward.",
+    "The shaft, or diaphysis, bows away from the ulna. This curve leaves room for the radius to cross over the ulna during pronation.",
+    "This medial edge faces the ulna. The interosseous membrane attaches along it and helps transfer load between the bones.",
+    "This shallow depression on the medial side of the distal radius meets the ulnar head.",
+    "Styloid means pointed. Feel this projection on the thumb side of the wrist, just distal to the brachioradialis insertion.",
+    "This bump on the back of the wrist redirects the extensor pollicis longus tendon as it travels toward the thumb.",
+    "This ridge separates the lateral and posterior surfaces of the shaft. The interosseous border lies farther toward the ulna."
+  ],
+  "side": [
+    0,
+    0,
+    2,
+    0,
+    2,
+    2,
+    0,
+    1,
+    1
+  ],
+  "anchor": [
+    [
+      37,
+      63,
+      17
+    ],
+    [
+      32,
+      82,
+      12
+    ],
+    [
+      18,
+      102,
+      1
+    ],
+    [
+      43,
+      185,
+      9
+    ],
+    [
+      35,
+      270,
+      -3
+    ],
+    [
+      6,
+      428,
+      6
+    ],
+    [
+      51,
+      449,
+      8
+    ],
+    [
+      36,
+      421,
+      -17
+    ],
+    [
+      52,
+      225,
+      -11
+    ]
+  ]
+}
