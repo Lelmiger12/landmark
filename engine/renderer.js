@@ -162,7 +162,7 @@ function paintBone() {
       79 + 138 * light + 22 * Math.max(0, nz) + 49 * Math.max(0, nx - 0.55),
     );
   }
-  for (let i = 0; i < (config.faceLimit ?? F.length); i += 3) {
+  for (let i = config.faceStart ?? 0; i < (config.faceLimit ?? F.length); i += 3) {
     let a = F[i],
       b = F[i + 1],
       d = F[i + 2],

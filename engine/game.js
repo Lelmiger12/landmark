@@ -127,6 +127,11 @@ function acceptedNames(label) {
 }
 const answers = labels.map(acceptedNames);
 function clue(i) {
+  if (config.stack && section(i) === 0) {
+    const count = config.bounds.length - 1;
+    return "Count from the top of the " + config.name + " region. This level is " +
+      (i < count / 3 ? "in the upper third." : i < count * 2 / 3 ? "in the middle third." : "in the lower third.");
+  }
   const words = labels[i]
     .toLowerCase()
     .match(/[a-z]+/g)
@@ -138,6 +143,9 @@ function clue(i) {
   );
 }
 function spelling(i) {
+  if (config.stack && section(i) === 0) {
+    return labels[i][0] + " followed by a number. " + facts[i].split(". ")[0] + ".";
+  }
   return labels[i].replace(/[A-Za-z]+/g, (word) =>
     /^(of|for|the)$/i.test(word)
       ? word
@@ -180,7 +188,7 @@ function hardStatus() {
           : "Correct · Try " + scores[last] + " of 3";
     return;
   }
-  const group = config.surface ? ["Bones", "Joints", "Landmarks"][layer] : "";
+  const group = config.surface ? (config.groupNames ?? ["Bones", "Joints", "Landmarks"])[layer] : "";
   $("tag").textContent = "Hard mode" + (group ? "　/　" + group : "");
   $("title").textContent = target < 0 ? "Choose a dot" : "Name this structure";
   $("hint").textContent =
@@ -388,6 +396,7 @@ function list() {
       '">' +
       (scores[i] ? "●" : String(position + 1).padStart(2, "0")) +
       "</span>" +
+      (config.stack && section(i) > 0 ? config.groupNames[section(i)] + " · " : "") +
       labels[i] +
       "<i>↗</i>";
     if (scores[i] === 4) b.append(" · Revealed");
@@ -458,7 +467,7 @@ function begin(pool = studyItems()) {
     let j = Math.floor(Math.random() * (i + 1));
     [queue[i], queue[j]] = [queue[j], queue[i]];
   }
-  if (hard && config.surface) queue.sort((a, b) => section(a) - section(b));
+  if ((hard || config.stack) && config.surface) queue.sort((a, b) => section(a) - section(b));
   if (hard) {
     dots = true;
     target = -1;

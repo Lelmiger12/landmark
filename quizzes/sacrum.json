@@ -1,0 +1,432 @@
+{
+  "name": "sacrum",
+  "initial": 0,
+  "title": "Explore the sacrum",
+  "header": "<header><div class=\"logo\">Landmark</div><span>Sacrum</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Right</button><button>Left</button><button>Superior</button><button>Inferior</button></nav>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b><span id=\"part\">sacrum</span>",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Sacrum. Reoriented and compressed. Meshes and previews share this license. Highlights are approximate. Separated from a combined model. The joint surface at the sacrum–coccyx junction is reconstructed.",
+  "height": 490,
+  "width": 470,
+  "tolerance": 3,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966,
+    0,
+    0
+  ],
+  "labels": [
+    "Sacral promontory",
+    "Ala of sacrum",
+    "Base of sacrum",
+    "Superior articular process",
+    "Anterior sacral foramina",
+    "Transverse ridges",
+    "Auricular surface",
+    "Median sacral crest",
+    "Posterior sacral foramina",
+    "Sacral cornu",
+    "Sacral hiatus",
+    "Apex of sacrum"
+  ],
+  "facts": [
+    "The projecting front edge of S1 forms the posterior limit of the pelvic inlet.",
+    "This wing beside S1 forms part of the posterior pelvic brim.",
+    "The broad superior end supports L5 through the lumbosacral disc.",
+    "This projection meets the inferior articular process of L5.",
+    "Four pairs of pelvic openings transmit anterior rami of sacral nerves. One rim is marked here.",
+    "These horizontal lines mark fusion between the original vertebral bodies.",
+    "This ear-shaped lateral area meets the ilium at the sacroiliac joint.",
+    "The posterior midline ridge forms from fused spinous processes.",
+    "These dorsal openings transmit posterior rami of sacral nerves. One rim is marked here.",
+    "This small paired projection flanks the lower end of the canal near the coccyx.",
+    "The inferior opening of the canal lies between the sacral cornua. The model shows its approximate position.",
+    "The narrow lower end meets the coccyx. This model approximates the joint boundary."
+  ],
+  "side": [
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "anchor": [
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ]
+  ],
+  "aliases": {
+    "Sacral promontory": [
+      "promontory"
+    ],
+    "Ala of sacrum": [
+      "sacral ala",
+      "ala"
+    ],
+    "Base of sacrum": [
+      "base",
+      "sacral base"
+    ],
+    "Anterior sacral foramina": [
+      "anterior sacral foramen",
+      "pelvic sacral foramina"
+    ],
+    "Transverse ridges": [
+      "transverse ridge",
+      "transverse lines"
+    ],
+    "Auricular surface": [
+      "auricular surface of sacrum"
+    ],
+    "Median sacral crest": [
+      "median crest"
+    ],
+    "Posterior sacral foramina": [
+      "posterior sacral foramen",
+      "dorsal sacral foramina"
+    ],
+    "Sacral cornu": [
+      "sacral cornua",
+      "cornu"
+    ],
+    "Sacral hiatus": [
+      "hiatus"
+    ],
+    "Apex of sacrum": [
+      "apex",
+      "sacral apex"
+    ]
+  },
+  "groups": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "groupNames": [
+    "Sacrum"
+  ],
+  "frames": [
+    [
+      0,
+      19752,
+      0,
+      118596,
+      0.0,
+      229.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "regions": [
+    [
+      0,
+      15,
+      [
+        [
+          -31.0,
+          146.0,
+          141.62
+        ],
+        [
+          1.0,
+          149.0,
+          145.24
+        ],
+        [
+          30.0,
+          146.0,
+          141.44
+        ]
+      ]
+    ],
+    [
+      1,
+      47,
+      [
+        [
+          -136.0,
+          116.0,
+          58.51
+        ],
+        [
+          -126.0,
+          154.0,
+          82.92
+        ]
+      ]
+    ],
+    [
+      2,
+      40,
+      [
+        [
+          -21.0,
+          121.45,
+          93.0
+        ],
+        [
+          16.0,
+          117.8,
+          91.0
+        ]
+      ]
+    ],
+    [
+      3,
+      23,
+      [
+        [
+          -72.0,
+          79.0,
+          38.99
+        ]
+      ]
+    ],
+    [
+      4,
+      17,
+      [
+        [
+          -72.0,
+          258.0,
+          -56.3
+        ],
+        [
+          -46.0,
+          286.0,
+          -107.7
+        ],
+        [
+          -71.0,
+          290.0,
+          -87.29
+        ]
+      ]
+    ],
+    [
+      5,
+      11,
+      [
+        [
+          -24.0,
+          247.0,
+          -35.41
+        ],
+        [
+          1.0,
+          248.0,
+          -28.5
+        ],
+        [
+          23.0,
+          245.0,
+          -24.2
+        ]
+      ]
+    ],
+    [
+      6,
+      36,
+      [
+        [
+          -170.73,
+          129.0,
+          15.0
+        ],
+        [
+          -173.04,
+          166.0,
+          38.0
+        ],
+        [
+          -172.8,
+          211.0,
+          60.0
+        ]
+      ]
+    ],
+    [
+      7,
+      18,
+      [
+        [
+          -1.0,
+          140.0,
+          -55.5
+        ],
+        [
+          0.0,
+          191.0,
+          -95.9
+        ],
+        [
+          -6.0,
+          274.0,
+          -135.29
+        ],
+        [
+          -4.0,
+          327.0,
+          -124.37
+        ]
+      ]
+    ],
+    [
+      8,
+      16,
+      [
+        [
+          79.0,
+          270.0,
+          -87.98
+        ],
+        [
+          68.0,
+          301.0,
+          -96.28
+        ],
+        [
+          49.0,
+          295.0,
+          -96.94
+        ]
+      ]
+    ],
+    [
+      9,
+      14,
+      [
+        [
+          26.0,
+          360.0,
+          -136.56
+        ],
+        [
+          23.0,
+          386.0,
+          -137.93
+        ]
+      ]
+    ],
+    [
+      10,
+      14,
+      [
+        [
+          2.0,
+          370.0,
+          -122.93
+        ],
+        [
+          -1.0,
+          387.0,
+          -117.66
+        ]
+      ]
+    ],
+    [
+      11,
+      19,
+      [
+        [
+          -15.0,
+          398.0,
+          -84.87
+        ],
+        [
+          9.0,
+          398.0,
+          -86.32
+        ]
+      ]
+    ]
+  ],
+  "bounds": [
+    [
+      0,
+      0
+    ],
+    [
+      19752,
+      118596
+    ]
+  ],
+  "stack": false,
+  "hint": "Rotate to locate the structure. An opening is marked on its rim.",
+  "studyHint": "Rotate and choose a landmark. Openings are marked along their rims."
+}

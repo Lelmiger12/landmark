@@ -1,0 +1,326 @@
+{
+  "name": "lumbar",
+  "initial": 0,
+  "title": "Explore the lumbar vertebrae",
+  "header": "<header><div class=\"logo\">Landmark</div><span>Lumbar vertebrae</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Right</button><button>Left</button><button>Superior</button><button>Inferior</button></nav><div class=\"detail\"><select id=\"set\" aria-label=\"Practice set\"><option value=\"all\">All 12</option><option value=\"0\">Levels · 5</option><option value=\"1\">L3 anatomy · 7</option></select></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b><span id=\"part\">lumbar vertebrae</span>",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Lumbar vertebrae. Reoriented and compressed. Meshes and previews share this license. Highlights are approximate.",
+  "height": 490,
+  "width": 470,
+  "tolerance": 3,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966,
+    0,
+    0
+  ],
+  "labels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "Vertebral body",
+    "Spinous process",
+    "Transverse process",
+    "Lamina",
+    "Pedicle",
+    "Vertebral foramen",
+    "Superior articular process"
+  ],
+  "facts": [
+    "The highest bone of this region sits at its upper junction. The large body helps carry compressive loads in the low back.",
+    "Look between L1 and L3. The large body helps carry compressive loads in the low back.",
+    "Look between L2 and L4. The large body helps carry compressive loads in the low back.",
+    "Look between L3 and L5. The large body helps carry compressive loads in the low back.",
+    "This is the lowest bone of the region. Its body transfers load to the sacrum at the lumbosacral junction.",
+    "The anterior block bears compressive load and meets the intervertebral discs.",
+    "This posterior midline projection provides a lever for muscles and ligaments. In the low back it is broad and blunt.",
+    "This lateral projection provides leverage for muscles acting on the spine.",
+    "This plate forms the posterior arch between the spinous and articular processes.",
+    "This short bridge connects the body to the posterior arch. Its notches help form the openings for spinal nerves.",
+    "The marked inner rim borders the central opening. Stacked openings form the vertebral canal.",
+    "This upward projection bears a medially facing surface for the vertebra above."
+  ],
+  "side": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "anchor": [
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ]
+  ],
+  "aliases": {
+    "L1": [
+      "L 1",
+      "lumbar 1",
+      "lumbar vertebra 1"
+    ],
+    "L2": [
+      "L 2",
+      "lumbar 2",
+      "lumbar vertebra 2"
+    ],
+    "L3": [
+      "L 3",
+      "lumbar 3",
+      "lumbar vertebra 3"
+    ],
+    "L4": [
+      "L 4",
+      "lumbar 4",
+      "lumbar vertebra 4"
+    ],
+    "L5": [
+      "L 5",
+      "lumbar 5",
+      "lumbar vertebra 5"
+    ],
+    "Vertebral body": [
+      "body",
+      "centrum"
+    ],
+    "Vertebral foramen": [
+      "spinal foramen"
+    ]
+  },
+  "groups": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "groupNames": [
+    "Levels",
+    "L3"
+  ],
+  "frames": [
+    [
+      0,
+      33675,
+      0,
+      202050,
+      0,
+      229,
+      0,
+      1
+    ],
+    [
+      9946,
+      17321,
+      59676,
+      103926,
+      0.8346,
+      231.84,
+      5.3401,
+      2.058719
+    ]
+  ],
+  "regions": [
+    [
+      5,
+      75,
+      [
+        [
+          0.0,
+          149.76,
+          100.0
+        ]
+      ]
+    ],
+    [
+      6,
+      24,
+      [
+        [
+          2.0,
+          241.41,
+          -154.0
+        ],
+        [
+          2.0,
+          229.22,
+          -123.0
+        ]
+      ]
+    ],
+    [
+      7,
+      29,
+      [
+        [
+          149.0,
+          165.22,
+          -42.0
+        ],
+        [
+          117.0,
+          169.86,
+          -34.0
+        ]
+      ]
+    ],
+    [
+      8,
+      23,
+      [
+        [
+          37.0,
+          231.21,
+          -72.0
+        ]
+      ]
+    ],
+    [
+      9,
+      19,
+      [
+        [
+          81.0,
+          166.79,
+          0.0
+        ]
+      ]
+    ],
+    [
+      10,
+      22,
+      [
+        [
+          -21.0,
+          143.11,
+          35.0
+        ],
+        [
+          1.0,
+          158.78,
+          32.0
+        ],
+        [
+          23.0,
+          142.56,
+          35.0
+        ]
+      ]
+    ],
+    [
+      11,
+      25,
+      [
+        [
+          85.0,
+          133.57,
+          -63.0
+        ]
+      ]
+    ]
+  ],
+  "bounds": [
+    [
+      0,
+      0
+    ],
+    [
+      6473,
+      38838
+    ],
+    [
+      9946,
+      59676
+    ],
+    [
+      17321,
+      103926
+    ],
+    [
+      25034,
+      150204
+    ],
+    [
+      33675,
+      202050
+    ]
+  ],
+  "stack": true,
+  "hint": "Rotate to locate the structure. An opening is marked on its rim.",
+  "studyHint": "Choose a level or an isolated specimen from the practice menu."
+}

@@ -1,0 +1,193 @@
+{
+  "name": "coccyx",
+  "initial": 0,
+  "title": "Explore the coccyx",
+  "header": "<header><div class=\"logo\">Landmark</div><span>Coccyx</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Right</button><button>Left</button><button>Superior</button><button>Inferior</button></nav>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b><span id=\"part\">coccyx</span>",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Coccyx. Reoriented and compressed. Meshes and previews share this license. Highlights are approximate. Separated from a combined model. The joint surface at the sacrum–coccyx junction is reconstructed.",
+  "height": 490,
+  "width": 470,
+  "tolerance": 3,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966,
+    0,
+    0
+  ],
+  "labels": [
+    "Base of coccyx",
+    "Transverse process",
+    "Body of first coccygeal vertebra",
+    "Apex of coccyx",
+    "Coccygeal cornu"
+  ],
+  "facts": [
+    "The broad upper end meets the sacrum. This joint boundary is reconstructed.",
+    "This lateral projection on the first segment helps anchor the lateral sacrococcygeal ligament.",
+    "The largest segment lies between the two lateral projections.",
+    "The terminal tip points toward the pelvic floor and anchors the anococcygeal ligament.",
+    "This paired upward projection approaches the sacral cornu. Its upper limit is approximate in this model."
+  ],
+  "side": [
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "anchor": [
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ]
+  ],
+  "aliases": {
+    "Base of coccyx": [
+      "base",
+      "coccygeal base"
+    ],
+    "Transverse process": [
+      "coccygeal transverse process"
+    ],
+    "Body of first coccygeal vertebra": [
+      "Co1",
+      "first coccygeal vertebra",
+      "body of Co1"
+    ],
+    "Apex of coccyx": [
+      "apex",
+      "coccygeal apex",
+      "tip"
+    ],
+    "Coccygeal cornu": [
+      "coccygeal cornua",
+      "cornu"
+    ]
+  },
+  "groups": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "groupNames": [
+    "Coccyx"
+  ],
+  "frames": [
+    [
+      0,
+      10466,
+      0,
+      62784,
+      0.0,
+      229.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "regions": [
+    [
+      0,
+      47,
+      [
+        [
+          -30.0,
+          53.0,
+          26.32
+        ],
+        [
+          31.0,
+          53.0,
+          23.26
+        ]
+      ]
+    ],
+    [
+      1,
+      55,
+      [
+        [
+          -142.0,
+          147.0,
+          26.31
+        ],
+        [
+          -107.0,
+          141.0,
+          28.44
+        ]
+      ]
+    ],
+    [
+      2,
+      62,
+      [
+        [
+          -1.0,
+          143.0,
+          33.71
+        ]
+      ]
+    ],
+    [
+      3,
+      47,
+      [
+        [
+          -13.0,
+          391.0,
+          115.27
+        ]
+      ]
+    ],
+    [
+      4,
+      34,
+      [
+        [
+          110.0,
+          76.0,
+          -117.42
+        ]
+      ]
+    ]
+  ],
+  "bounds": [
+    [
+      0,
+      0
+    ],
+    [
+      10466,
+      62784
+    ]
+  ],
+  "stack": false,
+  "hint": "Rotate to locate the structure. An opening is marked on its rim.",
+  "studyHint": "Rotate and choose a landmark. Openings are marked along their rims."
+}

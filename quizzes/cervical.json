@@ -1,0 +1,697 @@
+{
+  "name": "cervical",
+  "initial": 0,
+  "title": "Explore the cervical vertebrae",
+  "header": "<header><div class=\"logo\">Landmark</div><span>Cervical vertebrae</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Right</button><button>Left</button><button>Superior</button><button>Inferior</button></nav><div class=\"detail\"><select id=\"set\" aria-label=\"Practice set\"><option value=\"all\">All 25</option><option value=\"0\">Levels · 7</option><option value=\"1\">C1 anatomy · 6</option><option value=\"2\">C2 anatomy · 4</option><option value=\"3\">C5 anatomy · 8</option></select></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b><span id=\"part\">cervical vertebrae</span>",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Cervical vertebrae. Reoriented and compressed. Meshes and previews share this license. Highlights are approximate.",
+  "height": 490,
+  "width": 470,
+  "tolerance": 3,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966,
+    0,
+    0
+  ],
+  "labels": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "Anterior arch",
+    "Posterior arch",
+    "Superior articular facet",
+    "Transverse foramen",
+    "Transverse process",
+    "Posterior tubercle",
+    "Dens",
+    "Superior articular facet",
+    "Spinous process",
+    "Vertebral body",
+    "Vertebral body",
+    "Spinous process",
+    "Transverse process",
+    "Lamina",
+    "Pedicle",
+    "Vertebral foramen",
+    "Transverse foramen",
+    "Superior articular facet"
+  ],
+  "facts": [
+    "The highest bone of this region sits at its upper junction. The atlas supports the skull and allows nodding.",
+    "Look between C1 and C3. The dens of the axis provides the pivot for rotation of the atlas.",
+    "Look between C2 and C4. The neck balances mobility with support for the head.",
+    "Look between C3 and C5. The neck balances mobility with support for the head.",
+    "Look between C4 and C6. The neck balances mobility with support for the head.",
+    "Look between C5 and C7. The neck balances mobility with support for the head.",
+    "This is the lowest bone of the region. The vertebra prominens often has a long palpable spinous process.",
+    "The short front arc of C1 bears a facet for the dens on its inner face.",
+    "This longer arc passes behind the spinal cord and supports the groove for the vertebral artery.",
+    "This concavity receives an occipital condyle and helps the head nod.",
+    "The vertebral artery normally emerges through this lateral opening before curving behind the lateral mass.",
+    "This lateral projection provides leverage for muscles that turn the head.",
+    "This midline bump takes the place of a typical spinous process on C1.",
+    "This tooth-like pivot projects upward into the ring of C1.",
+    "The lateral mass of C1 rotates on this surface.",
+    "This posterior projection gives attachment to deep neck muscles including rectus capitis posterior major.",
+    "The weight-bearing block below the dens meets the disc above C3.",
+    "The anterior block bears compressive load and meets the intervertebral discs.",
+    "This posterior midline projection provides a lever for muscles and ligaments. It is often bifid in the mid-cervical region.",
+    "This lateral projection provides leverage for muscles acting on the spine.",
+    "This plate forms the posterior arch between the spinous and articular processes.",
+    "This short bridge connects the body to the posterior arch. Its notches help form the openings for spinal nerves.",
+    "The marked inner rim borders the central opening. Stacked openings form the vertebral canal.",
+    "The vertebral artery usually passes through this lateral opening at C5.",
+    "This smooth surface meets the inferior facet of the vertebra above."
+  ],
+  "side": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    0,
+    4,
+    4,
+    0,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "anchor": [
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ]
+  ],
+  "aliases": {
+    "C1": [
+      "C 1",
+      "cervical 1",
+      "cervical vertebra 1",
+      "atlas",
+      "C1 atlas",
+      "atlas C1"
+    ],
+    "C2": [
+      "C 2",
+      "cervical 2",
+      "cervical vertebra 2",
+      "axis",
+      "C2 axis",
+      "axis C2"
+    ],
+    "C3": [
+      "C 3",
+      "cervical 3",
+      "cervical vertebra 3"
+    ],
+    "C4": [
+      "C 4",
+      "cervical 4",
+      "cervical vertebra 4"
+    ],
+    "C5": [
+      "C 5",
+      "cervical 5",
+      "cervical vertebra 5"
+    ],
+    "C6": [
+      "C 6",
+      "cervical 6",
+      "cervical vertebra 6"
+    ],
+    "C7": [
+      "C 7",
+      "cervical 7",
+      "cervical vertebra 7",
+      "vertebra prominens"
+    ],
+    "Anterior arch": [
+      "anterior arch of atlas"
+    ],
+    "Posterior arch": [
+      "posterior arch of atlas"
+    ],
+    "Superior articular facet": [
+      "superior facet"
+    ],
+    "Transverse foramen": [
+      "foramen transversarium"
+    ],
+    "Dens": [
+      "odontoid process",
+      "dens of axis"
+    ],
+    "Vertebral body": [
+      "body",
+      "centrum"
+    ],
+    "Vertebral foramen": [
+      "spinal foramen"
+    ]
+  },
+  "groups": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "groupNames": [
+    "Levels",
+    "C1",
+    "C2",
+    "C5"
+  ],
+  "frames": [
+    [
+      0,
+      19407,
+      0,
+      116610,
+      0,
+      229,
+      0,
+      1
+    ],
+    [
+      0,
+      3082,
+      0,
+      18516,
+      0.0,
+      64.0256,
+      54.6918,
+      1.315359
+    ],
+    [
+      3082,
+      6513,
+      18516,
+      39126,
+      -1.3815,
+      108.7544,
+      38.9907,
+      2.132894
+    ],
+    [
+      11256,
+      13629,
+      67632,
+      81894,
+      -3.1927,
+      283.0172,
+      26.0738,
+      1.893323
+    ]
+  ],
+  "regions": [
+    [
+      7,
+      19,
+      [
+        [
+          -45.0,
+          206.31,
+          80.0
+        ],
+        [
+          -1.0,
+          211.25,
+          97.0
+        ],
+        [
+          40.0,
+          209.0,
+          80.0
+        ]
+      ]
+    ],
+    [
+      8,
+      21,
+      [
+        [
+          -72.0,
+          229.95,
+          -60.0
+        ],
+        [
+          -27.0,
+          223.12,
+          -79.0
+        ],
+        [
+          21.0,
+          226.29,
+          -83.0
+        ],
+        [
+          60.0,
+          229.36,
+          -56.0
+        ]
+      ]
+    ],
+    [
+      9,
+      41,
+      [
+        [
+          -80.0,
+          207.14,
+          28.0
+        ],
+        [
+          -75.0,
+          204.56,
+          50.0
+        ]
+      ]
+    ],
+    [
+      10,
+      17,
+      [
+        [
+          -156.0,
+          228.7,
+          22.0
+        ],
+        [
+          -137.0,
+          216.83,
+          56.0
+        ],
+        [
+          -118.0,
+          199.42,
+          35.0
+        ]
+      ]
+    ],
+    [
+      11,
+      24,
+      [
+        [
+          -183.0,
+          222.57,
+          24.0
+        ],
+        [
+          -173.0,
+          226.98,
+          32.0
+        ]
+      ]
+    ],
+    [
+      12,
+      15,
+      [
+        [
+          -1.0,
+          226.68,
+          -92.0
+        ]
+      ]
+    ],
+    [
+      13,
+      44,
+      [
+        [
+          -1.0,
+          109.0,
+          167.34
+        ],
+        [
+          0.0,
+          152.0,
+          176.07
+        ]
+      ]
+    ],
+    [
+      14,
+      48,
+      [
+        [
+          -106.0,
+          183.62,
+          79.0
+        ],
+        [
+          -106.0,
+          184.28,
+          124.0
+        ]
+      ]
+    ],
+    [
+      15,
+      27,
+      [
+        [
+          -3.0,
+          299.8,
+          -170.0
+        ],
+        [
+          -1.0,
+          276.35,
+          -124.0
+        ]
+      ]
+    ],
+    [
+      16,
+      47,
+      [
+        [
+          0.0,
+          261.0,
+          192.81
+        ]
+      ]
+    ],
+    [
+      17,
+      48,
+      [
+        [
+          0.0,
+          201.37,
+          130.0
+        ]
+      ]
+    ],
+    [
+      18,
+      24,
+      [
+        [
+          1.0,
+          261.08,
+          -145.0
+        ],
+        [
+          1.0,
+          241.82,
+          -114.0
+        ]
+      ]
+    ],
+    [
+      19,
+      29,
+      [
+        [
+          160.0,
+          175.36,
+          87.0
+        ],
+        [
+          128.0,
+          155.57,
+          95.0
+        ]
+      ]
+    ],
+    [
+      20,
+      23,
+      [
+        [
+          42.0,
+          246.4,
+          -28.0
+        ]
+      ]
+    ],
+    [
+      21,
+      19,
+      [
+        [
+          83.0,
+          184.07,
+          58.0
+        ]
+      ]
+    ],
+    [
+      22,
+      22,
+      [
+        [
+          -21.0,
+          242.1,
+          87.0
+        ],
+        [
+          1.0,
+          257.33,
+          84.0
+        ],
+        [
+          23.0,
+          251.31,
+          87.0
+        ]
+      ]
+    ],
+    [
+      23,
+      15,
+      [
+        [
+          102.0,
+          218.33,
+          103.0
+        ],
+        [
+          115.0,
+          233.93,
+          142.0
+        ],
+        [
+          145.0,
+          255.77,
+          121.0
+        ]
+      ]
+    ],
+    [
+      24,
+      26,
+      [
+        [
+          136.0,
+          179.42,
+          50.0
+        ]
+      ]
+    ]
+  ],
+  "bounds": [
+    [
+      0,
+      0
+    ],
+    [
+      3082,
+      18516
+    ],
+    [
+      6513,
+      39126
+    ],
+    [
+      9148,
+      54960
+    ],
+    [
+      11256,
+      67632
+    ],
+    [
+      13629,
+      81894
+    ],
+    [
+      16800,
+      100944
+    ],
+    [
+      19407,
+      116610
+    ]
+  ],
+  "stack": true,
+  "hint": "Rotate to locate the structure. An opening is marked on its rim.",
+  "studyHint": "Choose a level or an isolated specimen from the practice menu."
+}
