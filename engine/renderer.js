@@ -49,11 +49,11 @@ function unpack(key, Type) {
 }
 const P = unpack("positions", Int16Array),
   N = unpack("normals", Int8Array),
-  F = unpack("faces", Uint16Array);
+  F = unpack("faces", config.wide ? Uint32Array : Uint16Array);
 meshes = null;
 const V = new Float32Array(P.length + 3 * labels.length),
   lum = new Float32Array(P.length / 3),
-  tag = new Int8Array(P.length / 3),
+  tag = new (config.wide ? Int16Array : Int8Array)(P.length / 3),
   pins = labels.map(() => -1),
   dist = labels.map(() => Infinity);
 for (let i = 0; i < P.length; i += 3) {
@@ -88,7 +88,7 @@ function resizeBuffers(w, h, img) {
   W = w;
   H = h;
   depth = new Float32Array(W * H);
-  map = new Int8Array(W * H);
+  map = new Int16Array(W * H);
   frame = img;
   pixels = img.data;
 }
@@ -140,7 +140,8 @@ function paintBone() {
   depth.fill(-999);
   pixels.fill(0);
   map.fill(-1);
-  for (let i = 0; i < P.length; i += 3) {
+  const stopVertex = config.vertexEnd == null ? P.length : config.vertexEnd * 3;
+  for (let i = (config.vertexStart ?? 0) * 3; i < stopVertex; i += 3) {
     let raw = P[i] / 64,
       x = world(raw),
       y = P[i + 1] / 64 - 229,

@@ -2,15 +2,15 @@
   "name": "carpals",
   "initial": 0,
   "title": "Explore the carpals",
-  "hint": "Find the named carpal. The blue-gray hand bones are guides and do not count as guesses.",
+  "hint": "Select the named target. Spread the bones or rotate to expose hidden surfaces.",
   "height": 495,
   "width": 490,
   "smoothTags": true,
   "tolerance": 3,
-  "header": "<header><div class=\"logo\">Landmark</div><span>Wrist\u3000/\u3000Right hand</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
-  "views": "<nav id=\"views\"><button>Palmar</button><button>Dorsal</button><button>Radial</button><button>Ulnar</button></nav><div class=\"detail\"><button id=\"hand\">Wrist only</button><button id=\"spread\" aria-pressed=\"false\">Spread bones</button></div>",
-  "axis": "<div class=\"axis\"><b id=\"angle\">Palmar</b>Right wrist \u00b7 Fingers up",
-  "credit": "<footer><a href=\"https://commons.wikimedia.org/wiki/File:BodyParts3D_Hand_bones.stl\" target=\"_blank\" rel=\"noopener\">Hand bones</a> \u00b7 BodyParts3D \u00a9 The Database Center for Life Science (DBCLS). Right hand resurfaced, simplified and reoriented. Carpals spaced for study. Adapted mesh and preview licensed under CC BY-SA 2.1 Japan. <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">License</a>",
+  "header": "<header><div class=\"logo\">Landmark</div><span>Wrist　/　Right hand</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Palmar</button><button>Dorsal</button><button>Radial</button><button>Ulnar</button></nav><div class=\"detail\"><select id=\"set\" aria-label=\"Practice set\"><option value=\"all\">All 12 targets</option><option value=\"0\">8 bones</option><option value=\"1\">4 landmarks</option></select><button id=\"hand\">Wrist only</button><button id=\"spread\" aria-pressed=\"false\">Spread bones</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Palmar</b>Right wrist · Fingers up",
+  "credit": "<footer><a href=\"https://commons.wikimedia.org/wiki/File:BodyParts3D_Hand_bones.stl\" target=\"_blank\" rel=\"noopener\">Hand bones</a> · BodyParts3D © The Database Center for Life Science (DBCLS). Right hand resurfaced, simplified and reoriented. Carpals spaced for study. Adapted mesh and preview licensed under CC BY-SA 2.1 Japan. <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">License</a>",
   "turns": [
     0,
     3.141592653589793,
@@ -25,7 +25,11 @@
     "Trapezium",
     "Trapezoid",
     "Capitate",
-    "Hamate"
+    "Hamate",
+    "Scaphoid tubercle",
+    "Scaphoid waist",
+    "Hook of hamate",
+    "Trapezium tubercle"
   ],
   "facts": [
     "Proximal row, thumb side. This boat-shaped bone meets the radius and links the two carpal rows.",
@@ -35,7 +39,11 @@
     "Distal row, thumb side. Its saddle joint with the first metacarpal helps the thumb move across the palm.",
     "Distal row, between the trapezium and capitate. This small wedge supports the index metacarpal.",
     "The largest carpal sits in the distal row in line with the middle finger. Its rounded head fits into the lunate.",
-    "Distal row, little-finger side. Its hook projects toward the palm, and its distal surface meets the ring and little finger metacarpals."
+    "Distal row, little-finger side. Its hook projects toward the palm, and its distal surface meets the ring and little finger metacarpals.",
+    "This palmar projection near the thumb anchors part of the flexor retinaculum.",
+    "This narrowed middle portion connects the two poles and is a common fracture site.",
+    "This curved palmar projection borders the carpal tunnel on its ulnar side.",
+    "This palmar prominence near the base of the thumb gives attachment to the flexor retinaculum."
   ],
   "side": [
     0,
@@ -45,6 +53,10 @@
     0,
     1,
     1,
+    0,
+    0,
+    1,
+    0,
     0
   ],
   "anchor": [
@@ -87,6 +99,26 @@
       -102,
       171,
       -29
+    ],
+    [
+      102,
+      295,
+      16
+    ],
+    [
+      47,
+      293,
+      -50
+    ],
+    [
+      -93,
+      172,
+      76
+    ],
+    [
+      115,
+      237,
+      86
     ]
   ],
   "starts": [
@@ -99,7 +131,30 @@
     16510,
     19262
   ],
-  "studyHint": "Use the thumb to orient the hand. Select an ivory wrist bone or choose Wrist only for a closer look.",
+  "studyHint": "Study all eight bones or isolate four landmarks on the scaphoid, hamate and trapezium.",
   "contextStart": 22014,
-  "positionFactor": 3
+  "positionFactor": 3,
+  "aliases": {
+    "Scaphoid tubercle": [
+      "tubercle of scaphoid"
+    ],
+    "Scaphoid waist": [
+      "waist of scaphoid"
+    ],
+    "Hook of hamate": [
+      "hamulus",
+      "hamate hook",
+      "hamulus of hamate"
+    ],
+    "Trapezium tubercle": [
+      "tubercle of trapezium",
+      "trapezial tubercle",
+      "ridge of trapezium"
+    ]
+  },
+  "groupNames": [
+    "Carpal bones",
+    "Wrist landmarks"
+  ],
+  "grouped": true
 }

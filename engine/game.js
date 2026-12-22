@@ -127,6 +127,11 @@ function acceptedNames(label) {
 }
 const answers = labels.map(acceptedNames);
 function clue(i) {
+  if (config.wide && /^[CTL]\d+$/.test(labels[i])) {
+    const mid = { C: 4, T: 6, L: 3 }[labels[i][0]];
+    return "Count from the top. Look in the " +
+      (Number(labels[i].slice(1)) <= mid ? "upper" : "lower") + " part of this spinal region.";
+  }
   if (config.stack && section(i) === 0) {
     const count = config.bounds.length - 1;
     return "Count from the top of the " + config.name + " region. This level is " +
@@ -143,6 +148,15 @@ function clue(i) {
   );
 }
 function spelling(i) {
+  // Keep the tested number hidden, including in sided rib names.
+  const rib = labels[i].match(/^(?:(Left|Right) )?rib (\d+)$/i);
+  if (rib) {
+    const level = Number(rib[2]);
+    const band = level <= 4 ? "upper" : level <= 8 ? "middle" : "lower";
+    return "Look in the " + band + " third of the rib cage. Count down from the top.";
+  }
+  if (config.wide && /^[CTL]\d+$/.test(labels[i]))
+    return labels[i][0] + " followed by its level. Count from the top of this section.";
   if (config.stack && section(i) === 0) {
     return labels[i][0] + " followed by a number. " + facts[i].split(". ")[0] + ".";
   }
@@ -165,7 +179,7 @@ function hardStatus() {
   if (!hard) return;
   if (state === "study") {
     $("hint").textContent =
-      "Pick a dot, type its name and press Enter. You get three tries and a hint after each miss.";
+      config.wide ? "Name each bone. Include left or right for paired bones. Press Enter to submit." : "Pick a dot, type its name and press Enter. You get three tries and a hint after each miss.";
     $("start").textContent = "Start hard mode　→";
     return;
   }
@@ -194,7 +208,7 @@ function hardStatus() {
   $("hint").textContent =
     target < 0
       ? "Select a white dot on the model. Rotate to find more."
-      : "Type your answer and press Enter.";
+      : config.wide ? "Include the anatomical side for paired bones. Press Enter." : "Type your answer and press Enter.";
   answer.hidden = target < 0;
   $("locate").textContent =
     target < 0 ? "Find an unanswered dot" : "Show selected dot";
@@ -491,6 +505,7 @@ function begin(pool = studyItems()) {
 function guess(i) {
   if (i < 0) return;
   if (state !== "quiz") {
+    if (config.wide && layer < 0) return show(i);
     selected = last = i;
     preview(-1);
     list();

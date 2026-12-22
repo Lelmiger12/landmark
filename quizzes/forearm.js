@@ -1,7 +1,18 @@
-const first = config.name === "ulna" ? 9 : 0,
+const first = config.name === "ulna" ? 12 : 0,
   end = first + config.labels.length;
 function zone(x, y, z) {
   let j = identify(x, y, z);
+  if (j >= 9) j += 3; // Reserve slots 9–11 for the radial joint surfaces.
+  if (x>0) {
+    const radius = Math.hypot(x-37,z);
+    if (y<61 && radius<12) j=10;
+    else if (y<68 && y>56 && radius>13 && (z<0 || x<26)) j=9;
+    // Oblique distal joint surface facing the proximal carpal row.
+    if (y>432+.44*(x-18) && ((x-29)/17)**2+(z/15)**2<1) j=11;
+  } else {
+    if (x>-28 && ((y-88)/17)**2+((z+0.03*(y-89))/5.5)**2<1) j=23;
+    if (x>-31 && ((y-434)/10)**2+(z/17)**2<1) j=24;
+  }
   return j < first || j >= end ? -1 : j - first;
 }
 function identify(x, y, z) {
@@ -43,9 +54,10 @@ function identify(x, y, z) {
   return 14;
 }
 
+function tilt(v) { return v===4 ? -Math.PI/2 : v===5 ? Math.PI/2 : 0; }
 function updateAngle() {
   let face = turns.findIndex(
-    (t) => Math.cos(yaw - t) > 0.998 && Math.cos(pitch) > 0.998,
+    (t,i) => Math.cos(yaw - t) > 0.998 && Math.cos(pitch-tilt(i)) > 0.998,
   );
   buttons.forEach((b, i) => b.classList.toggle("on", face === i));
   $("angle").textContent =
@@ -55,8 +67,8 @@ function updateAngle() {
 function view(v = 0) {
   split = pair && v >= 2;
   yaw = turns[v];
-  pitch = dx = dy = 0;
-  zoom = 1;
+  pitch = tilt(v); dx = dy = 0;
+  zoom = v>=4 ? Math.min(2.3,W/((pair?190:114)*Math.min(H/493,W/176))) : 1;
   selected = -1;
   preview(-1);
   draw();
@@ -65,7 +77,7 @@ function show(i) {
   selected = last = i;
   split = pair && side[i] >= 2;
   yaw = turns[side[i]];
-  pitch = 0;
+  pitch = tilt(side[i]);
   zoom = anchor[i][1] < 130 || anchor[i][1] > 395 ? 3.6 : 2.35;
   let k = Math.min(H / 493, W / 176) * zoom;
   dx =
@@ -76,7 +88,7 @@ function show(i) {
     ) /
       64) *
     k;
-  dy = -(P[pins[i] + 1] / 64 - 229) * k * 0.91;
+  dy = -((P[pins[i]+1]/64-229)*Math.cos(pitch) - P[pins[i]+2]/64*Math.sin(pitch))*k;
   preview(-1);
   draw();
   list();

@@ -40,7 +40,10 @@
     "Capitulum",
     "Posterior surface",
     "Radial groove",
-    "Olecranon fossa"
+    "Olecranon fossa",
+    "Ulnar nerve groove",
+    "Crest of greater tubercle",
+    "Crest of lesser tubercle"
   ],
   "facts": [
     "The head forms the ball of the shoulder joint. It fits into the glenoid cavity you studied on the scapula.",
@@ -65,7 +68,10 @@
     "Capitulum means little head. It meets the head of the radius, which turns during forearm rotation.",
     "The lateral and medial heads of triceps originate on the back of the humerus, above and below the radial groove respectively.",
     "The radial nerve travels with the deep artery of the arm in this groove. Its course is marked approximately because the groove is subtle in this photograph.",
-    "This deep hollow receives the olecranon when you straighten your elbow. The small opening here resembles an olecranon aperture, a variation that can connect this fossa to the coronoid fossa."
+    "This deep hollow receives the olecranon when you straighten your elbow. The small opening here resembles an olecranon aperture, a variation that can connect this fossa to the coronoid fossa.",
+    "The nerve passes behind the medial epicondyle here on its way to the forearm.",
+    "The lateral lip of the bicipital groove provides insertion for pectoralis major.",
+    "The medial lip of the bicipital groove provides insertion for teres major."
   ],
   "side": [
     1,
@@ -90,7 +96,10 @@
     0,
     1,
     1,
-    1
+    1,
+    1,
+    0,
+    0
   ],
   "anchor": [
     [
@@ -207,6 +216,38 @@
       -3,
       419,
       -5
+    ],
+    [
+      -25,
+      427,
+      -13
+    ],
+    [
+      6,
+      78,
+      14
+    ],
+    [
+      -9,
+      64,
+      13
     ]
-  ]
+  ],
+  "aliases": {
+    "Ulnar nerve groove": [
+      "groove for ulnar nerve",
+      "sulcus for ulnar nerve",
+      "ulnar groove"
+    ],
+    "Crest of greater tubercle": [
+      "lateral lip of intertubercular sulcus",
+      "lateral lip of bicipital groove",
+      "greater tubercle crest"
+    ],
+    "Crest of lesser tubercle": [
+      "medial lip of intertubercular sulcus",
+      "medial lip of bicipital groove",
+      "lesser tubercle crest"
+    ]
+  }
 }

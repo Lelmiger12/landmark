@@ -2,20 +2,22 @@
   "name": "radius",
   "initial": 0,
   "title": "Explore the radius",
-  "hint": "Rotate to locate the target. Use Elbow or Wrist for a closer look.",
+  "hint": "Rotate or use Superior for the elbow end and Inferior for the wrist end.",
   "height": 493,
   "width": 176,
   "smoothTags": false,
   "tolerance": 3,
   "header": "<header><div class=\"logo\">Landmark</div><span>Forearm　/　Left radius</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
-  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Medial</button><button>Lateral</button></nav><div class=\"detail\"><button id=\"hip\">Elbow +</button><button id=\"knee\">Wrist +</button></div>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Medial</button><button>Lateral</button><button>Superior</button><button>Inferior</button></nav><div class=\"detail\"><button id=\"hip\">Elbow +</button><button id=\"knee\">Wrist +</button></div>",
   "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b>Left radius · 3D",
   "credit": "<footer>Adapted from <a href=\"https://commons.wikimedia.org/wiki/File:Human_radius.stl\" target=\"_blank\" rel=\"noopener\">Human radius</a> by Eric Bauer and the donor-based undergraduate human anatomy lab at Elon University · <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Mesh simplified, mirrored for a left anterior view, rescaled, reoriented and annotated for this quiz. Study regions are approximate, especially the smaller ridges and grooves. Check fine details against your course atlas.",
   "turns": [
     0,
     3.141592653589793,
     1.5707963267948966,
-    -1.5707963267948966
+    -1.5707963267948966,
+    0,
+    0
   ],
   "labels": [
     "Head of radius",
@@ -26,7 +28,10 @@
     "Ulnar notch of radius",
     "Radial styloid process",
     "Dorsal tubercle of radius (Lister’s)",
-    "Posterior border of radius"
+    "Posterior border of radius",
+    "Articular circumference of radial head",
+    "Fovea of radial head",
+    "Carpal articular surface"
   ],
   "facts": [
     "The disc-shaped head meets the capitulum of the humerus. Its rim, the articular circumference, turns against the radial notch of the ulna inside the annular ligament.",
@@ -37,7 +42,10 @@
     "This shallow depression on the medial side of the distal radius meets the ulnar head.",
     "Styloid means pointed. Feel this projection on the thumb side of the wrist, just distal to the brachioradialis insertion.",
     "This bump on the back of the wrist redirects the extensor pollicis longus tendon as it travels toward the thumb.",
-    "This ridge separates the lateral and posterior surfaces of the shaft. The interosseous border lies farther toward the ulna."
+    "This ridge separates the lateral and posterior surfaces of the shaft. The interosseous border lies farther toward the ulna.",
+    "The smooth rim turns against the radial notch and annular ligament during forearm rotation.",
+    "The shallow cup on top receives the capitulum of the humerus.",
+    "The distal joint surface meets the scaphoid and lunate at the wrist."
   ],
   "side": [
     0,
@@ -48,7 +56,10 @@
     2,
     0,
     1,
-    1
+    1,
+    1,
+    4,
+    5
   ],
   "anchor": [
     [
@@ -95,6 +106,41 @@
       52,
       225,
       -11
+    ],
+    [
+      35,
+      62,
+      -17
+    ],
+    [
+      37,
+      59,
+      0
+    ],
+    [
+      29,
+      441,
+      0
     ]
-  ]
+  ],
+  "aliases": {
+    "Articular circumference of radial head": [
+      "articular circumference",
+      "articular circumference of radius",
+      "articular circumference of head of radius",
+      "radial head articular circumference"
+    ],
+    "Fovea of radial head": [
+      "head fovea",
+      "radial head fovea",
+      "fovea",
+      "fovea of head of radius",
+      "articular fovea"
+    ],
+    "Carpal articular surface": [
+      "carpal surface",
+      "carpal articular surface of radius",
+      "distal articular surface of radius"
+    ]
+  }
 }

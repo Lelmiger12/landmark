@@ -99,3 +99,13 @@ Source identifiers in each model are BodyParts3D STL file numbers from the colle
 Anatomy references include [UAMS thorax tables](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-thorax/), [the skull](https://pressbooks.publishdot.com/anatomyphysiology/chapter/10-9-the-skull/) and [Baylor otolaryngology curriculum](https://www.bcm.edu/sites/default/files/2013/ec/otolaryngology-core-curriculum.pdf).
 
 When editing, verify both quiz modes at narrow and wide viewport sizes, transitions between practice groups, lateral views, surface hit tests, missed-only rounds, the existing vertebral quizzes and the single-file offline export.
+
+## Full skeleton and upper limb updates
+
+The Full skeleton card under Skeletal loads its own model on demand. Its 206 separate targets use the adult count of 80 axial and 126 appendicular bones. Within that quiz, sided names are required. The same bone can occur in a regional quiz, so the home total counts quiz targets, not unique anatomy terms.
+
+The skeleton mesh uses BodyParts3D FMA files from the collection above, reduced and reoriented in their common coordinate system. The FMA list follows the labels. The left scapula is mirrored from the right. Three sternal components make one target. FMA16202 is divided near 824 mm into sacrum and coccyx. The six zero-source entries reuse the schematic ossicles with one chain per side. They are enlarged and separated for teaching. Bone positions and joint boundaries are approximate.
+
+The skeleton alone opts into 32-bit triangle indices and wider region IDs. Its position factor of 2 expands the encoded 1/32 mm units. Each range is half-open. The renderer restricts both projection and triangle drawing to the active range. Study starts with a whole-body view. Quiz mode groups a shuffled pool by region and shows close-ups. Use anatomical left and right as seen from the subject’s perspective.
+
+Check all 206 pins with Find an unanswered dot, the axial and appendicular pools and each individual set. Confirm that rib hint two hides numbers in both quizzes. The wrist has separate bone and landmark layers with shared geometry. The mixed forearm uses the 12 radius labels followed by the 13 ulna labels. Retest the end-on views and separate quizzes if their order changes.
