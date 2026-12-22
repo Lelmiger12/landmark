@@ -560,3 +560,20 @@ body.clavicle nav#views {
     height: calc(100% - 94px);
   }
 }
+
+:is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx) #views {
+  display:grid;
+  grid-template-columns:repeat(2,auto);
+}
+:is(.cervical,.thoracic,.lumbar) #set {
+  font-size:12px;
+  padding:9px 6px;
+}
+@media(max-width:800px) {
+  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx) .tools {display:flex;bottom:6px}
+  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx) canvas {
+    top:116px;
+    height:calc(100% - 168px);
+  }
+  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx) .stage {min-height:460px}
+}

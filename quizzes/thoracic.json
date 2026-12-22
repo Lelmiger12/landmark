@@ -1,0 +1,479 @@
+{
+  "name": "thoracic",
+  "initial": 0,
+  "title": "Explore the thoracic vertebrae",
+  "header": "<header><div class=\"logo\">Landmark</div><span>Thoracic vertebrae</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Right</button><button>Left</button><button>Superior</button><button>Inferior</button></nav><div class=\"detail\"><select id=\"set\" aria-label=\"Practice set\"><option value=\"all\">All 20</option><option value=\"0\">Levels · 12</option><option value=\"1\">T7 anatomy · 8</option></select></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b><span id=\"part\">thoracic vertebrae</span>",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Thoracic vertebrae. Reoriented and compressed. Meshes and previews share this license. Highlights are approximate.",
+  "height": 490,
+  "width": 470,
+  "tolerance": 3,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966,
+    0,
+    0
+  ],
+  "labels": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T7",
+    "T8",
+    "T9",
+    "T10",
+    "T11",
+    "T12",
+    "Vertebral body",
+    "Spinous process",
+    "Transverse process",
+    "Lamina",
+    "Pedicle",
+    "Vertebral foramen",
+    "Transverse costal facet",
+    "Superior costal demifacet"
+  ],
+  "facts": [
+    "The highest bone of this region sits at its upper junction. The first rib meets a complete facet on this body.",
+    "Look between T1 and T3. Rib 2 articulates with this vertebra.",
+    "Look between T2 and T4. Rib 3 articulates with this vertebra.",
+    "Look between T3 and T5. Rib 4 articulates with this vertebra.",
+    "Look between T4 and T6. Rib 5 articulates with this vertebra.",
+    "Look between T5 and T7. Rib 6 articulates with this vertebra.",
+    "Look between T6 and T8. Rib 7 articulates with this vertebra.",
+    "Look between T7 and T9. Rib 8 articulates with this vertebra.",
+    "Look between T8 and T10. Rib 9 articulates with this vertebra.",
+    "Look between T9 and T11. Rib 10 articulates with this vertebra.",
+    "Look between T10 and T12. Rib 11 articulates with this vertebra.",
+    "This is the lowest bone of the region. This transitional vertebra meets the last rib and articulates with L1.",
+    "The anterior block bears compressive load and meets the intervertebral discs.",
+    "This posterior midline projection provides a lever for muscles and ligaments. In the mid-back it slopes sharply downward.",
+    "This lateral projection provides leverage for muscles acting on the spine.",
+    "This plate forms the posterior arch between the spinous and articular processes.",
+    "This short bridge connects the body to the posterior arch. Its notches help form the openings for spinal nerves.",
+    "The marked inner rim borders the central opening. Stacked openings form the vertebral canal.",
+    "This small surface on the transverse process meets the tubercle of the same-numbered rib.",
+    "This upper side of the body meets part of the head of the same-numbered rib."
+  ],
+  "side": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2
+  ],
+  "anchor": [
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ]
+  ],
+  "aliases": {
+    "T1": [
+      "T 1",
+      "thoracic 1",
+      "thoracic vertebra 1"
+    ],
+    "T2": [
+      "T 2",
+      "thoracic 2",
+      "thoracic vertebra 2"
+    ],
+    "T3": [
+      "T 3",
+      "thoracic 3",
+      "thoracic vertebra 3"
+    ],
+    "T4": [
+      "T 4",
+      "thoracic 4",
+      "thoracic vertebra 4"
+    ],
+    "T5": [
+      "T 5",
+      "thoracic 5",
+      "thoracic vertebra 5"
+    ],
+    "T6": [
+      "T 6",
+      "thoracic 6",
+      "thoracic vertebra 6"
+    ],
+    "T7": [
+      "T 7",
+      "thoracic 7",
+      "thoracic vertebra 7"
+    ],
+    "T8": [
+      "T 8",
+      "thoracic 8",
+      "thoracic vertebra 8"
+    ],
+    "T9": [
+      "T 9",
+      "thoracic 9",
+      "thoracic vertebra 9"
+    ],
+    "T10": [
+      "T 10",
+      "thoracic 10",
+      "thoracic vertebra 10"
+    ],
+    "T11": [
+      "T 11",
+      "thoracic 11",
+      "thoracic vertebra 11"
+    ],
+    "T12": [
+      "T 12",
+      "thoracic 12",
+      "thoracic vertebra 12"
+    ],
+    "Vertebral body": [
+      "body",
+      "centrum"
+    ],
+    "Vertebral foramen": [
+      "spinal foramen"
+    ],
+    "Transverse costal facet": [
+      "costal facet of transverse process",
+      "facet for tubercle of rib"
+    ],
+    "Superior costal demifacet": [
+      "superior costal facet"
+    ]
+  },
+  "groups": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "groupNames": [
+    "Levels",
+    "T7"
+  ],
+  "frames": [
+    [
+      0,
+      48697,
+      0,
+      292182,
+      0,
+      229,
+      0,
+      1
+    ],
+    [
+      23272,
+      28642,
+      139632,
+      171852,
+      0.3205,
+      224.4662,
+      -19.1156,
+      4.612907
+    ]
+  ],
+  "regions": [
+    [
+      12,
+      75,
+      [
+        [
+          0.0,
+          128.42,
+          95.0
+        ]
+      ]
+    ],
+    [
+      13,
+      24,
+      [
+        [
+          3.0,
+          259.36,
+          -143.0
+        ],
+        [
+          3.0,
+          178.31,
+          -112.0
+        ]
+      ]
+    ],
+    [
+      14,
+      29,
+      [
+        [
+          152.0,
+          135.61,
+          -106.0
+        ],
+        [
+          120.0,
+          138.58,
+          -98.0
+        ]
+      ]
+    ],
+    [
+      15,
+      23,
+      [
+        [
+          28.0,
+          161.77,
+          -96.0
+        ]
+      ]
+    ],
+    [
+      16,
+      19,
+      [
+        [
+          60.0,
+          110.42,
+          -34.0
+        ]
+      ]
+    ],
+    [
+      17,
+      22,
+      [
+        [
+          -22.0,
+          130.02,
+          17.0
+        ],
+        [
+          0.0,
+          131.23,
+          14.0
+        ],
+        [
+          22.0,
+          130.68,
+          17.0
+        ]
+      ]
+    ],
+    [
+      18,
+      17,
+      [
+        [
+          -160.0,
+          141.3,
+          -84.0
+        ]
+      ]
+    ],
+    [
+      19,
+      15,
+      [
+        [
+          -79.73,
+          142.0,
+          -5.0
+        ]
+      ]
+    ]
+  ],
+  "bounds": [
+    [
+      0,
+      0
+    ],
+    [
+      2807,
+      16842
+    ],
+    [
+      6987,
+      41922
+    ],
+    [
+      11442,
+      68652
+    ],
+    [
+      15907,
+      95442
+    ],
+    [
+      20824,
+      124944
+    ],
+    [
+      23272,
+      139632
+    ],
+    [
+      28642,
+      171852
+    ],
+    [
+      31245,
+      187470
+    ],
+    [
+      36888,
+      221328
+    ],
+    [
+      42852,
+      257112
+    ],
+    [
+      45678,
+      274068
+    ],
+    [
+      48697,
+      292182
+    ]
+  ],
+  "stack": true,
+  "hint": "Rotate to locate the structure. An opening is marked on its rim.",
+  "studyHint": "Choose a level or an isolated specimen from the practice menu."
+}
