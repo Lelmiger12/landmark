@@ -124,7 +124,7 @@ function render() {
     }
   if (focusID >= 0)
     for (let k of mask[focusID]) {
-      let v = base[k + 1];
+      let v = config.tint ? Math.max(base[k],base[k+1]) : base[k + 1];
       pixels[k] = v * 0.29;
       pixels[k + 1] = v * 1.06;
       pixels[k + 2] = v * 0.94;
@@ -169,6 +169,8 @@ function paintBone() {
       A = a * 3,
       B = b * 3,
       C = d * 3;
+    if (tag[a] === -3) continue;
+    const tint = config.tint?.[a];
     let x = V[A],
       y = V[A + 1],
       u = V[B] - x,
@@ -209,6 +211,13 @@ function paintBone() {
           lum[d] * g +
           (((l * 13) % 89) / 89 - 0.5) * 6;
         l *= 4;
+        if (tint) {
+          pixels[l] = m * tint[0];
+          pixels[l + 1] = m * tint[1];
+          pixels[l + 2] = m * tint[2];
+          pixels[l + 3] = 255;
+          continue;
+        }
         if (id === -2) {
           // Hand context is visible but never a quiz target.
           pixels[l] = m * 0.49;

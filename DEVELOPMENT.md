@@ -79,3 +79,13 @@ The five spine quizzes share quizzes/spine.js. Level rounds use contiguous verte
 The source identifiers in each model refer to FMA-numbered STL files in [BodyParts3D via Kevin Mattheus Moerman](https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/main/assets/BodyParts3D_data/stl). BodyParts3D © The Database Center for Life Science. Adapted meshes and previews use [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). FMA16202 contains the sacrum and coccyx together. The cut at source Z = 824 and the closed surfaces on both sides approximate the joint. The coccyx was subdivided. Foramina are indicated by their rims. Small landmarks and boundaries are approximate.
 
 Verify region tabs with arrows, Home and End. Test both modes and missed-only rounds, automatic transitions from levels to isolated views, atlas and axis aliases, superior and inferior views, and the exported offline site.
+
+## Right shoulder and upper arm
+
+Five launch cards share models/shoulder.json and quizzes/shoulder.{js,json}. Profile keys select the allowed groups. Piece starts are vertex offsets in one coordinate frame. Bone landmark centers use millimeters in that frame and refer to the ordered piece index. Keep start offsets, group order and mesh order synchronized when replacing geometry. Negative tag -3 hides inactive geometry, while -1 retains visible context.
+
+Study in All systems steps from superficial to deep muscles, nerves and arteries, bones and landmarks. Use the practice selector to isolate a group. During rounds zoom is independent of the question layer. Verify all five profiles in both modes, resets, practice filters, missed-only replay, leaving a round, and offline export.
+
+Source meshes and thumbnails are adapted from BodyParts3D © The Database Center for Life Science via the STL collection linked above, under CC BY-SA 2.1 Japan. The nerve paths and vessels other than the subclavian artery are schematic, enlarged, and incomplete. Review their courses and the approximate landmark regions with an anatomy instructor before using for assessment.
+
+Reading for anatomical relationships includes TeachMeAnatomy on [upper limb arteries](https://teachmeanatomy.info/upper-limb/vessels/arteries/), the [axillary nerve](https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/), the [radial nerve](https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/) and the [musculocutaneous nerve](https://teachmeanatomy.info/upper-limb/nerves/musculocutaneous-nerve/).

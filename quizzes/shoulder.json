@@ -1,0 +1,611 @@
+{
+  "parts": [
+    {
+      "name": "Deltoid",
+      "group": 0,
+      "start": 0,
+      "color": [
+        1.03,
+        0.43,
+        0.35
+      ],
+      "fact": "The shoulder cap has anterior, middle and posterior fibers. Its middle fibers help raise the arm out to the side.",
+      "side": 0
+    },
+    {
+      "name": "Pectoralis major",
+      "group": 0,
+      "start": 3906,
+      "color": [
+        0.92,
+        0.32,
+        0.32
+      ],
+      "fact": "This broad chest muscle converges on the upper humerus. It adducts and internally rotates the arm.",
+      "side": 0
+    },
+    {
+      "name": "Trapezius",
+      "group": 0,
+      "start": 7112,
+      "color": [
+        1.02,
+        0.51,
+        0.37
+      ],
+      "fact": "This large superficial back muscle links the neck and thorax to the shoulder girdle. Its upper and lower fibers help rotate the scapula upward.",
+      "side": 1
+    },
+    {
+      "name": "Biceps brachii",
+      "group": 0,
+      "start": 11018,
+      "color": [
+        0.99,
+        0.37,
+        0.3
+      ],
+      "fact": "Two heads run down the front of the arm. This muscle bends the elbow and turns the palm upward.",
+      "side": 0
+    },
+    {
+      "name": "Triceps brachii",
+      "group": 0,
+      "start": 13522,
+      "color": [
+        0.92,
+        0.43,
+        0.42
+      ],
+      "fact": "Three heads form the bulk of the posterior arm. Together they straighten the elbow.",
+      "side": 1
+    },
+    {
+      "name": "Supraspinatus",
+      "group": 1,
+      "start": 16726,
+      "color": [
+        1.03,
+        0.43,
+        0.35
+      ],
+      "fact": "This cuff muscle sits above the scapular spine. It helps initiate arm abduction.",
+      "side": 1
+    },
+    {
+      "name": "Infraspinatus",
+      "group": 1,
+      "start": 18428,
+      "color": [
+        0.92,
+        0.32,
+        0.32
+      ],
+      "fact": "This broad cuff muscle occupies the fossa below the scapular spine. It externally rotates the arm.",
+      "side": 1
+    },
+    {
+      "name": "Teres minor",
+      "group": 1,
+      "start": 20330,
+      "color": [
+        1.02,
+        0.51,
+        0.37
+      ],
+      "fact": "This narrow cuff muscle runs along the lateral scapular border just below infraspinatus. It assists external rotation.",
+      "side": 1
+    },
+    {
+      "name": "Subscapularis",
+      "group": 1,
+      "start": 21532,
+      "color": [
+        0.99,
+        0.37,
+        0.3
+      ],
+      "fact": "The anterior face of the scapula houses this cuff muscle. Its tendon reaches the lesser tubercle and internally rotates the arm.",
+      "side": 0
+    },
+    {
+      "name": "Teres major",
+      "group": 1,
+      "start": 23726,
+      "color": [
+        0.92,
+        0.43,
+        0.42
+      ],
+      "fact": "This posterior axillary fold muscle runs from the lower scapula toward the front of the humerus. It helps adduct and internally rotate the arm.",
+      "side": 1
+    },
+    {
+      "name": "Pectoralis minor",
+      "group": 1,
+      "start": 25228,
+      "color": [
+        1.03,
+        0.43,
+        0.35
+      ],
+      "fact": "A small chest muscle runs from ribs to the coracoid process. It draws the scapula forward and downward.",
+      "side": 0
+    },
+    {
+      "name": "Coracobrachialis",
+      "group": 1,
+      "start": 26634,
+      "color": [
+        0.92,
+        0.32,
+        0.32
+      ],
+      "fact": "This slim muscle links the coracoid process to the medial humeral shaft. It flexes and adducts the arm.",
+      "side": 0
+    },
+    {
+      "name": "Brachialis",
+      "group": 1,
+      "start": 27736,
+      "color": [
+        1.02,
+        0.51,
+        0.37
+      ],
+      "fact": "Deep to the biceps, this elbow flexor arises from the distal anterior humerus. Its insertion is on the ulna.",
+      "side": 0
+    },
+    {
+      "name": "Levator scapulae",
+      "group": 1,
+      "start": 28938,
+      "color": [
+        0.99,
+        0.37,
+        0.3
+      ],
+      "fact": "This strap runs from the upper cervical spine to the superior medial border of the scapula. It elevates the shoulder blade.",
+      "side": 1
+    },
+    {
+      "name": "Rhomboid major",
+      "group": 1,
+      "start": 30240,
+      "color": [
+        0.92,
+        0.43,
+        0.42
+      ],
+      "fact": "This broad muscle runs from the thoracic spine to the medial scapular border below the root of the spine. It retracts the scapula.",
+      "side": 1
+    },
+    {
+      "name": "Rhomboid minor",
+      "group": 1,
+      "start": 31542,
+      "color": [
+        1.03,
+        0.43,
+        0.35
+      ],
+      "fact": "This narrow muscle lies above its larger partner near the root of the scapular spine. It helps retract the scapula.",
+      "side": 1
+    },
+    {
+      "name": "Axillary nerve",
+      "group": 2,
+      "start": 32444,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ],
+      "fact": "This branch curves behind the surgical neck through the quadrangular space. It supplies deltoid and teres minor.",
+      "side": 1
+    },
+    {
+      "name": "Suprascapular nerve",
+      "group": 2,
+      "start": 32994,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ],
+      "fact": "This upper trunk branch passes toward the notch in the superior scapular border. It supplies supraspinatus and infraspinatus.",
+      "side": 1
+    },
+    {
+      "name": "Musculocutaneous nerve",
+      "group": 2,
+      "start": 33544,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ],
+      "fact": "This branch pierces coracobrachialis and runs between biceps and brachialis. It supplies the anterior arm compartment.",
+      "side": 0
+    },
+    {
+      "name": "Median nerve",
+      "group": 2,
+      "start": 34094,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ],
+      "fact": "This branch descends with the brachial artery toward the cubital fossa. It supplies many forearm flexors.",
+      "side": 0
+    },
+    {
+      "name": "Ulnar nerve",
+      "group": 2,
+      "start": 34644,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ],
+      "fact": "This branch shifts behind the medial epicondyle near the elbow. It supplies many intrinsic hand muscles.",
+      "side": 0
+    },
+    {
+      "name": "Radial nerve",
+      "group": 2,
+      "start": 35194,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ],
+      "fact": "This posterior cord branch winds around the back of the humerus. It supplies the elbow extensors.",
+      "side": 1
+    },
+    {
+      "name": "Subclavian artery",
+      "group": 3,
+      "start": 35744,
+      "color": [
+        1.33,
+        0.26,
+        0.26
+      ],
+      "fact": "This vessel passes toward the outer border of the first rib. Beyond that point it continues as the axillary artery.",
+      "side": 0
+    },
+    {
+      "name": "Axillary artery",
+      "group": 3,
+      "start": 36746,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ],
+      "fact": "This segment runs from the lateral edge of the first rib to the inferior border of teres major. It supplies the shoulder and armpit.",
+      "side": 0
+    },
+    {
+      "name": "Brachial artery",
+      "group": 3,
+      "start": 37296,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ],
+      "fact": "This main upper arm vessel begins below teres major and travels toward the cubital fossa.",
+      "side": 0
+    },
+    {
+      "name": "Posterior circumflex humeral artery",
+      "group": 3,
+      "start": 37846,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ],
+      "fact": "This branch travels through the quadrangular space with the axillary nerve. It wraps behind the surgical neck.",
+      "side": 1
+    },
+    {
+      "name": "Anterior circumflex humeral artery",
+      "group": 3,
+      "start": 38396,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ],
+      "fact": "This smaller branch crosses the front of the surgical neck. It connects with its larger posterior partner.",
+      "side": 0
+    },
+    {
+      "name": "Deep artery of arm",
+      "group": 3,
+      "start": 38946,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ],
+      "fact": "This vessel accompanies the radial nerve along the back of the humerus. It supplies the posterior compartment.",
+      "side": 1
+    },
+    {
+      "name": "Subscapular artery",
+      "group": 3,
+      "start": 39496,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ],
+      "fact": "This large branch descends toward the lateral border of the scapula. It gives rise to the circumflex scapular and thoracodorsal arteries.",
+      "side": 0
+    },
+    {
+      "name": "Clavicle",
+      "group": 4,
+      "start": 40046,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ],
+      "fact": "This curved strut connects the sternum to the acromion. It holds the shoulder away from the thorax.",
+      "side": 0
+    },
+    {
+      "name": "Scapula",
+      "group": 4,
+      "start": 41947,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ],
+      "fact": "This flat triangular bone glides over the rib cage. Its socket receives the humeral head.",
+      "side": 1
+    },
+    {
+      "name": "Humerus",
+      "group": 4,
+      "start": 49549,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ],
+      "fact": "This long bone connects shoulder and elbow. The rounded proximal end meets the scapula.",
+      "side": 0
+    },
+    {
+      "name": "Sternal end of clavicle",
+      "group": 5,
+      "bone": 29,
+      "center": [
+        85.0,
+        155.9,
+        43.35
+      ],
+      "radius": 11.049999999999999,
+      "side": 0,
+      "fact": "The thicker medial end meets the manubrium at the sternoclavicular joint."
+    },
+    {
+      "name": "Acromial end of clavicle",
+      "group": 5,
+      "bone": 29,
+      "center": [
+        -22.099999999999998,
+        140.60000000000002,
+        -17.0
+      ],
+      "radius": 11.049999999999999,
+      "side": 4,
+      "fact": "The flattened lateral end meets the scapula at the AC joint."
+    },
+    {
+      "name": "Acromion",
+      "group": 5,
+      "bone": 30,
+      "center": [
+        -34.85,
+        145.7,
+        -19.55
+      ],
+      "radius": 14.45,
+      "side": 2,
+      "fact": "This roof over the humeral head continues from the scapular spine. It meets the clavicle."
+    },
+    {
+      "name": "Coracoid process",
+      "group": 5,
+      "bone": 30,
+      "center": [
+        -13.6,
+        162.7,
+        10.2
+      ],
+      "radius": 9.35,
+      "side": 0,
+      "fact": "This hook projects forward from the scapula. It anchors pectoralis minor and the short head of biceps."
+    },
+    {
+      "name": "Spine of scapula",
+      "group": 5,
+      "bone": 30,
+      "center": [
+        6.8,
+        173.75,
+        -58.65
+      ],
+      "radius": 19.55,
+      "side": 1,
+      "fact": "This posterior ridge separates the supraspinous and infraspinous fossae. The middle portion is marked."
+    },
+    {
+      "name": "Inferior angle of scapula",
+      "group": 5,
+      "bone": 30,
+      "center": [
+        20.4,
+        268.1,
+        -70.55
+      ],
+      "radius": 14.45,
+      "side": 1,
+      "fact": "The medial and lateral borders meet at this lower tip. It moves laterally with upward rotation."
+    },
+    {
+      "name": "Head of humerus",
+      "group": 5,
+      "bone": 31,
+      "center": [
+        -28.05,
+        164.4,
+        -8.5
+      ],
+      "radius": 13.6,
+      "side": 0,
+      "fact": "The rounded proximal articular surface fits into the glenoid cavity."
+    },
+    {
+      "name": "Greater tubercle",
+      "group": 5,
+      "bone": 31,
+      "center": [
+        -58.65,
+        166.1,
+        -8.5
+      ],
+      "radius": 11.049999999999999,
+      "side": 2,
+      "fact": "This lateral projection receives three rotator cuff tendons."
+    },
+    {
+      "name": "Medial epicondyle",
+      "group": 5,
+      "bone": 31,
+      "center": [
+        -61.199999999999996,
+        393.04999999999995,
+        -22.099999999999998
+      ],
+      "radius": 11.049999999999999,
+      "side": 1,
+      "fact": "This inner elbow prominence anchors the common flexor tendon. The ulnar nerve passes behind it."
+    },
+    {
+      "name": "Lateral epicondyle",
+      "group": 5,
+      "bone": 31,
+      "center": [
+        -103.7,
+        393.04999999999995,
+        -21.25
+      ],
+      "radius": 8.5,
+      "side": 2,
+      "fact": "This outer elbow prominence anchors the common extensor tendon."
+    }
+  ],
+  "profiles": {
+    "shoulder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "shouldermuscles": [
+      0,
+      1
+    ],
+    "shouldernerves": [
+      2
+    ],
+    "shoulderarteries": [
+      3
+    ],
+    "shoulderbones": [
+      4,
+      5
+    ]
+  },
+  "groupNames": [
+    "Surface muscles",
+    "Deep muscles",
+    "Nerves",
+    "Arteries",
+    "Bones",
+    "Landmarks"
+  ],
+  "name": "shoulder",
+  "initial": 0,
+  "width": 365,
+  "height": 485,
+  "tolerance": 3,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966,
+    0,
+    0
+  ],
+  "grouped": true,
+  "aliases": {
+    "Axillary nerve": [
+      "axillary"
+    ],
+    "Musculocutaneous nerve": [
+      "musculocutaneous"
+    ],
+    "Deep artery of arm": [
+      "profunda brachii",
+      "profunda brachii artery",
+      "deep brachial artery"
+    ],
+    "Head of humerus": [
+      "humeral head"
+    ],
+    "Spine of scapula": [
+      "scapular spine"
+    ],
+    "Inferior angle of scapula": [
+      "inferior angle"
+    ],
+    "Clavicle": [
+      "collarbone"
+    ],
+    "Scapula": [
+      "shoulder blade"
+    ],
+    "Biceps brachii": [
+      "biceps"
+    ],
+    "Triceps brachii": [
+      "triceps"
+    ],
+    "Posterior circumflex humeral artery": [
+      "posterior humeral circumflex artery"
+    ],
+    "Anterior circumflex humeral artery": [
+      "anterior humeral circumflex artery"
+    ]
+  },
+  "title": "Right shoulder & arm",
+  "header": "<header><div class=\"logo\">Landmark</div><span>Right shoulder &amp; arm</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Lateral</button><button>Medial</button><button>Superior</button><button>Inferior</button></nav><div class=\"detail\"><select id=\"set\" aria-label=\"Practice set\"></select><button id=\"auto\" aria-pressed=\"true\">Auto depth</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b><span id=\"part\"></span></div><div id=\"band\"></div>",
+  "hint": "Rotate and select the named structure.",
+  "studyHint": "Choose a structure to see its position and function.",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Right shoulder and arm. Adapted meshes and previews share this license. Nerves and arteries are partial teaching diagrams with enlarged paths. Only the subclavian artery uses source vessel geometry. Landmark boundaries are approximate."
+}
