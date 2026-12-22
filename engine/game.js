@@ -340,6 +340,7 @@ function size() {
   resizeBuffers(w, h, ctx.createImageData(w, h));
   dx = dy = 0;
   zoom = 1;
+  config.onZoom?.();
   draw();
 }
 function explain(i) {
@@ -467,7 +468,7 @@ function begin(pool = studyItems()) {
     let j = Math.floor(Math.random() * (i + 1));
     [queue[i], queue[j]] = [queue[j], queue[i]];
   }
-  if ((hard || config.stack) && config.surface) queue.sort((a, b) => section(a) - section(b));
+  if ((hard || config.stack || config.grouped) && config.surface) queue.sort((a, b) => section(a) - section(b));
   if (hard) {
     dots = true;
     target = -1;
@@ -567,6 +568,7 @@ function magnify(f, x = W / 2, y = H / 2) {
   dx = ((dx + W / 2 - x) * z) / zoom + x - W / 2;
   dy = ((dy + H / 2 - y) * z) / zoom + y - H / 2;
   zoom = z;
+  config.onZoom?.();
   if (z === 1) dx = dy = 0;
   redraw();
 }
@@ -641,7 +643,11 @@ canvas.ondblclick = () => view();
 buttons.forEach((b, i) => (b.onclick = () => view(i)));
 $("plus").onclick = () => magnify(1.3);
 $("minus").onclick = () => magnify(1 / 1.3);
-$("fit").onclick = () => view();
+$("fit").onclick = () => {
+  zoom = 1;
+  config.onZoom?.();
+  view();
+};
 $("pan").onclick = () => {
   pan = !pan;
   $("pan").classList.toggle("on", pan);
