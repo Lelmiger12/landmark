@@ -89,3 +89,13 @@ Study in All systems steps from superficial to deep muscles, nerves and arteries
 Source meshes and thumbnails are adapted from BodyParts3D © The Database Center for Life Science via the STL collection linked above, under CC BY-SA 2.1 Japan. The nerve paths and vessels other than the subclavian artery are schematic, enlarged, and incomplete. Review their courses and the approximate landmark regions with an anatomy instructor before using for assessment.
 
 Reading for anatomical relationships includes TeachMeAnatomy on [upper limb arteries](https://teachmeanatomy.info/upper-limb/vessels/arteries/), the [axillary nerve](https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/), the [radial nerve](https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/) and the [musculocutaneous nerve](https://teachmeanatomy.info/upper-limb/nerves/musculocutaneous-nerve/).
+
+## Skull, jaw, hyoid, middle ear and thorax
+
+The six new axial quizzes use the frame controls in quizzes/spine.js. Each maps entry is a base64 array of signed bytes, one per vertex in the matching frame. A value of -1 identifies background anatomy. Paired bones can share a target. The rib quiz accepts either rib in a pair and isolates right rib six for typical rib landmarks. Costal cartilage is omitted. The skull has separate views for bone groups, sutures, the cranial base and palate. Openings are marked on their rims. All regions are approximate. Fine openings absent from the mesh, including the mandibular foramen, are omitted from testing.
+
+Source identifiers in each model are BodyParts3D STL file numbers from the collection cited above. Meshes were reduced, reoriented and quantized. The original three ossicle shapes are schematic, deliberately separated, and not scaled to the skull. They teach identification and sequence only.
+
+Anatomy references include [UAMS thorax tables](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-thorax/), [the skull](https://pressbooks.publishdot.com/anatomyphysiology/chapter/10-9-the-skull/) and [Baylor otolaryngology curriculum](https://www.bcm.edu/sites/default/files/2013/ec/otolaryngology-core-curriculum.pdf).
+
+When editing, verify both quiz modes at narrow and wide viewport sizes, transitions between practice groups, lateral views, surface hit tests, missed-only rounds, the existing vertebral quizzes and the single-file offline export.

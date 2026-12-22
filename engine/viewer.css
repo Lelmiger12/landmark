@@ -561,21 +561,21 @@ body.clavicle nav#views {
   }
 }
 
-:is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx) #views {
+:is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) #views {
   display:grid;
   grid-template-columns:repeat(2,auto);
 }
-:is(.cervical,.thoracic,.lumbar) #set {
+:is(.cervical,.thoracic,.lumbar,.ribs,.skull) #set {
   font-size:12px;
   padding:9px 6px;
 }
 @media(max-width:800px) {
-  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx) .tools {display:flex;bottom:6px}
-  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx) canvas {
+  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) .tools {display:flex;bottom:6px}
+  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) canvas {
     top:116px;
     height:calc(100% - 168px);
   }
-  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx) .stage {min-height:460px}
+  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) .stage {min-height:460px}
 }
 
 .shoulder #views {display:grid;grid-template-columns:repeat(2,auto)}
@@ -590,4 +590,16 @@ body.clavicle nav#views {
  .shoulder canvas{top:116px;height:calc(100% - 195px)}
  .shoulder .stage{min-height:500px}
  .shoulder #band{bottom:53px}
+}
+
+:is(.skull,.ribs) #set {min-height:40px;max-width:min(40vw,190px)}
+:is(.skull,.ribs) .detail #set {
+  appearance:none;
+  width:min(40vw,190px);
+  padding:0 21px 0 8px;
+  line-height:38px;
+  background-image:linear-gradient(45deg,transparent 50%,#a5c6d7 50%),linear-gradient(135deg,#a5c6d7 50%,transparent 50%);
+  background-position:right 13px center,right 8px center;
+  background-size:5px 5px;
+  background-repeat:no-repeat;
 }

@@ -28,6 +28,8 @@ function activate(i) {
   config.faceLimit = stop;
   const stack = config.stack && layer === 0;
   const paths = config.regions.filter(([id]) => section(id) === layer);
+  // Separate vertex maps let the same mesh support bone and landmark rounds.
+  const mapped = config.maps ? atob(config.maps[layer]) : null;
   let bone = 0;
   for (let v=start; v<end; v++) {
     const k = 3*v;
@@ -37,6 +39,10 @@ function activate(i) {
     P[k] = Math.round(64*x);
     P[k+1] = Math.round(64*y);
     P[k+2] = Math.round(64*z);
+    if (mapped) {
+      tag[v] = mapped.charCodeAt(v-start); // Int8Array converts 255 to -1
+      continue;
+    }
     if (stack) {
       if (v >= config.bounds[bone+1][0]) bone++;
       tag[v] = bone;
@@ -66,7 +72,7 @@ function handStatus() {
   if ($("set")) $("set").disabled = state === "quiz";
   if (state === "quiz") {
     activate(queue[0]);
-    $("tag").textContent = config.stack && !layer ? "Find the vertebra" : "Find the landmark · "+config.groupNames[layer];
+    $("tag").textContent = config.stack && !layer ? "Find the vertebra" : (config.maps ? "Find the structure · " : "Find the landmark · ")+config.groupNames[layer];
     if (config.stack && !layer) $("hint").textContent = "Select a vertebra. Count down from the top or rotate to compare levels.";
   } else if (state === "study") {
     activate(config.initial);
@@ -101,8 +107,14 @@ function placeVisiblePins(regions) {
     const v = P.length + 3 * i;
     pins[i] = v;
     V[v] = -1;
-    if (pixels.length < Math.max(10 * ratio * ratio, scale * scale * 28))
+    if (pixels.length < Math.max(10 * ratio * ratio, scale * scale * (config.maps ? 6 : 28)))
       return;
+    // Aim the pin toward the middle of one rib rather than the gap between
+    // the two. Both surfaces still carry the same selectable question ID.
+    if (config.name === "ribs" && layer === 0 && Math.abs(Math.cos(yaw)) > .7) {
+      const half = pixels.filter(p => (p / 4) % W < W / 2 + dx);
+      if (half.length >= pixels.length * .35) pixels = half;
+    }
     let x = 0,
       y = 0;
     for (const p of pixels) {
