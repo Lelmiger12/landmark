@@ -2,6 +2,9 @@
 const section = i => config.groups[i];
 const tilts = [0,0,0,0,-Math.PI/2,Math.PI/2];
 let rest, layer = -2;
+// The front view superimposes the hyoid on the vertebral bodies.
+const neck = config.groupNames.indexOf("Neck");
+const defaultView = () => layer === neck ? 2 : 0;
 function zone() { return -1; }
 function practicePool() {
   const set = $("set").value;
@@ -52,7 +55,8 @@ function frameRegion(next) {
   $("overview").hidden = state!=="study" || layer<0;
   savedPose="";
   selected=hover=-1;
-  yaw=dx=dy=0;
+  yaw=turns[defaultView()];
+  dx=dy=0;
   pitch=layer>=11 ? tilts[4] : 0;
   zoom=1;
 }
@@ -85,7 +89,7 @@ function updateAngle() {
   buttons.forEach((b,i)=>b.classList.toggle("on",i===face));
   $("angle").textContent = face<0 ? "Free rotation" : buttons[face].textContent;
 }
-function view(v=0) {
+function view(v=defaultView()) {
   yaw=turns[v]; pitch=tilts[v]; dx=dy=0; zoom=1;
   selected=-1;
   preview(-1);
