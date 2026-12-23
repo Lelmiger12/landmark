@@ -1,4 +1,7 @@
 function zone(x, y, z) {
+  if (z < -5 && ((x+25)/5)**2 + ((y-427)/14)**2 < 1) return 23;
+  if (y>49 && y<106 && z>6 && Math.abs(x-1-(y-49)*.19)<3.4) return 24;
+  if (y>47 && y<90 && z>5 && Math.abs(x+13-(y-47)*.25)<3) return 25;
   if (y < 92) {
     let h = -0.68 * x - 0.62 * (y - 32) - 0.4 * (z + 6);
     if (h > 9) return 0;

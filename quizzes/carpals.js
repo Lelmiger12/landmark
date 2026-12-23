@@ -1,4 +1,22 @@
 // BodyParts3D meshes are contiguous, in proximal then distal row order.
+let layer = 0, switchSet;
+const section = i => i < 8 ? 0 : 1;
+function practicePool() {
+  const set = $("set")?.value ?? "all";
+  return set === "all" ? all : all.filter(i => section(i) === Number(set));
+}
+function handStatus() {
+  if (config.name !== "carpals") return;
+  $("set").disabled = state !== "study";
+  if (state === "quiz") {
+    switchSet(section(queue[0]));
+    $("tag").textContent = layer ? "Find the wrist landmark" : "Find the carpal";
+  } else if (state === "study") {
+    switchSet(section(config.initial));
+    selected = last = config.initial;
+    explain(last);
+  }
+}
 function zone(x, y, z, nz, vertex) {
   if (vertex >= config.contextStart) return -2;
   return config.starts.findLastIndex((start) => vertex >= start);
@@ -20,6 +38,7 @@ function view(v = 0) {
   draw();
 }
 function show(i) {
+  if (switchSet) switchSet(section(i));
   view(side[i]);
   selected = last = i;
   preview(-1);
@@ -44,6 +63,7 @@ function setupViews() {
     [-12, -72, -6],
     [-56, -51, 0],
   ];
+  const original = tag.slice();
   const hand = $("hand");
   const cutoff = F.findIndex((vertex) => vertex >= config.contextStart);
   let full = true;
@@ -54,7 +74,7 @@ function setupViews() {
     config.faceLimit = full ? F.length : cutoff;
     const center = foot ? [0, 0, 0] : [110, -530, 230];
     for (let i = 0; i < P.length; i++) {
-      const id = tag[Math.floor(i / 3)];
+      const id = original[Math.floor(i / 3)];
       const shift = full
         ? -center[i % 3]
         : split && id >= 0
@@ -80,6 +100,34 @@ function setupViews() {
     split = false;
     frameHand();
   };
+  if (!foot) {
+    const marks = new Int8Array(original.length).fill(-2);
+    for (let j=0; j<config.contextStart; j++) {
+      const x=rest[j*3]/64, y=rest[j*3+1]/64, z=rest[j*3+2]/64;
+      const id=original[j];
+      if (id===0 && ((x-102)/34)**2+((y-295)/35)**2+((z-16)/28)**2<1) marks[j]=8;
+      else if (id===0 && Math.abs(x-47+.24*(y-293))<17) marks[j]=9;
+      else if (id===7 && z>22) marks[j]=10;
+      else if (id===4 && ((x-115)/32)**2+((y-237)/40)**2+((z-86)/38)**2<1) marks[j]=11;
+    }
+    config.surface = (a,b,c,h,f,g)=>tag[h>=f && h>=g ? a : f>=g ? b : c];
+    switchSet = next => {
+      if (layer===next) return;
+      layer=next;
+      tag.set(layer ? marks : original);
+      full=!layer;
+      split=Boolean(layer);
+      beforeSpread=full;
+      yaw=pitch=dx=dy=0;
+      savedPose="";
+      selected=hover=-1;
+      frameHand();
+    };
+    $("set").onchange=()=>{
+      config.initial=practicePool()[0];
+      $("study").click();
+    };
+  }
   frameHand();
 }
 // Keep dots inside the visible silhouette, even on overlapping bones.
@@ -88,7 +136,7 @@ function placeVisiblePins(regions) {
     const v = P.length + 3 * i;
     pins[i] = v;
     V[v] = -1;
-    if (pixels.length < Math.max(24 * ratio * ratio, scale * scale * (config.name === "tarsals" ? 35 : 300)))
+    if (pixels.length < Math.max(24 * ratio * ratio, scale * scale * (config.name === "tarsals" ? 35 : layer ? 20 : 300)))
       return;
     let x = 0,
       y = 0;

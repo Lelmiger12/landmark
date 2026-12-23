@@ -36,7 +36,9 @@
     "Spine of scapula",
     "Infraspinous fossa",
     "Lateral angle",
-    "Spinoglenoid notch"
+    "Spinoglenoid notch",
+    "Supraglenoid tubercle",
+    "Neck of scapula"
   ],
   "facts": [
     "The acromion is the broad end of the scapular spine. It forms the bony roof over the shoulder joint.",
@@ -56,7 +58,9 @@
     "This raised ridge divides the posterior surface into two fossae. It anchors parts of the trapezius and deltoid muscles.",
     "Infra means below. Infraspinatus originates in this fossa below the scapular spine and rotates the upper arm outward.",
     "The lateral angle is the thickened outer corner of the scapula. It supports the glenoid cavity and transfers force from the upper arm to the blade.",
-    "This notch lies between the scapular spine and the glenoid. The suprascapular nerve passes through it on its way to infraspinatus."
+    "This notch lies between the scapular spine and the glenoid. The suprascapular nerve passes through it on its way to infraspinatus.",
+    "This small prominence above the socket anchors the long head of biceps brachii.",
+    "This narrowed region connects the glenoid to the blade. Look immediately around the socket."
   ],
   "side": [
     0,
@@ -76,7 +80,9 @@
     1,
     1,
     1,
-    1
+    1,
+    3,
+    0
   ],
   "anchor": [
     [
@@ -168,6 +174,25 @@
       -61,
       119,
       -35
+    ],
+    [
+      -111,
+      85,
+      24
+    ],
+    [
+      -87,
+      142,
+      40
     ]
-  ]
+  ],
+  "aliases": {
+    "Supraglenoid tubercle": [
+      "supraglenoid tubercle of scapula"
+    ],
+    "Neck of scapula": [
+      "scapular neck",
+      "glenoid neck"
+    ]
+  }
 }

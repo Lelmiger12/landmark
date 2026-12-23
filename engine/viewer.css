@@ -561,21 +561,21 @@ body.clavicle nav#views {
   }
 }
 
-:is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) #views {
+:is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.skeleton,.radius,.both,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) #views {
   display:grid;
   grid-template-columns:repeat(2,auto);
 }
-:is(.cervical,.thoracic,.lumbar,.ribs,.skull) #set {
+:is(.cervical,.thoracic,.lumbar,.ribs,.skull,.skeleton,.carpals) #set {
   font-size:12px;
   padding:9px 6px;
 }
 @media(max-width:800px) {
-  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) .tools {display:flex;bottom:6px}
-  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) canvas {
+  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.skeleton,.radius,.both,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) .tools {display:flex;bottom:6px}
+  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.skeleton,.radius,.both,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) canvas {
     top:116px;
     height:calc(100% - 168px);
   }
-  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) .stage {min-height:460px}
+  :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.skeleton,.radius,.both,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) .stage {min-height:460px}
 }
 
 .shoulder #views {display:grid;grid-template-columns:repeat(2,auto)}
@@ -592,8 +592,8 @@ body.clavicle nav#views {
  .shoulder #band{bottom:53px}
 }
 
-:is(.skull,.ribs) #set {min-height:40px;max-width:min(40vw,190px)}
-:is(.skull,.ribs) .detail #set {
+:is(.skull,.ribs,.skeleton,.carpals) #set {min-height:40px;max-width:min(40vw,190px)}
+:is(.skull,.ribs,.skeleton,.carpals) .detail #set {
   appearance:none;
   width:min(40vw,190px);
   padding:0 21px 0 8px;
@@ -602,4 +602,14 @@ body.clavicle nav#views {
   background-position:right 13px center,right 8px center;
   background-size:5px 5px;
   background-repeat:no-repeat;
+}
+
+.skeleton h1{font-size:clamp(20px,2vw,26px)}
+.skeleton .detail button{min-height:36px}
+.skeleton .line:disabled{opacity:1}
+@media(max-width:800px){
+ .carpals canvas{top:134px;height:calc(100% - 186px)}
+ .carpals .stage{min-height:480px}
+ :is(.carpals,.skeleton,.radius,.both) .detail{max-width:41vw}
+ :is(.skeleton,.radius,.both) nav button{font-size:11px;padding:7px 5px}
 }

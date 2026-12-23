@@ -28,7 +28,9 @@
     "Head of ulna",
     "Ulnar styloid process",
     "Posterior border of ulna",
-    "Supinator crest of ulna"
+    "Supinator crest of ulna",
+    "Supinator fossa",
+    "Articular circumference of ulnar head"
   ],
   "facts": [
     "This projection forms the point of your elbow. Triceps brachii pulls here to straighten the elbow.",
@@ -41,7 +43,9 @@
     "The ulnar head is at the wrist. Its rounded articular circumference meets the ulnar notch of the radius at the distal radioulnar joint.",
     "This pointed projection sits beside the ulnar head on the little-finger side. Ligaments of the triangular fibrocartilage complex attach near its base and help stabilize the joint.",
     "You can trace this ridge under the skin from the olecranon toward the wrist. It separates the medial and posterior surfaces.",
-    "This ridge descends from the back edge of the radial notch. Part of the supinator muscle originates here and helps rotate the palm upward."
+    "This ridge descends from the back edge of the radial notch. Part of the supinator muscle originates here and helps rotate the palm upward.",
+    "This depression below the radial notch lies beside the crest where the supinator attaches.",
+    "The smooth rim of the distal head meets the ulnar notch of the radius."
   ],
   "side": [
     1,
@@ -54,6 +58,8 @@
     0,
     1,
     1,
+    3,
+    3,
     3
   ],
   "anchor": [
@@ -111,6 +117,27 @@
       -22,
       92,
       -10
+    ],
+    [
+      -22,
+      88,
+      0
+    ],
+    [
+      -23,
+      435,
+      0
     ]
-  ]
+  ],
+  "aliases": {
+    "Supinator fossa": [
+      "supinator fossa of ulna"
+    ],
+    "Articular circumference of ulnar head": [
+      "articular circumference",
+      "articular circumference of ulna",
+      "articular circumference of head of ulna",
+      "ulnar head articular circumference"
+    ]
+  }
 }

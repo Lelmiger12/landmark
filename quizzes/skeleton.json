@@ -1,0 +1,3655 @@
+{
+  "name": "skeleton",
+  "initial": 0,
+  "title": "Full skeleton",
+  "header": "<header><div class=\"logo\">Landmark</div><span>Full skeleton</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Right</button><button>Left</button><button>Superior</button><button>Inferior</button></nav><div class=\"detail\"><select id=\"set\" aria-label=\"Practice set\"><option value=\"all\">All 206 bones</option><option value=\"axial\">Axial \u00b7 80</option><option value=\"limbs\">Appendicular \u00b7 126</option><option value=\"0\">Skull \u00b7 15</option><option value=\"1\">Deep skull \u00b7 7</option><option value=\"2\">Middle ears \u00b7 6</option><option value=\"3\">Neck \u00b7 8</option><option value=\"4\">Thoracic spine \u00b7 12</option><option value=\"5\">Lower spine \u00b7 7</option><option value=\"6\">Thoracic cage \u00b7 25</option><option value=\"7\">Shoulders and arms \u00b7 10</option><option value=\"8\">Right hand \u00b7 27</option><option value=\"9\">Left hand \u00b7 27</option><option value=\"10\">Pelvis and legs \u00b7 10</option><option value=\"11\">Right foot \u00b7 26</option><option value=\"12\">Left foot \u00b7 26</option></select><button id=\"overview\">Whole body</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b><span id=\"part\"></span></div>",
+  "credit": "<footer>BodyParts3D, \u00a9 The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> \u00b7 Adapted and simplified meshes and preview under the same license. The left scapula mirrors the right. The sacrum and coccyx divide at an approximate joint. Ear bones are separate schematic diagrams enlarged for practice. Adult standard count excludes teeth and variable extra bones.",
+  "height": 490,
+  "width": 470,
+  "tolerance": 3,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966,
+    0,
+    0
+  ],
+  "labels": [
+    "Occipital bone",
+    "Right temporal bone",
+    "Left temporal bone",
+    "Frontal bone",
+    "Right parietal bone",
+    "Left parietal bone",
+    "Right maxilla",
+    "Left maxilla",
+    "Right lacrimal bone",
+    "Left lacrimal bone",
+    "Right nasal bone",
+    "Left nasal bone",
+    "Right zygomatic bone",
+    "Left zygomatic bone",
+    "Mandible",
+    "Ethmoid bone",
+    "Vomer",
+    "Right inferior nasal concha",
+    "Left inferior nasal concha",
+    "Right palatine bone",
+    "Left palatine bone",
+    "Sphenoid bone",
+    "Right malleus",
+    "Right incus",
+    "Right stapes",
+    "Left malleus",
+    "Left incus",
+    "Left stapes",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "Hyoid",
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T7",
+    "T8",
+    "T9",
+    "T10",
+    "T11",
+    "T12",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "Sacrum",
+    "Coccyx",
+    "Right rib 1",
+    "Left rib 1",
+    "Right rib 2",
+    "Left rib 2",
+    "Right rib 3",
+    "Left rib 3",
+    "Right rib 4",
+    "Left rib 4",
+    "Right rib 5",
+    "Left rib 5",
+    "Right rib 6",
+    "Left rib 6",
+    "Right rib 7",
+    "Left rib 7",
+    "Right rib 8",
+    "Left rib 8",
+    "Right rib 9",
+    "Left rib 9",
+    "Right rib 10",
+    "Left rib 10",
+    "Right rib 11",
+    "Left rib 11",
+    "Right rib 12",
+    "Left rib 12",
+    "Sternum",
+    "Right clavicle",
+    "Right scapula",
+    "Right humerus",
+    "Right radius",
+    "Right ulna",
+    "Left clavicle",
+    "Left scapula",
+    "Left humerus",
+    "Left radius",
+    "Left ulna",
+    "Right scaphoid",
+    "Right lunate",
+    "Right triquetrum",
+    "Right pisiform",
+    "Right trapezium",
+    "Right trapezoid",
+    "Right capitate",
+    "Right hamate",
+    "Right metacarpal I",
+    "Right metacarpal II",
+    "Right metacarpal III",
+    "Right metacarpal IV",
+    "Right metacarpal V",
+    "Right thumb proximal phalanx",
+    "Right index finger proximal phalanx",
+    "Right middle finger proximal phalanx",
+    "Right ring finger proximal phalanx",
+    "Right little finger proximal phalanx",
+    "Right index finger middle phalanx",
+    "Right middle finger middle phalanx",
+    "Right ring finger middle phalanx",
+    "Right little finger middle phalanx",
+    "Right thumb distal phalanx",
+    "Right index finger distal phalanx",
+    "Right middle finger distal phalanx",
+    "Right ring finger distal phalanx",
+    "Right little finger distal phalanx",
+    "Left scaphoid",
+    "Left lunate",
+    "Left triquetrum",
+    "Left pisiform",
+    "Left trapezium",
+    "Left trapezoid",
+    "Left capitate",
+    "Left hamate",
+    "Left metacarpal I",
+    "Left metacarpal II",
+    "Left metacarpal III",
+    "Left metacarpal IV",
+    "Left metacarpal V",
+    "Left thumb proximal phalanx",
+    "Left index finger proximal phalanx",
+    "Left middle finger proximal phalanx",
+    "Left ring finger proximal phalanx",
+    "Left little finger proximal phalanx",
+    "Left index finger middle phalanx",
+    "Left middle finger middle phalanx",
+    "Left ring finger middle phalanx",
+    "Left little finger middle phalanx",
+    "Left thumb distal phalanx",
+    "Left index finger distal phalanx",
+    "Left middle finger distal phalanx",
+    "Left ring finger distal phalanx",
+    "Left little finger distal phalanx",
+    "Right hip bone",
+    "Right femur",
+    "Right patella",
+    "Right tibia",
+    "Right fibula",
+    "Left hip bone",
+    "Left femur",
+    "Left patella",
+    "Left tibia",
+    "Left fibula",
+    "Right talus",
+    "Right calcaneus",
+    "Right navicular",
+    "Right cuboid",
+    "Right medial cuneiform",
+    "Right intermediate cuneiform",
+    "Right lateral cuneiform",
+    "Right metatarsal I",
+    "Right metatarsal II",
+    "Right metatarsal III",
+    "Right metatarsal IV",
+    "Right metatarsal V",
+    "Right great toe proximal phalanx",
+    "Right second toe proximal phalanx",
+    "Right third toe proximal phalanx",
+    "Right fourth toe proximal phalanx",
+    "Right little toe proximal phalanx",
+    "Right second toe middle phalanx",
+    "Right third toe middle phalanx",
+    "Right fourth toe middle phalanx",
+    "Right little toe middle phalanx",
+    "Right great toe distal phalanx",
+    "Right second toe distal phalanx",
+    "Right third toe distal phalanx",
+    "Right fourth toe distal phalanx",
+    "Right little toe distal phalanx",
+    "Left talus",
+    "Left calcaneus",
+    "Left navicular",
+    "Left cuboid",
+    "Left medial cuneiform",
+    "Left intermediate cuneiform",
+    "Left lateral cuneiform",
+    "Left metatarsal I",
+    "Left metatarsal II",
+    "Left metatarsal III",
+    "Left metatarsal IV",
+    "Left metatarsal V",
+    "Left great toe proximal phalanx",
+    "Left second toe proximal phalanx",
+    "Left third toe proximal phalanx",
+    "Left fourth toe proximal phalanx",
+    "Left little toe proximal phalanx",
+    "Left second toe middle phalanx",
+    "Left third toe middle phalanx",
+    "Left fourth toe middle phalanx",
+    "Left little toe middle phalanx",
+    "Left great toe distal phalanx",
+    "Left second toe distal phalanx",
+    "Left third toe distal phalanx",
+    "Left fourth toe distal phalanx",
+    "Left little toe distal phalanx"
+  ],
+  "facts": [
+    "This forms the back of the skull and surrounds the opening to the spinal canal.",
+    "The ear canal and socket for the jaw are in this lateral bone.",
+    "The ear canal and socket for the jaw are in this lateral bone.",
+    "This forms the forehead and roofs of the eye sockets.",
+    "These paired plates form much of the roof and sides of the cranium.",
+    "These paired plates form much of the roof and sides of the cranium.",
+    "The upper jaw contributes to the orbital floor and front of the hard palate.",
+    "The upper jaw contributes to the orbital floor and front of the hard palate.",
+    "This thin plate lies on the inner wall of each orbit near the tear drainage pathway.",
+    "This thin plate lies on the inner wall of each orbit near the tear drainage pathway.",
+    "These small paired plates form the bridge of the nose.",
+    "These small paired plates form the bridge of the nose.",
+    "The cheek prominence contributes to the outer orbital rim.",
+    "The cheek prominence contributes to the outer orbital rim.",
+    "The mobile lower jaw meets the skull at two joints.",
+    "This central bone contributes to the nasal roof and both medial orbital walls.",
+    "This thin midline plate forms the lower posterior part of the nasal septum.",
+    "This curved shelf projects from the lateral nasal wall and increases surface area.",
+    "This curved shelf projects from the lateral nasal wall and increases surface area.",
+    "The horizontal plates form the back of the hard palate.",
+    "The horizontal plates form the back of the hard palate.",
+    "This winged bone spans the floor of the middle cranial fossa.",
+    "The handle of this hammer-shaped bone connects to the eardrum.",
+    "The middle bone passes vibrations between its two neighbors.",
+    "The footplate of this stirrup-shaped bone moves at the oval window.",
+    "The handle of this hammer-shaped bone connects to the eardrum.",
+    "The middle bone passes vibrations between its two neighbors.",
+    "The footplate of this stirrup-shaped bone moves at the oval window.",
+    "The highest bone of this region sits at its upper junction. The atlas supports the skull and allows nodding.",
+    "Look between C1 and C3. The dens of the axis provides the pivot for rotation of the atlas.",
+    "Look between C2 and C4. The neck balances mobility with support for the head.",
+    "Look between C3 and C5. The neck balances mobility with support for the head.",
+    "Look between C4 and C6. The neck balances mobility with support for the head.",
+    "Look between C5 and C7. The neck balances mobility with support for the head.",
+    "This is the lowest bone of the region. The vertebra prominens often has a long palpable spinous process.",
+    "This U-shaped bone lies in front of the neck and supports the tongue.",
+    "The highest bone of this region sits at its upper junction. The first rib meets a complete facet on this body.",
+    "Look between T1 and T3. Rib 2 articulates with this vertebra.",
+    "Look between T2 and T4. Rib 3 articulates with this vertebra.",
+    "Look between T3 and T5. Rib 4 articulates with this vertebra.",
+    "Look between T4 and T6. Rib 5 articulates with this vertebra.",
+    "Look between T5 and T7. Rib 6 articulates with this vertebra.",
+    "Look between T6 and T8. Rib 7 articulates with this vertebra.",
+    "Look between T7 and T9. Rib 8 articulates with this vertebra.",
+    "Look between T8 and T10. Rib 9 articulates with this vertebra.",
+    "Look between T9 and T11. Rib 10 articulates with this vertebra.",
+    "Look between T10 and T12. Rib 11 articulates with this vertebra.",
+    "This is the lowest bone of the region. This transitional vertebra meets the last rib and articulates with L1.",
+    "The highest bone of this region sits at its upper junction. The large body helps carry compressive loads in the low back.",
+    "Look between L1 and L3. The large body helps carry compressive loads in the low back.",
+    "Look between L2 and L4. The large body helps carry compressive loads in the low back.",
+    "Look between L3 and L5. The large body helps carry compressive loads in the low back.",
+    "This is the lowest bone of the region. Its body transfers load to the sacrum at the lumbosacral junction.",
+    "This fused wedge joins the spine to the two hip bones.",
+    "The lowest segment of the spine anchors part of the pelvic floor.",
+    "The shortest and broadest upper rib lies beneath the clavicle. Each side connects directly to the sternum through its own cartilage.",
+    "The shortest and broadest upper rib lies beneath the clavicle. Each side connects directly to the sternum through its own cartilage.",
+    "Its cartilage meets the breastbone at the sternal angle. Each side connects directly to the sternum through its own cartilage.",
+    "Its cartilage meets the breastbone at the sternal angle. Each side connects directly to the sternum through its own cartilage.",
+    "Count one pair below the sternal angle level. Each side connects directly to the sternum through its own cartilage.",
+    "Count one pair below the sternal angle level. Each side connects directly to the sternum through its own cartilage.",
+    "Count two pairs below the sternal angle level. Each side connects directly to the sternum through its own cartilage.",
+    "Count two pairs below the sternal angle level. Each side connects directly to the sternum through its own cartilage.",
+    "This pair lies just above the sixth. Each side connects directly to the sternum through its own cartilage.",
+    "This pair lies just above the sixth. Each side connects directly to the sternum through its own cartilage.",
+    "This is the penultimate true pair. Each side connects directly to the sternum through its own cartilage.",
+    "This is the penultimate true pair. Each side connects directly to the sternum through its own cartilage.",
+    "The last true pair has its own cartilage connection to the sternum.",
+    "The last true pair has its own cartilage connection to the sternum.",
+    "This is the first false pair. Its cartilage usually connects indirectly through the cartilage above.",
+    "This is the first false pair. Its cartilage usually connects indirectly through the cartilage above.",
+    "This pair sits between the eighth and tenth. Its cartilage usually connects indirectly through the cartilage above.",
+    "This pair sits between the eighth and tenth. Its cartilage usually connects indirectly through the cartilage above.",
+    "This is the last pair before the floating ribs. Its cartilage usually connects indirectly through the cartilage above.",
+    "This is the last pair before the floating ribs. Its cartilage usually connects indirectly through the cartilage above.",
+    "This is the upper floating pair. Its front end has no sternal attachment.",
+    "This is the upper floating pair. Its front end has no sternal attachment.",
+    "This is the lowest floating pair. Its front end has no sternal attachment.",
+    "This is the lowest floating pair. Its front end has no sternal attachment.",
+    "This midline bone joins the clavicles and receives costal cartilages.",
+    "This strut connects the sternum with the shoulder blade.",
+    "The shoulder blade bears the socket for the upper arm.",
+    "The long bone of the upper arm meets both forearm bones.",
+    "The thumb-side forearm bone is broader at the wrist.",
+    "This forearm bone forms the point of the elbow.",
+    "This strut connects the sternum with the shoulder blade.",
+    "The shoulder blade bears the socket for the upper arm.",
+    "The long bone of the upper arm meets both forearm bones.",
+    "The thumb-side forearm bone is broader at the wrist.",
+    "This forearm bone forms the point of the elbow.",
+    "Proximal row, thumb side. This boat-shaped bone meets the radius and links the two carpal rows.",
+    "Proximal row, between the scaphoid and triquetrum. Its crescent-shaped surface cradles the head of the capitate.",
+    "Proximal row, little-finger side. Look behind the pisiform in the dorsal view to see this three-sided bone.",
+    "This pea-shaped bone sits in the flexor carpi ulnaris tendon on the palm side of the triquetrum.",
+    "Distal row, thumb side. Its saddle joint with the first metacarpal helps the thumb move across the palm.",
+    "Distal row, between the trapezium and capitate. This small wedge supports the index metacarpal.",
+    "The largest carpal sits in the distal row in line with the middle finger. Its rounded head fits into the lunate.",
+    "Distal row, little-finger side. Its hook projects toward the palm, and its distal surface meets the ring and little finger metacarpals.",
+    "The thumb metacarpal meets the trapezium at a saddle joint that allows opposition.",
+    "The index metacarpal meets the trapezoid at its base. Its head forms the index knuckle.",
+    "The middle finger\u2019s metacarpal aligns with the capitate and forms a stable central support.",
+    "The ring finger\u2019s metacarpal moves slightly at its base to help cup the palm.",
+    "The little finger\u2019s metacarpal meets the hamate. Its mobility helps the palm wrap around objects.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the thumb IP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "The tip bone supports the nail bed and extends from the thumb IP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "Proximal row, thumb side. This boat-shaped bone meets the radius and links the two carpal rows.",
+    "Proximal row, between the scaphoid and triquetrum. Its crescent-shaped surface cradles the head of the capitate.",
+    "Proximal row, little-finger side. Look behind the pisiform in the dorsal view to see this three-sided bone.",
+    "This pea-shaped bone sits in the flexor carpi ulnaris tendon on the palm side of the triquetrum.",
+    "Distal row, thumb side. Its saddle joint with the first metacarpal helps the thumb move across the palm.",
+    "Distal row, between the trapezium and capitate. This small wedge supports the index metacarpal.",
+    "The largest carpal sits in the distal row in line with the middle finger. Its rounded head fits into the lunate.",
+    "Distal row, little-finger side. Its hook projects toward the palm, and its distal surface meets the ring and little finger metacarpals.",
+    "The thumb metacarpal meets the trapezium at a saddle joint that allows opposition.",
+    "The index metacarpal meets the trapezoid at its base. Its head forms the index knuckle.",
+    "The middle finger\u2019s metacarpal aligns with the capitate and forms a stable central support.",
+    "The ring finger\u2019s metacarpal moves slightly at its base to help cup the palm.",
+    "The little finger\u2019s metacarpal meets the hamate. Its mobility helps the palm wrap around objects.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the thumb IP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+    "The tip bone supports the nail bed and extends from the thumb IP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The tip bone supports the nail bed and extends from the DIP joint.",
+    "The ilium, ischium and pubis fuse to form this half of the pelvis.",
+    "The long bone of the thigh connects the hip and knee.",
+    "This small bone sits in the quadriceps tendon in front of the knee.",
+    "This broad shin bone carries most of the load through the lower leg.",
+    "This slender lateral bone forms the outside ankle prominence.",
+    "The ilium, ischium and pubis fuse to form this half of the pelvis.",
+    "The long bone of the thigh connects the hip and knee.",
+    "This small bone sits in the quadriceps tendon in front of the knee.",
+    "This broad shin bone carries most of the load through the lower leg.",
+    "This slender lateral bone forms the outside ankle prominence.",
+    "This bone sits between the ankle mortise and the heel. Its dome transfers load from the tibia.",
+    "The heel bone anchors the Achilles tendon. It meets the talus above and the cuboid in front.",
+    "This boat-shaped bone lies between the talar head and three wedges. Its tuberosity receives the tibialis posterior tendon.",
+    "This outer midfoot bone meets the fourth and fifth metatarsals. The fibularis longus tendon runs under it.",
+    "The largest of three wedges supports the first ray. Tibialis anterior inserts here and at the base of the first metatarsal.",
+    "The smallest wedge sits behind the second metatarsal. Its recessed position helps stabilize the midfoot.",
+    "The third wedge aligns with the third metatarsal. It sits next to the cuboid.",
+    "The stout bone behind the hallux carries load during push-off. Two sesamoids normally lie under its head.",
+    "The base sits in a recess between the cuneiforms. It helps stabilize the Lisfranc joint complex.",
+    "The central ray meets the lateral cuneiform at its base. Its head supports the ball of the foot.",
+    "This ray lies between the central and outer rays. Its base meets the cuboid.",
+    "The outermost ray has a prominent tuberosity at its base. Fibularis brevis attaches there.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the innermost ray.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray next to the hallux.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the central ray.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray beside the smallest digit.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the outermost ray.",
+    "This short segment sits between two interphalangeal joints. Follow the ray next to the hallux.",
+    "This short segment sits between two interphalangeal joints. Follow the central ray.",
+    "This short segment sits between two interphalangeal joints. Follow the ray beside the smallest digit.",
+    "This short segment sits between two interphalangeal joints. Follow the outermost ray.",
+    "This terminal segment supports the nail and tip. Follow the innermost ray.",
+    "This terminal segment supports the nail and tip. Follow the ray next to the hallux.",
+    "This terminal segment supports the nail and tip. Follow the central ray.",
+    "This terminal segment supports the nail and tip. Follow the ray beside the smallest digit.",
+    "This terminal segment supports the nail and tip. Follow the outermost ray.",
+    "This bone sits between the ankle mortise and the heel. Its dome transfers load from the tibia.",
+    "The heel bone anchors the Achilles tendon. It meets the talus above and the cuboid in front.",
+    "This boat-shaped bone lies between the talar head and three wedges. Its tuberosity receives the tibialis posterior tendon.",
+    "This outer midfoot bone meets the fourth and fifth metatarsals. The fibularis longus tendon runs under it.",
+    "The largest of three wedges supports the first ray. Tibialis anterior inserts here and at the base of the first metatarsal.",
+    "The smallest wedge sits behind the second metatarsal. Its recessed position helps stabilize the midfoot.",
+    "The third wedge aligns with the third metatarsal. It sits next to the cuboid.",
+    "The stout bone behind the hallux carries load during push-off. Two sesamoids normally lie under its head.",
+    "The base sits in a recess between the cuneiforms. It helps stabilize the Lisfranc joint complex.",
+    "The central ray meets the lateral cuneiform at its base. Its head supports the ball of the foot.",
+    "This ray lies between the central and outer rays. Its base meets the cuboid.",
+    "The outermost ray has a prominent tuberosity at its base. Fibularis brevis attaches there.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the innermost ray.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray next to the hallux.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the central ray.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray beside the smallest digit.",
+    "The first segment beyond the ball of the foot meets the metatarsal head. Follow the outermost ray.",
+    "This short segment sits between two interphalangeal joints. Follow the ray next to the hallux.",
+    "This short segment sits between two interphalangeal joints. Follow the central ray.",
+    "This short segment sits between two interphalangeal joints. Follow the ray beside the smallest digit.",
+    "This short segment sits between two interphalangeal joints. Follow the outermost ray.",
+    "This terminal segment supports the nail and tip. Follow the innermost ray.",
+    "This terminal segment supports the nail and tip. Follow the ray next to the hallux.",
+    "This terminal segment supports the nail and tip. Follow the central ray.",
+    "This terminal segment supports the nail and tip. Follow the ray beside the smallest digit.",
+    "This terminal segment supports the nail and tip. Follow the outermost ray."
+  ],
+  "side": [
+    1,
+    2,
+    2,
+    0,
+    4,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1,
+    0,
+    0,
+    5,
+    5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "anchor": [
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ],
+    [
+      0,
+      229,
+      0
+    ]
+  ],
+  "aliases": {
+    "Occipital bone": [
+      "Occipital"
+    ],
+    "Right temporal bone": [
+      "Right temporal",
+      "temporal bone, right",
+      "R temporal bone"
+    ],
+    "Left temporal bone": [
+      "Left temporal",
+      "temporal bone, left",
+      "L temporal bone"
+    ],
+    "Frontal bone": [
+      "Frontal"
+    ],
+    "Right parietal bone": [
+      "Right parietal",
+      "parietal bone, right",
+      "R parietal bone"
+    ],
+    "Left parietal bone": [
+      "Left parietal",
+      "parietal bone, left",
+      "L parietal bone"
+    ],
+    "Right maxilla": [
+      "maxilla, right",
+      "R maxilla"
+    ],
+    "Left maxilla": [
+      "maxilla, left",
+      "L maxilla"
+    ],
+    "Right lacrimal bone": [
+      "Right lacrimal",
+      "lacrimal bone, right",
+      "R lacrimal bone"
+    ],
+    "Left lacrimal bone": [
+      "Left lacrimal",
+      "lacrimal bone, left",
+      "L lacrimal bone"
+    ],
+    "Right nasal bone": [
+      "Right nasal",
+      "nasal bone, right",
+      "R nasal bone"
+    ],
+    "Left nasal bone": [
+      "Left nasal",
+      "nasal bone, left",
+      "L nasal bone"
+    ],
+    "Right zygomatic bone": [
+      "Right zygomatic",
+      "zygomatic bone, right",
+      "R zygomatic bone"
+    ],
+    "Left zygomatic bone": [
+      "Left zygomatic",
+      "zygomatic bone, left",
+      "L zygomatic bone"
+    ],
+    "Ethmoid bone": [
+      "Ethmoid"
+    ],
+    "Right inferior nasal concha": [
+      "Right inferior turbinate",
+      "inferior nasal concha, right",
+      "R inferior nasal concha"
+    ],
+    "Left inferior nasal concha": [
+      "Left inferior turbinate",
+      "inferior nasal concha, left",
+      "L inferior nasal concha"
+    ],
+    "Right palatine bone": [
+      "Right palatine",
+      "palatine bone, right",
+      "R palatine bone"
+    ],
+    "Left palatine bone": [
+      "Left palatine",
+      "palatine bone, left",
+      "L palatine bone"
+    ],
+    "Sphenoid bone": [
+      "Sphenoid"
+    ],
+    "Right malleus": [
+      "Right hammer",
+      "malleus, right",
+      "R malleus"
+    ],
+    "Right incus": [
+      "Right anvil",
+      "incus, right",
+      "R incus"
+    ],
+    "Right stapes": [
+      "Right stirrup",
+      "stapes, right",
+      "R stapes"
+    ],
+    "Left malleus": [
+      "Left hammer",
+      "malleus, left",
+      "L malleus"
+    ],
+    "Left incus": [
+      "Left anvil",
+      "incus, left",
+      "L incus"
+    ],
+    "Left stapes": [
+      "Left stirrup",
+      "stapes, left",
+      "L stapes"
+    ],
+    "C1": [
+      "C 1",
+      "cervical 1",
+      "cervical vertebra 1",
+      "atlas",
+      "C1 atlas",
+      "atlas C1"
+    ],
+    "C2": [
+      "C 2",
+      "cervical 2",
+      "cervical vertebra 2",
+      "axis",
+      "C2 axis",
+      "axis C2"
+    ],
+    "C3": [
+      "C 3",
+      "cervical 3",
+      "cervical vertebra 3"
+    ],
+    "C4": [
+      "C 4",
+      "cervical 4",
+      "cervical vertebra 4"
+    ],
+    "C5": [
+      "C 5",
+      "cervical 5",
+      "cervical vertebra 5"
+    ],
+    "C6": [
+      "C 6",
+      "cervical 6",
+      "cervical vertebra 6"
+    ],
+    "C7": [
+      "C 7",
+      "cervical 7",
+      "cervical vertebra 7",
+      "vertebra prominens"
+    ],
+    "Hyoid": [
+      "hyoid bone"
+    ],
+    "T1": [
+      "T 1",
+      "thoracic 1",
+      "thoracic vertebra 1"
+    ],
+    "T2": [
+      "T 2",
+      "thoracic 2",
+      "thoracic vertebra 2"
+    ],
+    "T3": [
+      "T 3",
+      "thoracic 3",
+      "thoracic vertebra 3"
+    ],
+    "T4": [
+      "T 4",
+      "thoracic 4",
+      "thoracic vertebra 4"
+    ],
+    "T5": [
+      "T 5",
+      "thoracic 5",
+      "thoracic vertebra 5"
+    ],
+    "T6": [
+      "T 6",
+      "thoracic 6",
+      "thoracic vertebra 6"
+    ],
+    "T7": [
+      "T 7",
+      "thoracic 7",
+      "thoracic vertebra 7"
+    ],
+    "T8": [
+      "T 8",
+      "thoracic 8",
+      "thoracic vertebra 8"
+    ],
+    "T9": [
+      "T 9",
+      "thoracic 9",
+      "thoracic vertebra 9"
+    ],
+    "T10": [
+      "T 10",
+      "thoracic 10",
+      "thoracic vertebra 10"
+    ],
+    "T11": [
+      "T 11",
+      "thoracic 11",
+      "thoracic vertebra 11"
+    ],
+    "T12": [
+      "T 12",
+      "thoracic 12",
+      "thoracic vertebra 12"
+    ],
+    "L1": [
+      "L 1",
+      "lumbar 1",
+      "lumbar vertebra 1"
+    ],
+    "L2": [
+      "L 2",
+      "lumbar 2",
+      "lumbar vertebra 2"
+    ],
+    "L3": [
+      "L 3",
+      "lumbar 3",
+      "lumbar vertebra 3"
+    ],
+    "L4": [
+      "L 4",
+      "lumbar 4",
+      "lumbar vertebra 4"
+    ],
+    "L5": [
+      "L 5",
+      "lumbar 5",
+      "lumbar vertebra 5"
+    ],
+    "Coccyx": [
+      "tailbone"
+    ],
+    "Right rib 1": [
+      "Right first rib",
+      "Right 1",
+      "Right 1st rib",
+      "rib 1, right",
+      "R rib 1"
+    ],
+    "Left rib 1": [
+      "Left first rib",
+      "Left 1",
+      "Left 1st rib",
+      "rib 1, left",
+      "L rib 1"
+    ],
+    "Right rib 2": [
+      "Right second rib",
+      "Right 2",
+      "Right 2nd rib",
+      "rib 2, right",
+      "R rib 2"
+    ],
+    "Left rib 2": [
+      "Left second rib",
+      "Left 2",
+      "Left 2nd rib",
+      "rib 2, left",
+      "L rib 2"
+    ],
+    "Right rib 3": [
+      "Right third rib",
+      "Right 3",
+      "Right 3rd rib",
+      "rib 3, right",
+      "R rib 3"
+    ],
+    "Left rib 3": [
+      "Left third rib",
+      "Left 3",
+      "Left 3rd rib",
+      "rib 3, left",
+      "L rib 3"
+    ],
+    "Right rib 4": [
+      "Right fourth rib",
+      "Right 4",
+      "Right 4th rib",
+      "rib 4, right",
+      "R rib 4"
+    ],
+    "Left rib 4": [
+      "Left fourth rib",
+      "Left 4",
+      "Left 4th rib",
+      "rib 4, left",
+      "L rib 4"
+    ],
+    "Right rib 5": [
+      "Right fifth rib",
+      "Right 5",
+      "Right 5th rib",
+      "rib 5, right",
+      "R rib 5"
+    ],
+    "Left rib 5": [
+      "Left fifth rib",
+      "Left 5",
+      "Left 5th rib",
+      "rib 5, left",
+      "L rib 5"
+    ],
+    "Right rib 6": [
+      "Right sixth rib",
+      "Right 6",
+      "Right 6th rib",
+      "rib 6, right",
+      "R rib 6"
+    ],
+    "Left rib 6": [
+      "Left sixth rib",
+      "Left 6",
+      "Left 6th rib",
+      "rib 6, left",
+      "L rib 6"
+    ],
+    "Right rib 7": [
+      "Right seventh rib",
+      "Right 7",
+      "Right 7th rib",
+      "rib 7, right",
+      "R rib 7"
+    ],
+    "Left rib 7": [
+      "Left seventh rib",
+      "Left 7",
+      "Left 7th rib",
+      "rib 7, left",
+      "L rib 7"
+    ],
+    "Right rib 8": [
+      "Right eighth rib",
+      "Right 8",
+      "Right 8th rib",
+      "rib 8, right",
+      "R rib 8"
+    ],
+    "Left rib 8": [
+      "Left eighth rib",
+      "Left 8",
+      "Left 8th rib",
+      "rib 8, left",
+      "L rib 8"
+    ],
+    "Right rib 9": [
+      "Right ninth rib",
+      "Right 9",
+      "Right 9th rib",
+      "rib 9, right",
+      "R rib 9"
+    ],
+    "Left rib 9": [
+      "Left ninth rib",
+      "Left 9",
+      "Left 9th rib",
+      "rib 9, left",
+      "L rib 9"
+    ],
+    "Right rib 10": [
+      "Right tenth rib",
+      "Right 10",
+      "Right 10th rib",
+      "rib 10, right",
+      "R rib 10"
+    ],
+    "Left rib 10": [
+      "Left tenth rib",
+      "Left 10",
+      "Left 10th rib",
+      "rib 10, left",
+      "L rib 10"
+    ],
+    "Right rib 11": [
+      "Right eleventh rib",
+      "Right 11",
+      "Right 11th rib",
+      "rib 11, right",
+      "R rib 11"
+    ],
+    "Left rib 11": [
+      "Left eleventh rib",
+      "Left 11",
+      "Left 11th rib",
+      "rib 11, left",
+      "L rib 11"
+    ],
+    "Right rib 12": [
+      "Right twelfth rib",
+      "Right 12",
+      "Right 12th rib",
+      "rib 12, right",
+      "R rib 12"
+    ],
+    "Left rib 12": [
+      "Left twelfth rib",
+      "Left 12",
+      "Left 12th rib",
+      "rib 12, left",
+      "L rib 12"
+    ],
+    "Sternum": [
+      "breastbone"
+    ],
+    "Right clavicle": [
+      "Right collarbone",
+      "clavicle, right",
+      "R clavicle"
+    ],
+    "Right scapula": [
+      "Right shoulder blade",
+      "scapula, right",
+      "R scapula"
+    ],
+    "Right humerus": [
+      "humerus, right",
+      "R humerus"
+    ],
+    "Right radius": [
+      "radius, right",
+      "R radius"
+    ],
+    "Right ulna": [
+      "ulna, right",
+      "R ulna"
+    ],
+    "Left clavicle": [
+      "Left collarbone",
+      "clavicle, left",
+      "L clavicle"
+    ],
+    "Left scapula": [
+      "Left shoulder blade",
+      "scapula, left",
+      "L scapula"
+    ],
+    "Left humerus": [
+      "humerus, left",
+      "L humerus"
+    ],
+    "Left radius": [
+      "radius, left",
+      "L radius"
+    ],
+    "Left ulna": [
+      "ulna, left",
+      "L ulna"
+    ],
+    "Right scaphoid": [
+      "scaphoid, right",
+      "R scaphoid"
+    ],
+    "Right lunate": [
+      "lunate, right",
+      "R lunate"
+    ],
+    "Right triquetrum": [
+      "triquetrum, right",
+      "R triquetrum"
+    ],
+    "Right pisiform": [
+      "pisiform, right",
+      "R pisiform"
+    ],
+    "Right trapezium": [
+      "trapezium, right",
+      "R trapezium"
+    ],
+    "Right trapezoid": [
+      "trapezoid, right",
+      "R trapezoid"
+    ],
+    "Right capitate": [
+      "capitate, right",
+      "R capitate"
+    ],
+    "Right hamate": [
+      "hamate, right",
+      "R hamate"
+    ],
+    "Right metacarpal I": [
+      "metacarpal i, right",
+      "R metacarpal i"
+    ],
+    "Right metacarpal II": [
+      "metacarpal ii, right",
+      "R metacarpal ii"
+    ],
+    "Right metacarpal III": [
+      "metacarpal iii, right",
+      "R metacarpal iii"
+    ],
+    "Right metacarpal IV": [
+      "metacarpal iv, right",
+      "R metacarpal iv"
+    ],
+    "Right metacarpal V": [
+      "metacarpal v, right",
+      "R metacarpal v"
+    ],
+    "Right thumb proximal phalanx": [
+      "Right thumb proximal phalanx",
+      "Right proximal phalanx of thumb",
+      "Right proximal phalanx of thumb",
+      "thumb proximal phalanx, right",
+      "R thumb proximal phalanx",
+      "proximal phalanx of Right Thumb",
+      "proximal phalanx of Right Thumb"
+    ],
+    "Right index finger proximal phalanx": [
+      "Right index proximal phalanx",
+      "Right proximal phalanx of index finger",
+      "Right proximal phalanx of index",
+      "index finger proximal phalanx, right",
+      "R index finger proximal phalanx",
+      "proximal phalanx of Right Index finger",
+      "proximal phalanx of Right Index"
+    ],
+    "Right middle finger proximal phalanx": [
+      "Right middle proximal phalanx",
+      "Right proximal phalanx of middle finger",
+      "Right proximal phalanx of middle",
+      "middle finger proximal phalanx, right",
+      "R middle finger proximal phalanx",
+      "proximal phalanx of Right Middle finger",
+      "proximal phalanx of Right Middle"
+    ],
+    "Right ring finger proximal phalanx": [
+      "Right ring proximal phalanx",
+      "Right proximal phalanx of ring finger",
+      "Right proximal phalanx of ring",
+      "ring finger proximal phalanx, right",
+      "R ring finger proximal phalanx",
+      "proximal phalanx of Right Ring finger",
+      "proximal phalanx of Right Ring"
+    ],
+    "Right little finger proximal phalanx": [
+      "Right little proximal phalanx",
+      "Right proximal phalanx of little finger",
+      "Right proximal phalanx of little",
+      "little finger proximal phalanx, right",
+      "R little finger proximal phalanx",
+      "proximal phalanx of Right Little finger",
+      "proximal phalanx of Right Little"
+    ],
+    "Right index finger middle phalanx": [
+      "Right index middle phalanx",
+      "Right middle phalanx of index finger",
+      "Right middle phalanx of index",
+      "index finger middle phalanx, right",
+      "R index finger middle phalanx",
+      "middle phalanx of Right Index finger",
+      "middle phalanx of Right Index"
+    ],
+    "Right middle finger middle phalanx": [
+      "Right middle middle phalanx",
+      "Right middle phalanx of middle finger",
+      "Right middle phalanx of middle",
+      "middle finger middle phalanx, right",
+      "R middle finger middle phalanx",
+      "middle phalanx of Right Middle finger",
+      "middle phalanx of Right Middle"
+    ],
+    "Right ring finger middle phalanx": [
+      "Right ring middle phalanx",
+      "Right middle phalanx of ring finger",
+      "Right middle phalanx of ring",
+      "ring finger middle phalanx, right",
+      "R ring finger middle phalanx",
+      "middle phalanx of Right Ring finger",
+      "middle phalanx of Right Ring"
+    ],
+    "Right little finger middle phalanx": [
+      "Right little middle phalanx",
+      "Right middle phalanx of little finger",
+      "Right middle phalanx of little",
+      "little finger middle phalanx, right",
+      "R little finger middle phalanx",
+      "middle phalanx of Right Little finger",
+      "middle phalanx of Right Little"
+    ],
+    "Right thumb distal phalanx": [
+      "Right thumb distal phalanx",
+      "Right distal phalanx of thumb",
+      "Right distal phalanx of thumb",
+      "thumb distal phalanx, right",
+      "R thumb distal phalanx",
+      "distal phalanx of Right Thumb",
+      "distal phalanx of Right Thumb"
+    ],
+    "Right index finger distal phalanx": [
+      "Right index distal phalanx",
+      "Right distal phalanx of index finger",
+      "Right distal phalanx of index",
+      "index finger distal phalanx, right",
+      "R index finger distal phalanx",
+      "distal phalanx of Right Index finger",
+      "distal phalanx of Right Index"
+    ],
+    "Right middle finger distal phalanx": [
+      "Right middle distal phalanx",
+      "Right distal phalanx of middle finger",
+      "Right distal phalanx of middle",
+      "middle finger distal phalanx, right",
+      "R middle finger distal phalanx",
+      "distal phalanx of Right Middle finger",
+      "distal phalanx of Right Middle"
+    ],
+    "Right ring finger distal phalanx": [
+      "Right ring distal phalanx",
+      "Right distal phalanx of ring finger",
+      "Right distal phalanx of ring",
+      "ring finger distal phalanx, right",
+      "R ring finger distal phalanx",
+      "distal phalanx of Right Ring finger",
+      "distal phalanx of Right Ring"
+    ],
+    "Right little finger distal phalanx": [
+      "Right little distal phalanx",
+      "Right distal phalanx of little finger",
+      "Right distal phalanx of little",
+      "little finger distal phalanx, right",
+      "R little finger distal phalanx",
+      "distal phalanx of Right Little finger",
+      "distal phalanx of Right Little"
+    ],
+    "Left scaphoid": [
+      "scaphoid, left",
+      "L scaphoid"
+    ],
+    "Left lunate": [
+      "lunate, left",
+      "L lunate"
+    ],
+    "Left triquetrum": [
+      "triquetrum, left",
+      "L triquetrum"
+    ],
+    "Left pisiform": [
+      "pisiform, left",
+      "L pisiform"
+    ],
+    "Left trapezium": [
+      "trapezium, left",
+      "L trapezium"
+    ],
+    "Left trapezoid": [
+      "trapezoid, left",
+      "L trapezoid"
+    ],
+    "Left capitate": [
+      "capitate, left",
+      "L capitate"
+    ],
+    "Left hamate": [
+      "hamate, left",
+      "L hamate"
+    ],
+    "Left metacarpal I": [
+      "metacarpal i, left",
+      "L metacarpal i"
+    ],
+    "Left metacarpal II": [
+      "metacarpal ii, left",
+      "L metacarpal ii"
+    ],
+    "Left metacarpal III": [
+      "metacarpal iii, left",
+      "L metacarpal iii"
+    ],
+    "Left metacarpal IV": [
+      "metacarpal iv, left",
+      "L metacarpal iv"
+    ],
+    "Left metacarpal V": [
+      "metacarpal v, left",
+      "L metacarpal v"
+    ],
+    "Left thumb proximal phalanx": [
+      "Left thumb proximal phalanx",
+      "Left proximal phalanx of thumb",
+      "Left proximal phalanx of thumb",
+      "thumb proximal phalanx, left",
+      "L thumb proximal phalanx",
+      "proximal phalanx of Left Thumb",
+      "proximal phalanx of Left Thumb"
+    ],
+    "Left index finger proximal phalanx": [
+      "Left index proximal phalanx",
+      "Left proximal phalanx of index finger",
+      "Left proximal phalanx of index",
+      "index finger proximal phalanx, left",
+      "L index finger proximal phalanx",
+      "proximal phalanx of Left Index finger",
+      "proximal phalanx of Left Index"
+    ],
+    "Left middle finger proximal phalanx": [
+      "Left middle proximal phalanx",
+      "Left proximal phalanx of middle finger",
+      "Left proximal phalanx of middle",
+      "middle finger proximal phalanx, left",
+      "L middle finger proximal phalanx",
+      "proximal phalanx of Left Middle finger",
+      "proximal phalanx of Left Middle"
+    ],
+    "Left ring finger proximal phalanx": [
+      "Left ring proximal phalanx",
+      "Left proximal phalanx of ring finger",
+      "Left proximal phalanx of ring",
+      "ring finger proximal phalanx, left",
+      "L ring finger proximal phalanx",
+      "proximal phalanx of Left Ring finger",
+      "proximal phalanx of Left Ring"
+    ],
+    "Left little finger proximal phalanx": [
+      "Left little proximal phalanx",
+      "Left proximal phalanx of little finger",
+      "Left proximal phalanx of little",
+      "little finger proximal phalanx, left",
+      "L little finger proximal phalanx",
+      "proximal phalanx of Left Little finger",
+      "proximal phalanx of Left Little"
+    ],
+    "Left index finger middle phalanx": [
+      "Left index middle phalanx",
+      "Left middle phalanx of index finger",
+      "Left middle phalanx of index",
+      "index finger middle phalanx, left",
+      "L index finger middle phalanx",
+      "middle phalanx of Left Index finger",
+      "middle phalanx of Left Index"
+    ],
+    "Left middle finger middle phalanx": [
+      "Left middle middle phalanx",
+      "Left middle phalanx of middle finger",
+      "Left middle phalanx of middle",
+      "middle finger middle phalanx, left",
+      "L middle finger middle phalanx",
+      "middle phalanx of Left Middle finger",
+      "middle phalanx of Left Middle"
+    ],
+    "Left ring finger middle phalanx": [
+      "Left ring middle phalanx",
+      "Left middle phalanx of ring finger",
+      "Left middle phalanx of ring",
+      "ring finger middle phalanx, left",
+      "L ring finger middle phalanx",
+      "middle phalanx of Left Ring finger",
+      "middle phalanx of Left Ring"
+    ],
+    "Left little finger middle phalanx": [
+      "Left little middle phalanx",
+      "Left middle phalanx of little finger",
+      "Left middle phalanx of little",
+      "little finger middle phalanx, left",
+      "L little finger middle phalanx",
+      "middle phalanx of Left Little finger",
+      "middle phalanx of Left Little"
+    ],
+    "Left thumb distal phalanx": [
+      "Left thumb distal phalanx",
+      "Left distal phalanx of thumb",
+      "Left distal phalanx of thumb",
+      "thumb distal phalanx, left",
+      "L thumb distal phalanx",
+      "distal phalanx of Left Thumb",
+      "distal phalanx of Left Thumb"
+    ],
+    "Left index finger distal phalanx": [
+      "Left index distal phalanx",
+      "Left distal phalanx of index finger",
+      "Left distal phalanx of index",
+      "index finger distal phalanx, left",
+      "L index finger distal phalanx",
+      "distal phalanx of Left Index finger",
+      "distal phalanx of Left Index"
+    ],
+    "Left middle finger distal phalanx": [
+      "Left middle distal phalanx",
+      "Left distal phalanx of middle finger",
+      "Left distal phalanx of middle",
+      "middle finger distal phalanx, left",
+      "L middle finger distal phalanx",
+      "distal phalanx of Left Middle finger",
+      "distal phalanx of Left Middle"
+    ],
+    "Left ring finger distal phalanx": [
+      "Left ring distal phalanx",
+      "Left distal phalanx of ring finger",
+      "Left distal phalanx of ring",
+      "ring finger distal phalanx, left",
+      "L ring finger distal phalanx",
+      "distal phalanx of Left Ring finger",
+      "distal phalanx of Left Ring"
+    ],
+    "Left little finger distal phalanx": [
+      "Left little distal phalanx",
+      "Left distal phalanx of little finger",
+      "Left distal phalanx of little",
+      "little finger distal phalanx, left",
+      "L little finger distal phalanx",
+      "distal phalanx of Left Little finger",
+      "distal phalanx of Left Little"
+    ],
+    "Right hip bone": [
+      "Right os coxae",
+      "Right coxal bone",
+      "Right innominate bone",
+      "hip bone, right",
+      "R hip bone"
+    ],
+    "Right femur": [
+      "femur, right",
+      "R femur"
+    ],
+    "Right patella": [
+      "Right kneecap",
+      "patella, right",
+      "R patella"
+    ],
+    "Right tibia": [
+      "tibia, right",
+      "R tibia"
+    ],
+    "Right fibula": [
+      "fibula, right",
+      "R fibula"
+    ],
+    "Left hip bone": [
+      "Left os coxae",
+      "Left coxal bone",
+      "Left innominate bone",
+      "hip bone, left",
+      "L hip bone"
+    ],
+    "Left femur": [
+      "femur, left",
+      "L femur"
+    ],
+    "Left patella": [
+      "Left kneecap",
+      "patella, left",
+      "L patella"
+    ],
+    "Left tibia": [
+      "tibia, left",
+      "L tibia"
+    ],
+    "Left fibula": [
+      "fibula, left",
+      "L fibula"
+    ],
+    "Right talus": [
+      "talus, right",
+      "R talus"
+    ],
+    "Right calcaneus": [
+      "calcaneus, right",
+      "R calcaneus"
+    ],
+    "Right navicular": [
+      "navicular, right",
+      "R navicular"
+    ],
+    "Right cuboid": [
+      "cuboid, right",
+      "R cuboid"
+    ],
+    "Right medial cuneiform": [
+      "medial cuneiform, right",
+      "R medial cuneiform"
+    ],
+    "Right intermediate cuneiform": [
+      "intermediate cuneiform, right",
+      "R intermediate cuneiform"
+    ],
+    "Right lateral cuneiform": [
+      "lateral cuneiform, right",
+      "R lateral cuneiform"
+    ],
+    "Right metatarsal I": [
+      "metatarsal i, right",
+      "R metatarsal i"
+    ],
+    "Right metatarsal II": [
+      "metatarsal ii, right",
+      "R metatarsal ii"
+    ],
+    "Right metatarsal III": [
+      "metatarsal iii, right",
+      "R metatarsal iii"
+    ],
+    "Right metatarsal IV": [
+      "metatarsal iv, right",
+      "R metatarsal iv"
+    ],
+    "Right metatarsal V": [
+      "metatarsal v, right",
+      "R metatarsal v"
+    ],
+    "Right great toe proximal phalanx": [
+      "Right proximal phalanx of great toe",
+      "Right great toe proximal phalanx",
+      "Right proximal phalanx of great toe",
+      "Right proximal phalanx of great toe",
+      "great toe proximal phalanx, right",
+      "R great toe proximal phalanx",
+      "proximal phalanx of Right Great toe",
+      "proximal phalanx of Right Great toe",
+      "proximal phalanx of Right Great toe"
+    ],
+    "Right second toe proximal phalanx": [
+      "Right proximal phalanx of second toe",
+      "Right second toe proximal phalanx",
+      "Right proximal phalanx of second toe",
+      "Right proximal phalanx of second toe",
+      "second toe proximal phalanx, right",
+      "R second toe proximal phalanx",
+      "proximal phalanx of Right Second toe",
+      "proximal phalanx of Right Second toe",
+      "proximal phalanx of Right Second toe"
+    ],
+    "Right third toe proximal phalanx": [
+      "Right proximal phalanx of third toe",
+      "Right third toe proximal phalanx",
+      "Right proximal phalanx of third toe",
+      "Right proximal phalanx of third toe",
+      "third toe proximal phalanx, right",
+      "R third toe proximal phalanx",
+      "proximal phalanx of Right Third toe",
+      "proximal phalanx of Right Third toe",
+      "proximal phalanx of Right Third toe"
+    ],
+    "Right fourth toe proximal phalanx": [
+      "Right proximal phalanx of fourth toe",
+      "Right fourth toe proximal phalanx",
+      "Right proximal phalanx of fourth toe",
+      "Right proximal phalanx of fourth toe",
+      "fourth toe proximal phalanx, right",
+      "R fourth toe proximal phalanx",
+      "proximal phalanx of Right Fourth toe",
+      "proximal phalanx of Right Fourth toe",
+      "proximal phalanx of Right Fourth toe"
+    ],
+    "Right little toe proximal phalanx": [
+      "Right proximal phalanx of little toe",
+      "Right little toe proximal phalanx",
+      "Right proximal phalanx of little toe",
+      "Right proximal phalanx of little toe",
+      "little toe proximal phalanx, right",
+      "R little toe proximal phalanx",
+      "proximal phalanx of Right Little toe",
+      "proximal phalanx of Right Little toe",
+      "proximal phalanx of Right Little toe"
+    ],
+    "Right second toe middle phalanx": [
+      "Right middle phalanx of second toe",
+      "Right second toe middle phalanx",
+      "Right middle phalanx of second toe",
+      "Right middle phalanx of second toe",
+      "second toe middle phalanx, right",
+      "R second toe middle phalanx",
+      "middle phalanx of Right Second toe",
+      "middle phalanx of Right Second toe",
+      "middle phalanx of Right Second toe"
+    ],
+    "Right third toe middle phalanx": [
+      "Right middle phalanx of third toe",
+      "Right third toe middle phalanx",
+      "Right middle phalanx of third toe",
+      "Right middle phalanx of third toe",
+      "third toe middle phalanx, right",
+      "R third toe middle phalanx",
+      "middle phalanx of Right Third toe",
+      "middle phalanx of Right Third toe",
+      "middle phalanx of Right Third toe"
+    ],
+    "Right fourth toe middle phalanx": [
+      "Right middle phalanx of fourth toe",
+      "Right fourth toe middle phalanx",
+      "Right middle phalanx of fourth toe",
+      "Right middle phalanx of fourth toe",
+      "fourth toe middle phalanx, right",
+      "R fourth toe middle phalanx",
+      "middle phalanx of Right Fourth toe",
+      "middle phalanx of Right Fourth toe",
+      "middle phalanx of Right Fourth toe"
+    ],
+    "Right little toe middle phalanx": [
+      "Right middle phalanx of little toe",
+      "Right little toe middle phalanx",
+      "Right middle phalanx of little toe",
+      "Right middle phalanx of little toe",
+      "little toe middle phalanx, right",
+      "R little toe middle phalanx",
+      "middle phalanx of Right Little toe",
+      "middle phalanx of Right Little toe",
+      "middle phalanx of Right Little toe"
+    ],
+    "Right great toe distal phalanx": [
+      "Right distal phalanx of great toe",
+      "Right great toe distal phalanx",
+      "Right distal phalanx of great toe",
+      "Right distal phalanx of great toe",
+      "great toe distal phalanx, right",
+      "R great toe distal phalanx",
+      "distal phalanx of Right Great toe",
+      "distal phalanx of Right Great toe",
+      "distal phalanx of Right Great toe"
+    ],
+    "Right second toe distal phalanx": [
+      "Right distal phalanx of second toe",
+      "Right second toe distal phalanx",
+      "Right distal phalanx of second toe",
+      "Right distal phalanx of second toe",
+      "second toe distal phalanx, right",
+      "R second toe distal phalanx",
+      "distal phalanx of Right Second toe",
+      "distal phalanx of Right Second toe",
+      "distal phalanx of Right Second toe"
+    ],
+    "Right third toe distal phalanx": [
+      "Right distal phalanx of third toe",
+      "Right third toe distal phalanx",
+      "Right distal phalanx of third toe",
+      "Right distal phalanx of third toe",
+      "third toe distal phalanx, right",
+      "R third toe distal phalanx",
+      "distal phalanx of Right Third toe",
+      "distal phalanx of Right Third toe",
+      "distal phalanx of Right Third toe"
+    ],
+    "Right fourth toe distal phalanx": [
+      "Right distal phalanx of fourth toe",
+      "Right fourth toe distal phalanx",
+      "Right distal phalanx of fourth toe",
+      "Right distal phalanx of fourth toe",
+      "fourth toe distal phalanx, right",
+      "R fourth toe distal phalanx",
+      "distal phalanx of Right Fourth toe",
+      "distal phalanx of Right Fourth toe",
+      "distal phalanx of Right Fourth toe"
+    ],
+    "Right little toe distal phalanx": [
+      "Right distal phalanx of little toe",
+      "Right little toe distal phalanx",
+      "Right distal phalanx of little toe",
+      "Right distal phalanx of little toe",
+      "little toe distal phalanx, right",
+      "R little toe distal phalanx",
+      "distal phalanx of Right Little toe",
+      "distal phalanx of Right Little toe",
+      "distal phalanx of Right Little toe"
+    ],
+    "Left talus": [
+      "talus, left",
+      "L talus"
+    ],
+    "Left calcaneus": [
+      "calcaneus, left",
+      "L calcaneus"
+    ],
+    "Left navicular": [
+      "navicular, left",
+      "L navicular"
+    ],
+    "Left cuboid": [
+      "cuboid, left",
+      "L cuboid"
+    ],
+    "Left medial cuneiform": [
+      "medial cuneiform, left",
+      "L medial cuneiform"
+    ],
+    "Left intermediate cuneiform": [
+      "intermediate cuneiform, left",
+      "L intermediate cuneiform"
+    ],
+    "Left lateral cuneiform": [
+      "lateral cuneiform, left",
+      "L lateral cuneiform"
+    ],
+    "Left metatarsal I": [
+      "metatarsal i, left",
+      "L metatarsal i"
+    ],
+    "Left metatarsal II": [
+      "metatarsal ii, left",
+      "L metatarsal ii"
+    ],
+    "Left metatarsal III": [
+      "metatarsal iii, left",
+      "L metatarsal iii"
+    ],
+    "Left metatarsal IV": [
+      "metatarsal iv, left",
+      "L metatarsal iv"
+    ],
+    "Left metatarsal V": [
+      "metatarsal v, left",
+      "L metatarsal v"
+    ],
+    "Left great toe proximal phalanx": [
+      "Left proximal phalanx of great toe",
+      "Left great toe proximal phalanx",
+      "Left proximal phalanx of great toe",
+      "Left proximal phalanx of great toe",
+      "great toe proximal phalanx, left",
+      "L great toe proximal phalanx",
+      "proximal phalanx of Left Great toe",
+      "proximal phalanx of Left Great toe",
+      "proximal phalanx of Left Great toe"
+    ],
+    "Left second toe proximal phalanx": [
+      "Left proximal phalanx of second toe",
+      "Left second toe proximal phalanx",
+      "Left proximal phalanx of second toe",
+      "Left proximal phalanx of second toe",
+      "second toe proximal phalanx, left",
+      "L second toe proximal phalanx",
+      "proximal phalanx of Left Second toe",
+      "proximal phalanx of Left Second toe",
+      "proximal phalanx of Left Second toe"
+    ],
+    "Left third toe proximal phalanx": [
+      "Left proximal phalanx of third toe",
+      "Left third toe proximal phalanx",
+      "Left proximal phalanx of third toe",
+      "Left proximal phalanx of third toe",
+      "third toe proximal phalanx, left",
+      "L third toe proximal phalanx",
+      "proximal phalanx of Left Third toe",
+      "proximal phalanx of Left Third toe",
+      "proximal phalanx of Left Third toe"
+    ],
+    "Left fourth toe proximal phalanx": [
+      "Left proximal phalanx of fourth toe",
+      "Left fourth toe proximal phalanx",
+      "Left proximal phalanx of fourth toe",
+      "Left proximal phalanx of fourth toe",
+      "fourth toe proximal phalanx, left",
+      "L fourth toe proximal phalanx",
+      "proximal phalanx of Left Fourth toe",
+      "proximal phalanx of Left Fourth toe",
+      "proximal phalanx of Left Fourth toe"
+    ],
+    "Left little toe proximal phalanx": [
+      "Left proximal phalanx of little toe",
+      "Left little toe proximal phalanx",
+      "Left proximal phalanx of little toe",
+      "Left proximal phalanx of little toe",
+      "little toe proximal phalanx, left",
+      "L little toe proximal phalanx",
+      "proximal phalanx of Left Little toe",
+      "proximal phalanx of Left Little toe",
+      "proximal phalanx of Left Little toe"
+    ],
+    "Left second toe middle phalanx": [
+      "Left middle phalanx of second toe",
+      "Left second toe middle phalanx",
+      "Left middle phalanx of second toe",
+      "Left middle phalanx of second toe",
+      "second toe middle phalanx, left",
+      "L second toe middle phalanx",
+      "middle phalanx of Left Second toe",
+      "middle phalanx of Left Second toe",
+      "middle phalanx of Left Second toe"
+    ],
+    "Left third toe middle phalanx": [
+      "Left middle phalanx of third toe",
+      "Left third toe middle phalanx",
+      "Left middle phalanx of third toe",
+      "Left middle phalanx of third toe",
+      "third toe middle phalanx, left",
+      "L third toe middle phalanx",
+      "middle phalanx of Left Third toe",
+      "middle phalanx of Left Third toe",
+      "middle phalanx of Left Third toe"
+    ],
+    "Left fourth toe middle phalanx": [
+      "Left middle phalanx of fourth toe",
+      "Left fourth toe middle phalanx",
+      "Left middle phalanx of fourth toe",
+      "Left middle phalanx of fourth toe",
+      "fourth toe middle phalanx, left",
+      "L fourth toe middle phalanx",
+      "middle phalanx of Left Fourth toe",
+      "middle phalanx of Left Fourth toe",
+      "middle phalanx of Left Fourth toe"
+    ],
+    "Left little toe middle phalanx": [
+      "Left middle phalanx of little toe",
+      "Left little toe middle phalanx",
+      "Left middle phalanx of little toe",
+      "Left middle phalanx of little toe",
+      "little toe middle phalanx, left",
+      "L little toe middle phalanx",
+      "middle phalanx of Left Little toe",
+      "middle phalanx of Left Little toe",
+      "middle phalanx of Left Little toe"
+    ],
+    "Left great toe distal phalanx": [
+      "Left distal phalanx of great toe",
+      "Left great toe distal phalanx",
+      "Left distal phalanx of great toe",
+      "Left distal phalanx of great toe",
+      "great toe distal phalanx, left",
+      "L great toe distal phalanx",
+      "distal phalanx of Left Great toe",
+      "distal phalanx of Left Great toe",
+      "distal phalanx of Left Great toe"
+    ],
+    "Left second toe distal phalanx": [
+      "Left distal phalanx of second toe",
+      "Left second toe distal phalanx",
+      "Left distal phalanx of second toe",
+      "Left distal phalanx of second toe",
+      "second toe distal phalanx, left",
+      "L second toe distal phalanx",
+      "distal phalanx of Left Second toe",
+      "distal phalanx of Left Second toe",
+      "distal phalanx of Left Second toe"
+    ],
+    "Left third toe distal phalanx": [
+      "Left distal phalanx of third toe",
+      "Left third toe distal phalanx",
+      "Left distal phalanx of third toe",
+      "Left distal phalanx of third toe",
+      "third toe distal phalanx, left",
+      "L third toe distal phalanx",
+      "distal phalanx of Left Third toe",
+      "distal phalanx of Left Third toe",
+      "distal phalanx of Left Third toe"
+    ],
+    "Left fourth toe distal phalanx": [
+      "Left distal phalanx of fourth toe",
+      "Left fourth toe distal phalanx",
+      "Left distal phalanx of fourth toe",
+      "Left distal phalanx of fourth toe",
+      "fourth toe distal phalanx, left",
+      "L fourth toe distal phalanx",
+      "distal phalanx of Left Fourth toe",
+      "distal phalanx of Left Fourth toe",
+      "distal phalanx of Left Fourth toe"
+    ],
+    "Left little toe distal phalanx": [
+      "Left distal phalanx of little toe",
+      "Left little toe distal phalanx",
+      "Left distal phalanx of little toe",
+      "Left distal phalanx of little toe",
+      "little toe distal phalanx, left",
+      "L little toe distal phalanx",
+      "distal phalanx of Left Little toe",
+      "distal phalanx of Left Little toe",
+      "distal phalanx of Left Little toe"
+    ]
+  },
+  "groups": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "groupNames": [
+    "Skull",
+    "Deep skull",
+    "Middle ears",
+    "Neck",
+    "Thoracic spine",
+    "Lower spine",
+    "Thoracic cage",
+    "Shoulders and arms",
+    "Right hand",
+    "Left hand",
+    "Pelvis and legs",
+    "Right foot",
+    "Left foot"
+  ],
+  "stack": false,
+  "hint": "Find the bone on the anatomical side named. Rotate to see hidden bones.",
+  "studyHint": "Explore the adult skeleton or choose a region. Rounds move between close-ups. Left and right refer to the person shown.",
+  "grouped": true,
+  "starts": [
+    0,
+    1749,
+    3500,
+    5251,
+    7002,
+    7925,
+    8848,
+    9766,
+    10688,
+    11247,
+    11825,
+    12339,
+    12903,
+    13825,
+    14746,
+    16498,
+    17420,
+    18341,
+    19147,
+    19891,
+    20813,
+    21734,
+    23472,
+    25774,
+    28076,
+    30376,
+    32678,
+    34980,
+    37280,
+    38376,
+    39472,
+    40568,
+    41664,
+    42760,
+    43856,
+    44952,
+    45524,
+    46624,
+    47723,
+    48823,
+    49923,
+    51023,
+    52123,
+    53223,
+    54323,
+    55423,
+    56523,
+    57623,
+    58723,
+    59823,
+    60922,
+    62022,
+    63122,
+    64222,
+    69742,
+    70476,
+    71088,
+    71700,
+    72311,
+    72923,
+    73535,
+    74147,
+    74759,
+    75371,
+    75983,
+    76595,
+    77207,
+    77819,
+    78431,
+    79043,
+    79655,
+    80267,
+    80879,
+    81491,
+    82103,
+    82715,
+    83327,
+    83939,
+    84551,
+    85163,
+    86699,
+    88001,
+    89303,
+    90605,
+    91906,
+    93208,
+    94510,
+    95812,
+    97114,
+    98416,
+    99717,
+    100198,
+    100632,
+    100986,
+    101186,
+    101667,
+    101977,
+    102458,
+    102939,
+    103186,
+    103433,
+    103680,
+    103926,
+    104173,
+    104420,
+    104667,
+    104914,
+    105161,
+    105408,
+    105655,
+    105902,
+    106149,
+    106395,
+    106641,
+    106888,
+    107135,
+    107363,
+    107600,
+    108081,
+    108516,
+    108867,
+    109067,
+    109549,
+    109857,
+    110338,
+    110820,
+    111066,
+    111313,
+    111560,
+    111807,
+    112053,
+    112300,
+    112547,
+    112794,
+    113040,
+    113287,
+    113534,
+    113781,
+    114027,
+    114274,
+    114521,
+    114768,
+    115014,
+    115240,
+    115469,
+    116769,
+    118071,
+    118740,
+    120042,
+    121344,
+    122643,
+    123945,
+    124616,
+    125918,
+    127219,
+    127701,
+    128184,
+    128666,
+    129148,
+    129630,
+    130112,
+    130594,
+    130841,
+    131088,
+    131335,
+    131582,
+    131829,
+    132076,
+    132323,
+    132570,
+    132817,
+    133063,
+    133310,
+    133556,
+    133802,
+    133951,
+    134198,
+    134433,
+    134602,
+    134785,
+    134926,
+    135408,
+    135890,
+    136372,
+    136854,
+    137336,
+    137818,
+    138300,
+    138547,
+    138794,
+    139041,
+    139288,
+    139535,
+    139782,
+    140029,
+    140276,
+    140523,
+    140770,
+    141017,
+    141264,
+    141511,
+    141664,
+    141911,
+    142154,
+    142333,
+    142517,
+    142661
+  ],
+  "stops": [
+    0,
+    10500,
+    20997,
+    31494,
+    41994,
+    47511,
+    53028,
+    58548,
+    64068,
+    67410,
+    70866,
+    73938,
+    77310,
+    82830,
+    88344,
+    98844,
+    104364,
+    109878,
+    114726,
+    119178,
+    124698,
+    130212,
+    140712,
+    154512,
+    168309,
+    182109,
+    195909,
+    209706,
+    223506,
+    230106,
+    236706,
+    243306,
+    249906,
+    256506,
+    263106,
+    269706,
+    273126,
+    279726,
+    286320,
+    292920,
+    299520,
+    306120,
+    312720,
+    319320,
+    325920,
+    332520,
+    339120,
+    345720,
+    352320,
+    358920,
+    365514,
+    372114,
+    378714,
+    385314,
+    418518,
+    422910,
+    426570,
+    430230,
+    433884,
+    437544,
+    441204,
+    444864,
+    448524,
+    452184,
+    455844,
+    459504,
+    463164,
+    466824,
+    470484,
+    474144,
+    477804,
+    481464,
+    485124,
+    488784,
+    492444,
+    496104,
+    499764,
+    503424,
+    507084,
+    510744,
+    519918,
+    527718,
+    535518,
+    543318,
+    551112,
+    558912,
+    566712,
+    574512,
+    582312,
+    590112,
+    597906,
+    600780,
+    603372,
+    605484,
+    606672,
+    609546,
+    611394,
+    614268,
+    617142,
+    618612,
+    620082,
+    621552,
+    623016,
+    624486,
+    625956,
+    627426,
+    628896,
+    630366,
+    631836,
+    633306,
+    634776,
+    636246,
+    637710,
+    639180,
+    640650,
+    642120,
+    643476,
+    644874,
+    647748,
+    650346,
+    652440,
+    653628,
+    656508,
+    658344,
+    661218,
+    664098,
+    665562,
+    667032,
+    668502,
+    669972,
+    671436,
+    672906,
+    674376,
+    675846,
+    677310,
+    678780,
+    680250,
+    681720,
+    683184,
+    684654,
+    686124,
+    687594,
+    689058,
+    690402,
+    691764,
+    699564,
+    707364,
+    711366,
+    719166,
+    726966,
+    734760,
+    742560,
+    746574,
+    754374,
+    762168,
+    765048,
+    767928,
+    770805,
+    773685,
+    776562,
+    779442,
+    782322,
+    783792,
+    785262,
+    786732,
+    788202,
+    789672,
+    791142,
+    792612,
+    794082,
+    795552,
+    797016,
+    798486,
+    799950,
+    801414,
+    802296,
+    803766,
+    805164,
+    806166,
+    807252,
+    808074,
+    810954,
+    813831,
+    816711,
+    819591,
+    822471,
+    825351,
+    828231,
+    829701,
+    831171,
+    832641,
+    834111,
+    835581,
+    837051,
+    838521,
+    839991,
+    841461,
+    842931,
+    844401,
+    845871,
+    847341,
+    848247,
+    849717,
+    851163,
+    852225,
+    853317,
+    854169
+  ],
+  "ranges": [
+    [
+      0,
+      15
+    ],
+    [
+      15,
+      22
+    ],
+    [
+      22,
+      28
+    ],
+    [
+      28,
+      36
+    ],
+    [
+      36,
+      48
+    ],
+    [
+      48,
+      55
+    ],
+    [
+      55,
+      80
+    ],
+    [
+      80,
+      90
+    ],
+    [
+      90,
+      117
+    ],
+    [
+      117,
+      144
+    ],
+    [
+      144,
+      154
+    ],
+    [
+      154,
+      180
+    ],
+    [
+      180,
+      206
+    ]
+  ],
+  "positionFactor": 2,
+  "wide": true
+}
