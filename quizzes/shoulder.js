@@ -124,6 +124,7 @@ function show(i) {
   selected=last=i;
   preview(-1);
   draw();
+  if (section(i) === 5) closeup(i, 2);
   list();
 }
 function updateAngle() {

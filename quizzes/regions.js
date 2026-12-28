@@ -1,8 +1,21 @@
 // Sampled surface paths with per-landmark radii in model units.
+// Posterior patellar sections from this mesh. Each row gives height,
+// lateral articular edge, ridge and medial articular edge in model units.
+const facetSections = [
+  [58, 19, 32, 40], [78,-70,39,68], [105,-124,47,96],
+  [140,-159,52,128], [170,-173,55,150], [215,-181,48,162],
+  [245,-177,48,158], [275,-160,43,138], [298,-116,43,105],
+  [316,-50,36,72], [325,16,29,42]
+];
 function zone(x, y, z, nz, vertex) {
-  if (config.name === "patella" && nz < -35 && y > 68 && y < 325 && x > -155 && x < 142) {
-    const ridge = 49 - Math.max(0, y - 165) * 0.16;
-    return Math.abs(x - ridge) < 14 ? 7 : x > ridge ? 5 : 6;
+  if (config.name === "patella" && nz < -45 && y >= 58 && y <= 325) {
+    const j = facetSections.findIndex((row,i) => i && row[0] >= y);
+    const a = facetSections[j-1], b = facetSections[j];
+    const mix = k => a[k] + (b[k]-a[k]) * (y-a[0]) / (b[0]-a[0]);
+    if (x >= mix(1) && x <= mix(3)) {
+      const d = x - mix(2);
+      return Math.abs(d) < 11 ? 7 : d > 0 ? 5 : 6;
+    }
   }
   const nx = N[vertex * 3];
   let best = 1, result = -1;
