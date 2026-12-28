@@ -70,13 +70,13 @@ function setLayer(next,mixed=false) {
   const pieces = config.parts.filter(p=>p.start!==undefined);
   pieces.forEach((p,index)=>{
     const end = pieces[index+1]?.start ?? tag.length;
-    const bone = p.group===4;
+    const bone = p.group===4 || p.group===-1;
     const shown = bone || p.group===layer ||
       (mixed && (layer===0 || layer===1 && p.group>0 || layer===2 && p.group===3));
-    const active = p.group===layer || (mixed && layer===2 && p.group===3);
+    const active = p.group>=0 && p.group===layer || (mixed && layer===2 && p.group===3);
     const id = shown ? (active ? pool.indexOf(p) : -1) : -3;
     tag.fill(id,p.start,end);
-    const shade = bone && layer<4 ? [0.61,0.73,0.79] : p.color;
+    const shade = bone && (layer<4 || p.group===-1) ? [0.61,0.73,0.79] : p.color;
     config.tint.fill(shade,p.start,end);
     if (!bone || layer!==5) return;
     for (const mark of landmarks.filter(m=>m.bone===index)) {
@@ -140,7 +140,7 @@ function placeVisiblePins(regions) {
     const v = P.length + 3 * i;
     pins[i] = v;
     V[v] = -1;
-    if (pixels.length < Math.max(10 * ratio * ratio, scale * scale * 8))
+    if (pixels.length < Math.max((config.region ? 4 : 10) * ratio * ratio, scale * scale * 8))
       return;
     let x = 0,
       y = 0;

@@ -109,3 +109,18 @@ The skeleton mesh uses BodyParts3D FMA files from the collection above, reduced 
 The skeleton alone opts into 32-bit triangle indices and wider region IDs. Its position factor of 2 expands the encoded 1/32 mm units. Each range is half-open. The renderer restricts both projection and triangle drawing to the active range. Study starts with a whole-body view. Quiz mode groups a shuffled pool by region and shows close-ups. Use anatomical left and right as seen from the subject’s perspective.
 
 Check all 206 pins with Find an unanswered dot, the axial and appendicular pools and each individual set. Confirm that rib hint two hides numbers in both quizzes. The wrist has separate bone and landmark layers with shared geometry. The mixed forearm uses the 12 radius labels followed by the 13 ulna labels. Retest the end-on views and separate quizzes if their order changes.
+
+## Layered right forearm and wrist/hand
+
+The shoulder, forearm and wristhand card families use the shared layer controller in quizzes/shoulder.js. The radius and ulna landmark quizzes still use quizzes/forearm.js. Each regional JSON configuration supplies five profiles for All systems, Muscular, Nervous, Arterial and Skeletal. A negative group marks guide geometry, which stays out of the question pool. Landmark centers refer to the ordered bone piece and use the same scaled coordinates as the model. The home counter counts each profile separately.
+
+| Region | Muscles or groups | Nerves | Arteries | Bones | Landmarks | Combined |
+|---|---:|---:|---:|---:|---:|---:|
+| Forearm | 19 | 6 | 6 | 2 | 7 | 40 |
+| Wrist and hand | 10 | 7 | 6 | 27 | 7 | 57 |
+
+Muscles and bones come from [BodyParts3D via Kevin Mattheus Moerman](https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/main/assets/BodyParts3D_data/stl), © The Database Center for Life Science. Adapted geometry and rendered previews are [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). See the FMA field in each model for source identifiers. Meshes were reduced, reoriented together and quantized. Context shafts are cropped. Nerve and vessel paths are enlarged schematic selections. They omit branches and do not represent measured diameters, individual variation or exact surgical planes. Muscle layers are study groups. Only the radial head of flexor digitorum superficialis is included. Extensor carpi ulnaris is absent. Lumbricals and each interosseous group are collective answers.
+
+Reference reading covers the [anterior forearm](https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/), [posterior forearm](https://teachmeanatomy.info/upper-limb/muscles/posterior-%20forearm/), [hand muscles](https://teachmeanatomy.info/upper-limb/muscles/hand/) and [upper limb arteries](https://teachmeanatomy.info/upper-limb/vessels/arteries/).
+
+Run node check-layers.cjs from the repository root to exercise profile filters, depth transitions, marker selection, typed answers, hints, scoring and missed-only replay in memory. Run node check-count.cjs and node check-landmarks.cjs for counts and skeletal marker checks. Review real-device pan, rotation and touch behavior separately.

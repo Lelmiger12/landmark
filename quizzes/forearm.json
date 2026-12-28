@@ -1,0 +1,935 @@
+{
+  "parts": [
+    {
+      "name": "Brachioradialis",
+      "group": 0,
+      "side": 2,
+      "fact": "This lateral elbow flexor works especially well with the thumb pointing up.",
+      "start": 0,
+      "color": [
+        1.13,
+        0.49,
+        0.4
+      ]
+    },
+    {
+      "name": "Pronator teres",
+      "group": 0,
+      "side": 0,
+      "fact": "Its two heads arise near the medial elbow. It pulls the radius across the ulna to turn the palm down.",
+      "start": 1902,
+      "color": [
+        0.95,
+        0.32,
+        0.31
+      ]
+    },
+    {
+      "name": "Flexor carpi radialis",
+      "group": 0,
+      "side": 0,
+      "fact": "This wrist flexor pulls the hand toward the thumb side.",
+      "start": 3805,
+      "color": [
+        1.11,
+        0.4,
+        0.35
+      ]
+    },
+    {
+      "name": "Palmaris longus",
+      "group": 0,
+      "side": 0,
+      "fact": "The long central tendon tensions the palmar aponeurosis. This muscle is absent in some people.",
+      "start": 5707,
+      "color": [
+        0.98,
+        0.43,
+        0.38
+      ]
+    },
+    {
+      "name": "Flexor carpi ulnaris",
+      "group": 0,
+      "side": 3,
+      "fact": "This ulnar-sided wrist flexor inserts on the pisiform and helps draw the wrist toward the little finger.",
+      "start": 7601,
+      "color": [
+        1.13,
+        0.49,
+        0.4
+      ]
+    },
+    {
+      "name": "Extensor carpi radialis longus",
+      "group": 0,
+      "side": 2,
+      "fact": "This long radial wrist extensor reaches the base of metacarpal II.",
+      "start": 9504,
+      "color": [
+        0.95,
+        0.32,
+        0.31
+      ]
+    },
+    {
+      "name": "Extensor carpi radialis brevis",
+      "group": 0,
+      "side": 1,
+      "fact": "This shorter radial wrist extensor reaches the base of metacarpal III.",
+      "start": 11406,
+      "color": [
+        1.11,
+        0.4,
+        0.35
+      ]
+    },
+    {
+      "name": "Extensor digitorum",
+      "group": 0,
+      "side": 1,
+      "fact": "Its tendons help straighten digits two through five at the knuckles.",
+      "start": 13308,
+      "color": [
+        0.98,
+        0.43,
+        0.38
+      ]
+    },
+    {
+      "name": "Extensor digiti minimi",
+      "group": 0,
+      "side": 1,
+      "fact": "This narrow posterior muscle gives the little finger additional extension.",
+      "start": 15209,
+      "color": [
+        1.13,
+        0.49,
+        0.4
+      ]
+    },
+    {
+      "name": "Anconeus",
+      "group": 0,
+      "side": 1,
+      "fact": "This small triangular muscle assists triceps in elbow extension.",
+      "start": 17111,
+      "color": [
+        0.95,
+        0.32,
+        0.31
+      ]
+    },
+    {
+      "name": "Flexor digitorum superficialis (radial head)",
+      "group": 1,
+      "side": 0,
+      "fact": "This finger flexor bends the PIP joints. Only its radial head is displayed in this deeper view.",
+      "start": 19013,
+      "color": [
+        1.11,
+        0.4,
+        0.35
+      ]
+    },
+    {
+      "name": "Flexor digitorum profundus",
+      "group": 1,
+      "side": 0,
+      "fact": "Its long tendons bend the DIP joints of fingers two through five.",
+      "start": 20915,
+      "color": [
+        0.98,
+        0.43,
+        0.38
+      ]
+    },
+    {
+      "name": "Flexor pollicis longus",
+      "group": 1,
+      "side": 0,
+      "fact": "This deep flexor bends the thumb at its interphalangeal joint.",
+      "start": 22816,
+      "color": [
+        1.13,
+        0.49,
+        0.4
+      ]
+    },
+    {
+      "name": "Pronator quadratus",
+      "group": 1,
+      "side": 0,
+      "fact": "This square muscle crosses the distal radius and ulna and rotates the palm down.",
+      "start": 24713,
+      "color": [
+        0.95,
+        0.32,
+        0.31
+      ]
+    },
+    {
+      "name": "Supinator",
+      "group": 1,
+      "side": 2,
+      "fact": "This wraps around the proximal radius and turns the palm up.",
+      "start": 26607,
+      "color": [
+        1.11,
+        0.4,
+        0.35
+      ]
+    },
+    {
+      "name": "Abductor pollicis longus",
+      "group": 1,
+      "side": 1,
+      "fact": "This deep posterior muscle pulls the thumb metacarpal away from the hand.",
+      "start": 28509,
+      "color": [
+        0.98,
+        0.43,
+        0.38
+      ]
+    },
+    {
+      "name": "Extensor pollicis brevis",
+      "group": 1,
+      "side": 2,
+      "fact": "This tendon reaches the proximal thumb phalanx and extends its MCP joint.",
+      "start": 30412,
+      "color": [
+        1.13,
+        0.49,
+        0.4
+      ]
+    },
+    {
+      "name": "Extensor pollicis longus",
+      "group": 1,
+      "side": 1,
+      "fact": "Its tendon turns around the dorsal radial tubercle to extend the tip of the thumb.",
+      "start": 32314,
+      "color": [
+        0.95,
+        0.32,
+        0.31
+      ]
+    },
+    {
+      "name": "Extensor indicis",
+      "group": 1,
+      "side": 1,
+      "fact": "This helps straighten the index finger independently of the other fingers.",
+      "start": 34214,
+      "color": [
+        1.11,
+        0.4,
+        0.35
+      ]
+    },
+    {
+      "name": "Median nerve",
+      "group": 2,
+      "side": 0,
+      "fact": "It passes between the heads of pronator teres and continues toward the carpal tunnel.",
+      "start": 36116,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Ulnar nerve",
+      "group": 2,
+      "side": 3,
+      "fact": "It passes behind the medial epicondyle and enters the forearm between the heads of flexor carpi ulnaris.",
+      "start": 36356,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Radial nerve",
+      "group": 2,
+      "side": 0,
+      "fact": "Near the lateral elbow this nerve divides into superficial and deep branches.",
+      "start": 36636,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Superficial branch of radial nerve",
+      "group": 2,
+      "side": 2,
+      "fact": "This sensory branch travels under brachioradialis before winding toward the back of the hand.",
+      "start": 36756,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Posterior interosseous nerve",
+      "group": 2,
+      "side": 1,
+      "fact": "The deep radial branch emerges from supinator and supplies most posterior forearm extensors.",
+      "start": 36996,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Anterior interosseous nerve",
+      "group": 2,
+      "side": 0,
+      "fact": "This median nerve branch runs along the front of the interosseous membrane to deep flexors and pronator quadratus.",
+      "start": 37196,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Brachial artery",
+      "group": 3,
+      "side": 0,
+      "fact": "The main arm artery enters the cubital fossa and typically divides near the radial neck.",
+      "start": 37396,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Radial artery",
+      "group": 3,
+      "side": 0,
+      "fact": "This vessel runs toward the thumb side. Its pulse can be felt lateral to the flexor carpi radialis tendon.",
+      "start": 37516,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Ulnar artery",
+      "group": 3,
+      "side": 0,
+      "fact": "This vessel runs deep to proximal flexors before traveling beside the ulnar nerve near the wrist.",
+      "start": 37716,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Common interosseous artery",
+      "group": 3,
+      "side": 0,
+      "fact": "This short branch of the ulnar artery divides into anterior and posterior interosseous arteries.",
+      "start": 37956,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Anterior interosseous artery",
+      "group": 3,
+      "side": 0,
+      "fact": "This descends along the front of the interosseous membrane with the corresponding nerve.",
+      "start": 38076,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Posterior interosseous artery",
+      "group": 3,
+      "side": 1,
+      "fact": "This branch reaches the extensor compartment through a proximal gap above the interosseous membrane.",
+      "start": 38276,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Humerus",
+      "group": -1,
+      "side": 0,
+      "fact": "This medial forearm bone forms the point of the elbow.",
+      "start": 38476,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Radius",
+      "group": 4,
+      "side": 0,
+      "fact": "The thumb-side forearm bone rotates around the ulna.",
+      "start": 39746,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Ulna",
+      "group": 4,
+      "side": 0,
+      "fact": "This medial forearm bone forms the point of the elbow.",
+      "start": 41150,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Scaphoid",
+      "group": -1,
+      "side": 0,
+      "fact": "Proximal row, thumb side. This boat-shaped bone meets the radius and links the two carpal rows.",
+      "start": 42948,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Lunate",
+      "group": -1,
+      "side": 0,
+      "fact": "Proximal row, between the scaphoid and triquetrum. Its crescent-shaped surface cradles the head of the capitate.",
+      "start": 43190,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Triquetrum",
+      "group": -1,
+      "side": 0,
+      "fact": "Proximal row, little-finger side. Look behind the pisiform in the dorsal view to see this three-sided bone.",
+      "start": 43432,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Pisiform",
+      "group": -1,
+      "side": 0,
+      "fact": "This pea-shaped bone sits in the flexor carpi ulnaris tendon on the palm side of the triquetrum.",
+      "start": 43673,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Trapezium",
+      "group": -1,
+      "side": 0,
+      "fact": "Distal row, thumb side. Its saddle joint with the first metacarpal helps the thumb move across the palm.",
+      "start": 43873,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Trapezoid",
+      "group": -1,
+      "side": 0,
+      "fact": "Distal row, between the trapezium and capitate. This small wedge supports the index metacarpal.",
+      "start": 44115,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Capitate",
+      "group": -1,
+      "side": 0,
+      "fact": "The largest carpal sits in the distal row in line with the middle finger. Its rounded head fits into the lunate.",
+      "start": 44357,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Hamate",
+      "group": -1,
+      "side": 0,
+      "fact": "Distal row, little-finger side. Its hook projects toward the palm, and its distal surface meets the ring and little finger metacarpals.",
+      "start": 44599,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Metacarpal I",
+      "group": -1,
+      "side": 0,
+      "fact": "The thumb metacarpal meets the trapezium at a saddle joint that allows opposition.",
+      "start": 44841,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Metacarpal II",
+      "group": -1,
+      "side": 0,
+      "fact": "The index metacarpal meets the trapezoid at its base. Its head forms the index knuckle.",
+      "start": 45083,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Metacarpal III",
+      "group": -1,
+      "side": 0,
+      "fact": "The middle finger’s metacarpal aligns with the capitate and forms a stable central support.",
+      "start": 45325,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Metacarpal IV",
+      "group": -1,
+      "side": 0,
+      "fact": "The ring finger’s metacarpal moves slightly at its base to help cup the palm.",
+      "start": 45567,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Metacarpal V",
+      "group": -1,
+      "side": 0,
+      "fact": "The little finger’s metacarpal meets the hamate. Its mobility helps the palm wrap around objects.",
+      "start": 45809,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Thumb proximal phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "The first bone beyond the knuckle. It extends from the MCP joint to the thumb IP joint.",
+      "start": 46051,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Index proximal phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+      "start": 46293,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Middle proximal phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+      "start": 46535,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Ring proximal phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+      "start": 46777,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Little proximal phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+      "start": 47019,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Index middle phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+      "start": 47261,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Middle middle phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+      "start": 47503,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Ring middle phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+      "start": 47745,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Little middle phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+      "start": 47987,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Thumb distal phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "The tip bone supports the nail bed and extends from the thumb IP joint.",
+      "start": 48229,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Index distal phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "The tip bone supports the nail bed and extends from the DIP joint.",
+      "start": 48470,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Middle distal phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "The tip bone supports the nail bed and extends from the DIP joint.",
+      "start": 48712,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Ring distal phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "The tip bone supports the nail bed and extends from the DIP joint.",
+      "start": 48954,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Little distal phalanx",
+      "group": -1,
+      "side": 0,
+      "fact": "The tip bone supports the nail bed and extends from the DIP joint.",
+      "start": 49182,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Head of radius",
+      "group": 5,
+      "bone": 32,
+      "center": [
+        15.47,
+        108.5,
+        -2.37
+      ],
+      "radius": 10.92,
+      "side": 0,
+      "fact": "The disc-shaped head meets the capitulum of the humerus. Its rim, the articular circumference, turns against the radial notch of the ulna inside the annular ligament."
+    },
+    {
+      "name": "Radial tuberosity",
+      "group": 5,
+      "bone": 32,
+      "center": [
+        21.84,
+        135.63,
+        1.3
+      ],
+      "radius": 7.28,
+      "side": 3,
+      "fact": "A tuberosity is a roughened attachment area. The biceps brachii tendon inserts here, helping bend the elbow and turn the palm upward."
+    },
+    {
+      "name": "Radial styloid process",
+      "group": 5,
+      "bone": 32,
+      "center": [
+        -25.48,
+        313.13,
+        -8.41
+      ],
+      "radius": 6.37,
+      "side": 2,
+      "fact": "Styloid means pointed. Feel this projection on the thumb side of the wrist, just distal to the brachioradialis insertion."
+    },
+    {
+      "name": "Dorsal tubercle of radius (Lister’s)",
+      "group": 5,
+      "bone": 32,
+      "center": [
+        -14.56,
+        300.16,
+        -19.29
+      ],
+      "radius": 6.37,
+      "side": 1,
+      "fact": "This bump on the back of the wrist redirects the extensor pollicis longus tendon as it travels toward the thumb."
+    },
+    {
+      "name": "Olecranon",
+      "group": 5,
+      "bone": 33,
+      "center": [
+        35.49,
+        90.92,
+        -16.8
+      ],
+      "radius": 10.92,
+      "side": 1,
+      "fact": "This projection forms the point of your elbow. Triceps brachii pulls here to straighten the elbow."
+    },
+    {
+      "name": "Head of ulna",
+      "group": 5,
+      "bone": 33,
+      "center": [
+        6.37,
+        306.08,
+        -10.43
+      ],
+      "radius": 8.19,
+      "side": 1,
+      "fact": "The ulnar head is at the wrist. Its rounded articular circumference meets the ulnar notch of the radius at the distal radioulnar joint."
+    },
+    {
+      "name": "Ulnar styloid process",
+      "group": 5,
+      "bone": 33,
+      "center": [
+        12.74,
+        313.39,
+        -15.03
+      ],
+      "radius": 6.37,
+      "side": 1,
+      "fact": "This pointed projection sits beside the ulnar head on the little-finger side. Ligaments of the triangular fibrocartilage complex attach near its base and help stabilize the joint."
+    }
+  ],
+  "profiles": {
+    "forearm": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "forearmmuscles": [
+      0,
+      1
+    ],
+    "forearmnerves": [
+      2
+    ],
+    "forearmarteries": [
+      3
+    ],
+    "forearmbones": [
+      4,
+      5
+    ]
+  },
+  "groupNames": [
+    "Surface muscles",
+    "Deep muscles",
+    "Nerves",
+    "Arteries",
+    "Bones",
+    "Landmarks"
+  ],
+  "name": "forearm",
+  "initial": 0,
+  "width": 238,
+  "height": 527,
+  "tolerance": 3,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966,
+    0,
+    0
+  ],
+  "grouped": true,
+  "aliases": {
+    "Flexor carpi radialis": [
+      "FCR"
+    ],
+    "Flexor carpi ulnaris": [
+      "FCU"
+    ],
+    "Extensor carpi radialis longus": [
+      "ECRL"
+    ],
+    "Extensor carpi radialis brevis": [
+      "ECRB"
+    ],
+    "Extensor digitorum": [
+      "extensor digitorum communis",
+      "EDC"
+    ],
+    "Extensor digiti minimi": [
+      "EDM"
+    ],
+    "Flexor digitorum superficialis (radial head)": [
+      "flexor digitorum superficialis",
+      "FDS",
+      "radial head of flexor digitorum superficialis"
+    ],
+    "Flexor digitorum profundus": [
+      "FDP"
+    ],
+    "Flexor pollicis longus": [
+      "FPL"
+    ],
+    "Abductor pollicis longus": [
+      "APL"
+    ],
+    "Extensor pollicis brevis": [
+      "EPB"
+    ],
+    "Extensor pollicis longus": [
+      "EPL"
+    ],
+    "Extensor indicis": [
+      "extensor indicis proprius",
+      "EIP"
+    ],
+    "Superficial branch of radial nerve": [
+      "superficial radial nerve"
+    ],
+    "Posterior interosseous nerve": [
+      "PIN"
+    ],
+    "Anterior interosseous nerve": [
+      "AIN"
+    ]
+  },
+  "title": "Right forearm",
+  "header": "<header><div class=\"logo\">Landmark</div><span>Right forearm</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Anterior</button><button>Posterior</button><button>Lateral</button><button>Medial</button><button>Superior</button><button>Inferior</button></nav><div class=\"detail\"><select id=\"set\" aria-label=\"Practice set\"></select><button id=\"auto\" aria-pressed=\"true\">Auto depth</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b><span id=\"part\"></span></div><div id=\"band\"></div>",
+  "hint": "Rotate and select the named structure.",
+  "studyHint": "Choose a structure to see its position and function.",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Right forearm. Adapted meshes and previews share this license. Selected muscles only. Enlarged nerve and artery diagrams show approximate routes and omit branches. Blue-gray bones are guides. Landmark boundaries are approximate. Only the radial head of flexor digitorum superficialis is shown.",
+  "region": true
+}

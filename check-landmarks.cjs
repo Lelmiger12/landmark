@@ -8,7 +8,7 @@ const {buildQuiz,files}=eval(html.slice(html.indexOf('const shared ='),html.inde
 // Run the actual quiz renderer in memory with a minimal canvas and DOM.
 const cards = [...html.matchAll(/<button[^>]+id="play3(\w+)"/g)]
   .map(m => m[1].toLowerCase())
-  .filter(k => !k.startsWith("shoulder") || k === "shoulderbones");
+  .filter(k => !/^(shoulder|forearm|wristhand)/.test(k) || k.endsWith("bones"));
 assert(cards.includes("skeleton"));
 let count = 0;
 ;(async()=>{for(let key of cards){

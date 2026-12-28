@@ -1,0 +1,923 @@
+{
+  "parts": [
+    {
+      "name": "Abductor pollicis brevis",
+      "group": 0,
+      "side": 0,
+      "fact": "This superficial thenar muscle lifts the thumb out of the plane of the palm.",
+      "start": 0,
+      "color": [
+        1.13,
+        0.49,
+        0.4
+      ]
+    },
+    {
+      "name": "Flexor pollicis brevis",
+      "group": 0,
+      "side": 0,
+      "fact": "This thenar muscle bends the thumb at the MCP joint.",
+      "start": 1651,
+      "color": [
+        0.95,
+        0.32,
+        0.31
+      ]
+    },
+    {
+      "name": "Abductor digiti minimi",
+      "group": 0,
+      "side": 3,
+      "fact": "This hypothenar muscle draws the little finger away from the ring finger.",
+      "start": 3303,
+      "color": [
+        1.11,
+        0.4,
+        0.35
+      ]
+    },
+    {
+      "name": "Flexor digiti minimi brevis",
+      "group": 0,
+      "side": 0,
+      "fact": "This muscle bends the little finger at the knuckle.",
+      "start": 4949,
+      "color": [
+        0.98,
+        0.43,
+        0.38
+      ]
+    },
+    {
+      "name": "Lumbricals",
+      "group": 0,
+      "side": 0,
+      "fact": "These four muscles arise from deep finger flexor tendons. They flex the MCP joints and extend the IP joints.",
+      "start": 6529,
+      "color": [
+        1.13,
+        0.49,
+        0.4
+      ]
+    },
+    {
+      "name": "Opponens pollicis",
+      "group": 1,
+      "side": 2,
+      "fact": "This deep thenar muscle rotates the first metacarpal to bring the thumb across the palm.",
+      "start": 8188,
+      "color": [
+        0.95,
+        0.32,
+        0.31
+      ]
+    },
+    {
+      "name": "Opponens digiti minimi",
+      "group": 1,
+      "side": 0,
+      "fact": "This hypothenar muscle moves the fifth metacarpal forward to cup the palm.",
+      "start": 9836,
+      "color": [
+        1.11,
+        0.4,
+        0.35
+      ]
+    },
+    {
+      "name": "Adductor pollicis",
+      "group": 1,
+      "side": 0,
+      "fact": "Two heads pull the thumb toward the hand during a strong pinch.",
+      "start": 11491,
+      "color": [
+        0.98,
+        0.43,
+        0.38
+      ]
+    },
+    {
+      "name": "Dorsal interossei",
+      "group": 1,
+      "side": 1,
+      "fact": "These four muscles spread the fingers away from the middle finger axis.",
+      "start": 13145,
+      "color": [
+        1.13,
+        0.49,
+        0.4
+      ]
+    },
+    {
+      "name": "Palmar interossei",
+      "group": 1,
+      "side": 0,
+      "fact": "These muscles draw the fingers toward the middle finger axis.",
+      "start": 14803,
+      "color": [
+        0.95,
+        0.32,
+        0.31
+      ]
+    },
+    {
+      "name": "Median nerve",
+      "group": 2,
+      "side": 0,
+      "fact": "This nerve enters the hand through the carpal tunnel and supplies sensation to much of the thumb side of the palm and digits.",
+      "start": 16458,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Recurrent branch of median nerve",
+      "group": 2,
+      "side": 0,
+      "fact": "This branch curves back toward the thenar muscles and helps power thumb opposition.",
+      "start": 16578,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Common palmar digital nerves of median nerve",
+      "group": 2,
+      "side": 0,
+      "fact": "These branches divide into sensory nerves for adjacent sides of the fingers.",
+      "start": 16738,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Ulnar nerve",
+      "group": 2,
+      "side": 0,
+      "fact": "This enters the palm through Guyon’s canal beside the pisiform and divides into superficial and deep branches.",
+      "start": 16978,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Deep branch of ulnar nerve",
+      "group": 2,
+      "side": 0,
+      "fact": "This motor branch curves around the hook of hamate to supply the interossei and other deep hand muscles.",
+      "start": 17098,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Superficial branch of ulnar nerve",
+      "group": 2,
+      "side": 0,
+      "fact": "This mainly sensory branch supplies the little finger and adjacent side of the ring finger.",
+      "start": 17298,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Superficial branch of radial nerve",
+      "group": 2,
+      "side": 1,
+      "fact": "This sensory branch reaches the back of the thumb side of the hand, including the first dorsal web space.",
+      "start": 17538,
+      "color": [
+        1.37,
+        1.05,
+        0.28
+      ]
+    },
+    {
+      "name": "Radial artery",
+      "group": 3,
+      "side": 1,
+      "fact": "The vessel crosses the anatomical snuffbox and passes through the first intermetacarpal space to the deep palmar arch.",
+      "start": 17818,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Ulnar artery",
+      "group": 3,
+      "side": 0,
+      "fact": "This enters the palm on the little finger side and usually supplies most of the superficial palmar arch.",
+      "start": 18018,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Superficial palmar arch",
+      "group": 3,
+      "side": 0,
+      "fact": "This predominantly ulnar arch lies superficial to the long flexor tendons and gives rise to digital branches.",
+      "start": 18178,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Deep palmar arch",
+      "group": 3,
+      "side": 0,
+      "fact": "This more proximal arch is supplied mainly by the radial artery and lies close to the metacarpal bases.",
+      "start": 18338,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Common palmar digital arteries",
+      "group": 3,
+      "side": 0,
+      "fact": "These vessels run toward the web spaces and divide to supply adjacent fingers.",
+      "start": 18498,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Princeps pollicis artery",
+      "group": 3,
+      "side": 2,
+      "fact": "This branch typically arises from the radial artery and supplies the thumb.",
+      "start": 18738,
+      "color": [
+        1.32,
+        0.22,
+        0.26
+      ]
+    },
+    {
+      "name": "Radius",
+      "group": -1,
+      "side": 0,
+      "fact": "The thumb-side forearm bone rotates around the ulna.",
+      "start": 18858,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Ulna",
+      "group": -1,
+      "side": 0,
+      "fact": "This medial forearm bone forms the point of the elbow.",
+      "start": 19472,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Scaphoid",
+      "group": 4,
+      "side": 0,
+      "fact": "Proximal row, thumb side. This boat-shaped bone meets the radius and links the two carpal rows.",
+      "start": 19974,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Lunate",
+      "group": 4,
+      "side": 0,
+      "fact": "Proximal row, between the scaphoid and triquetrum. Its crescent-shaped surface cradles the head of the capitate.",
+      "start": 20513,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Triquetrum",
+      "group": 4,
+      "side": 0,
+      "fact": "Proximal row, little-finger side. Look behind the pisiform in the dorsal view to see this three-sided bone.",
+      "start": 20947,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Pisiform",
+      "group": 4,
+      "side": 0,
+      "fact": "This pea-shaped bone sits in the flexor carpi ulnaris tendon on the palm side of the triquetrum.",
+      "start": 21301,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Trapezium",
+      "group": 4,
+      "side": 0,
+      "fact": "Distal row, thumb side. Its saddle joint with the first metacarpal helps the thumb move across the palm.",
+      "start": 21501,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Trapezoid",
+      "group": 4,
+      "side": 0,
+      "fact": "Distal row, between the trapezium and capitate. This small wedge supports the index metacarpal.",
+      "start": 22016,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Capitate",
+      "group": 4,
+      "side": 0,
+      "fact": "The largest carpal sits in the distal row in line with the middle finger. Its rounded head fits into the lunate.",
+      "start": 22326,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Hamate",
+      "group": 4,
+      "side": 0,
+      "fact": "Distal row, little-finger side. Its hook projects toward the palm, and its distal surface meets the ring and little finger metacarpals.",
+      "start": 22970,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Metacarpal I",
+      "group": 4,
+      "side": 0,
+      "fact": "The thumb metacarpal meets the trapezium at a saddle joint that allows opposition.",
+      "start": 23547,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Metacarpal II",
+      "group": 4,
+      "side": 0,
+      "fact": "The index metacarpal meets the trapezoid at its base. Its head forms the index knuckle.",
+      "start": 24039,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Metacarpal III",
+      "group": 4,
+      "side": 0,
+      "fact": "The middle finger’s metacarpal aligns with the capitate and forms a stable central support.",
+      "start": 24531,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Metacarpal IV",
+      "group": 4,
+      "side": 0,
+      "fact": "The ring finger’s metacarpal moves slightly at its base to help cup the palm.",
+      "start": 25022,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Metacarpal V",
+      "group": 4,
+      "side": 0,
+      "fact": "The little finger’s metacarpal meets the hamate. Its mobility helps the palm wrap around objects.",
+      "start": 25514,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Thumb proximal phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "The first bone beyond the knuckle. It extends from the MCP joint to the thumb IP joint.",
+      "start": 26006,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Index proximal phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+      "start": 26498,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Middle proximal phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+      "start": 26990,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Ring proximal phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+      "start": 27482,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Little proximal phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.",
+      "start": 27974,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Index middle phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+      "start": 28466,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Middle middle phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+      "start": 28958,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Ring middle phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+      "start": 29449,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Little middle phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.",
+      "start": 29941,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Thumb distal phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "The tip bone supports the nail bed and extends from the thumb IP joint.",
+      "start": 30393,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Index distal phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "The tip bone supports the nail bed and extends from the DIP joint.",
+      "start": 30883,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Middle distal phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "The tip bone supports the nail bed and extends from the DIP joint.",
+      "start": 31213,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Ring distal phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "The tip bone supports the nail bed and extends from the DIP joint.",
+      "start": 31535,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Little distal phalanx",
+      "group": 4,
+      "side": 0,
+      "fact": "The tip bone supports the nail bed and extends from the DIP joint.",
+      "start": 31763,
+      "color": [
+        1.04,
+        1,
+        0.93
+      ]
+    },
+    {
+      "name": "Scaphoid tubercle",
+      "group": 5,
+      "bone": 25,
+      "center": [
+        4.64,
+        81.64,
+        13.69
+      ],
+      "radius": 13.456,
+      "side": 0,
+      "fact": "This palmar projection near the thumb anchors part of the flexor retinaculum."
+    },
+    {
+      "name": "Scaphoid waist",
+      "group": 5,
+      "bone": 25,
+      "center": [
+        23.2,
+        75.51,
+        -18.54
+      ],
+      "radius": 13.224,
+      "side": 1,
+      "fact": "This narrowed middle portion connects the two poles and is a common fracture site."
+    },
+    {
+      "name": "Hook of hamate",
+      "group": 5,
+      "bone": 32,
+      "center": [
+        60.32,
+        119.08,
+        15.58
+      ],
+      "radius": 11.6,
+      "side": 0,
+      "fact": "This curved palmar projection borders the carpal tunnel on its ulnar side."
+    },
+    {
+      "name": "Trapezium tubercle",
+      "group": 5,
+      "bone": 29,
+      "center": [
+        2.32,
+        100.08,
+        24.54
+      ],
+      "radius": 11.6,
+      "side": 0,
+      "fact": "This palmar prominence near the base of the thumb gives attachment to the flexor retinaculum."
+    },
+    {
+      "name": "Metacarpal II · base",
+      "group": 5,
+      "bone": 34,
+      "center": [
+        2.32,
+        131.31,
+        -13.13
+      ],
+      "radius": 20.88,
+      "side": 1,
+      "fact": "The proximal end meets the wrist at the trapezoid."
+    },
+    {
+      "name": "Metacarpal II · shaft",
+      "group": 5,
+      "bone": 34,
+      "center": [
+        -16.24,
+        193.58,
+        -24.65
+      ],
+      "radius": 20.88,
+      "side": 1,
+      "fact": "The shaft is the elongated middle portion between the base and head."
+    },
+    {
+      "name": "Metacarpal II · head",
+      "group": 5,
+      "bone": 34,
+      "center": [
+        -39.44,
+        259.61,
+        -25.2
+      ],
+      "radius": 20.88,
+      "side": 1,
+      "fact": "The distal end forms part of the index MCP joint."
+    }
+  ],
+  "profiles": {
+    "wristhand": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "wristhandmuscles": [
+      0,
+      1
+    ],
+    "wristhandnerves": [
+      2
+    ],
+    "wristhandarteries": [
+      3
+    ],
+    "wristhandbones": [
+      4,
+      5
+    ]
+  },
+  "groupNames": [
+    "Surface muscles",
+    "Deep muscles",
+    "Nerves",
+    "Arteries",
+    "Bones",
+    "Landmarks"
+  ],
+  "name": "wristhand",
+  "initial": 0,
+  "width": 335,
+  "height": 527,
+  "tolerance": 3,
+  "turns": [
+    0,
+    3.141592653589793,
+    1.5707963267948966,
+    -1.5707963267948966,
+    0,
+    0
+  ],
+  "grouped": true,
+  "aliases": {
+    "Abductor pollicis brevis": [
+      "APB"
+    ],
+    "Flexor pollicis brevis": [
+      "FPB"
+    ],
+    "Abductor digiti minimi": [
+      "ADM"
+    ],
+    "Flexor digiti minimi brevis": [
+      "flexor digiti minimi",
+      "FDMB"
+    ],
+    "Lumbricals": [
+      "lumbrical muscles",
+      "lumbrical"
+    ],
+    "Dorsal interossei": [
+      "dorsal interosseous muscles"
+    ],
+    "Palmar interossei": [
+      "palmar interosseous muscles",
+      "volar interossei"
+    ],
+    "Recurrent branch of median nerve": [
+      "recurrent motor branch",
+      "thenar branch of median nerve"
+    ],
+    "Common palmar digital nerves of median nerve": [
+      "median common palmar digital nerves",
+      "common palmar digital nerves"
+    ],
+    "Deep branch of ulnar nerve": [
+      "deep ulnar nerve"
+    ],
+    "Superficial branch of ulnar nerve": [
+      "superficial ulnar nerve"
+    ],
+    "Superficial branch of radial nerve": [
+      "superficial radial nerve"
+    ],
+    "Common palmar digital arteries": [
+      "common digital arteries"
+    ],
+    "Princeps pollicis artery": [
+      "principal artery of thumb",
+      "princeps pollicis"
+    ],
+    "Metacarpal II · base": [
+      "base of second metacarpal"
+    ],
+    "Metacarpal II · shaft": [
+      "shaft of second metacarpal"
+    ],
+    "Metacarpal II · head": [
+      "head of second metacarpal"
+    ],
+    "Metacarpal I": [
+      "first metacarpal",
+      "metacarpal 1",
+      "thumb metacarpal"
+    ],
+    "Metacarpal II": [
+      "second metacarpal",
+      "metacarpal 2",
+      "index metacarpal"
+    ],
+    "Metacarpal III": [
+      "third metacarpal",
+      "metacarpal 3",
+      "middle metacarpal"
+    ],
+    "Metacarpal IV": [
+      "fourth metacarpal",
+      "metacarpal 4",
+      "ring metacarpal"
+    ],
+    "Metacarpal V": [
+      "fifth metacarpal",
+      "metacarpal 5",
+      "little metacarpal"
+    ],
+    "Thumb proximal phalanx": [
+      "proximal phalanx of the thumb"
+    ],
+    "Index proximal phalanx": [
+      "proximal phalanx of the Index finger",
+      "proximal phalanx of Index finger",
+      "Index finger proximal phalanx"
+    ],
+    "Middle proximal phalanx": [
+      "proximal phalanx of the Middle finger",
+      "proximal phalanx of Middle finger",
+      "Middle finger proximal phalanx"
+    ],
+    "Ring proximal phalanx": [
+      "proximal phalanx of the Ring finger",
+      "proximal phalanx of Ring finger",
+      "Ring finger proximal phalanx"
+    ],
+    "Little proximal phalanx": [
+      "proximal phalanx of the Little finger",
+      "proximal phalanx of Little finger",
+      "Little finger proximal phalanx"
+    ],
+    "Index middle phalanx": [
+      "middle phalanx of the Index finger",
+      "middle phalanx of Index finger",
+      "Index finger middle phalanx"
+    ],
+    "Middle middle phalanx": [
+      "middle phalanx of the Middle finger",
+      "middle phalanx of Middle finger",
+      "Middle finger middle phalanx"
+    ],
+    "Ring middle phalanx": [
+      "middle phalanx of the Ring finger",
+      "middle phalanx of Ring finger",
+      "Ring finger middle phalanx"
+    ],
+    "Little middle phalanx": [
+      "middle phalanx of the Little finger",
+      "middle phalanx of Little finger",
+      "Little finger middle phalanx"
+    ],
+    "Thumb distal phalanx": [
+      "distal phalanx of the thumb"
+    ],
+    "Index distal phalanx": [
+      "distal phalanx of the Index finger",
+      "distal phalanx of Index finger",
+      "Index finger distal phalanx"
+    ],
+    "Middle distal phalanx": [
+      "distal phalanx of the Middle finger",
+      "distal phalanx of Middle finger",
+      "Middle finger distal phalanx"
+    ],
+    "Ring distal phalanx": [
+      "distal phalanx of the Ring finger",
+      "distal phalanx of Ring finger",
+      "Ring finger distal phalanx"
+    ],
+    "Little distal phalanx": [
+      "distal phalanx of the Little finger",
+      "distal phalanx of Little finger",
+      "Little finger distal phalanx"
+    ]
+  },
+  "title": "Right wrist & hand",
+  "header": "<header><div class=\"logo\">Landmark</div><span>Right wrist &amp; hand</span><button id=\"mode\">Hide dots</button><button id=\"study\">Study mode</button>",
+  "views": "<nav id=\"views\"><button>Palmar</button><button>Dorsal</button><button>Radial</button><button>Ulnar</button><button>Proximal</button><button>Distal</button></nav><div class=\"detail\"><select id=\"set\" aria-label=\"Practice set\"></select><button id=\"auto\" aria-pressed=\"true\">Auto depth</button></div>",
+  "axis": "<div class=\"axis\"><b id=\"angle\">Anterior</b><span id=\"part\"></span></div><div id=\"band\"></div>",
+  "hint": "Rotate and select the named structure.",
+  "studyHint": "Choose a structure to see its position and function.",
+  "credit": "<footer>BodyParts3D, © The Database Center for Life Science licensed under <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\" target=\"_blank\" rel=\"noopener\">CC Attribution-Share Alike 2.1 Japan</a>. <a href=\"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D\" target=\"_blank\" rel=\"noopener\">STL conversion by Kevin Mattheus Moerman</a> · Right wrist &amp; hand. Adapted meshes and previews share this license. Selected muscles only. Enlarged nerve and artery diagrams show approximate routes and omit branches. Blue-gray bones are guides. Landmark boundaries are approximate.",
+  "region": true
+}

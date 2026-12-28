@@ -578,18 +578,18 @@ body.clavicle nav#views {
   :is(.cervical,.thoracic,.lumbar,.sacrum,.coccyx,.skeleton,.radius,.both,.mandible,.hyoid,.sternum,.ribs,.skull,.ossicles) .stage {min-height:460px}
 }
 
-.shoulder #views {display:grid;grid-template-columns:repeat(2,auto)}
-.shoulder #set,.shoulder #auto {font-size:12px;padding:9px}
-.shoulder #auto[aria-pressed=true]{color:#71f1d5;border-color:#5db8a2}
-.shoulder #band{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);border:1px solid #314657;border-radius:20px;padding:6px 12px;color:#e1edf5;background:#0d1825de;font-size:12px;white-space:nowrap;pointer-events:none}
-.shoulder #part{display:none}
-.shoulder h1{font-size:clamp(22px,2vw,27px)}
-.shoulder .line:disabled{opacity:1}
+:is(.shoulder,.forearm,.wristhand) #views {display:grid;grid-template-columns:repeat(2,auto)}
+:is(.shoulder,.forearm,.wristhand) #set,:is(.shoulder,.forearm,.wristhand) #auto {font-size:12px;padding:9px}
+:is(.shoulder,.forearm,.wristhand) #auto[aria-pressed=true]{color:#71f1d5;border-color:#5db8a2}
+:is(.shoulder,.forearm,.wristhand) #band{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);border:1px solid #314657;border-radius:20px;padding:6px 12px;color:#e1edf5;background:#0d1825de;font-size:12px;white-space:nowrap;pointer-events:none}
+:is(.shoulder,.forearm,.wristhand) #part{display:none}
+:is(.shoulder,.forearm,.wristhand) h1{font-size:clamp(22px,2vw,27px)}
+:is(.shoulder,.forearm,.wristhand) .line:disabled{opacity:1}
 @media(max-width:800px){
- .shoulder .tools{display:flex;bottom:6px}
- .shoulder canvas{top:116px;height:calc(100% - 195px)}
- .shoulder .stage{min-height:500px}
- .shoulder #band{bottom:53px}
+ :is(.shoulder,.forearm,.wristhand) .tools{display:flex;bottom:6px}
+ :is(.shoulder,.forearm,.wristhand) canvas{top:116px;height:calc(100% - 195px)}
+ :is(.shoulder,.forearm,.wristhand) .stage{min-height:500px}
+ :is(.shoulder,.forearm,.wristhand) #band{bottom:53px}
 }
 
 :is(.skull,.ribs,.skeleton,.carpals) #set {min-height:40px;max-width:min(40vw,190px)}
