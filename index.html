@@ -197,16 +197,14 @@ async function resource(path, signal) {
   if (!response.ok) throw Error(path + " (" + response.status + ")");
   return response.text();
 }
-async function buildQuiz(key, signal) {
-  const [layout, css, renderer, game, data, profile, ...models] =
-    await Promise.all(files(key).map((path) => resource(path, signal)));
+function quizConfig(key, data, parts) {
   const config = JSON.parse(data);
   if (config.profiles) {
     config.profile = key;
     config.labels = config.parts.filter(p => config.profiles[key].includes(p.group)).map(p => p.name);
   }
   if (key === "both" || key === "leg") {
-    const [one, two] = models.splice(2).map((t) => JSON.parse(t));
+    const [one, two] = parts.map((t) => JSON.parse(t));
     if(key === "both") {
       config.aliases = {...one.aliases, ...two.aliases};
       // Require the bone name when both joint rims are in the same round.
@@ -218,6 +216,27 @@ async function buildQuiz(key, signal) {
     for (const field of ["labels", "facts", "side", "anchor"])
       config[field] = one[field].concat(two[field]);
   }
+  return config;
+}
+
+// Count playable questions per card. Shared files need only one request.
+async function countBuiltins() {
+  const cache = new Map();
+  const counts = await Promise.all(catalog.map(async card => {
+    const key = card.id.slice(5).toLowerCase();
+    const paths = files(key).filter(p => p.startsWith("quizzes/") && p.endsWith(".json"));
+    const [data, ...parts] = await Promise.all(paths.map(path => {
+      if (!cache.has(path)) cache.set(path, resource(path));
+      return cache.get(path);
+    }));
+    return quizConfig(key, data, parts).labels.length;
+  }));
+  return counts.reduce((sum, n) => sum + n, 0);
+}
+async function buildQuiz(key, signal) {
+  const [layout, css, renderer, game, data, profile, ...models] =
+    await Promise.all(files(key).map((path) => resource(path, signal)));
+  const config = quizConfig(key, data, models.splice(2));
   const fields = { ...config, css, count: config.labels.length };
   const html = layout.replace(/{{(\w+)}}/g, (_, key) => fields[key]);
   const script = [
@@ -289,23 +308,24 @@ function persist() {
       "Browser storage is full or unavailable. Save an offline copy before closing this tab to keep your changes.";
   }
 }
-function render() {
-  $("mine").hidden = !quizzes.length;
+let builtinTargets = null;
+function renderTotals() {
+  const counter = $("totals");
+  counter.textContent = (catalog.length + quizzes.length) + " quizzes";
+  if (builtinTargets === null) return;
   const total = quizzes.reduce(
     (n, q) =>
       n +
       new Set(
         q.views.flatMap((v) => v.pts.map((p) => p.name.trim().toLowerCase())),
       ).size,
-    644,
+    builtinTargets,
   );
-  $("totals").textContent =
-    catalog.length +
-    quizzes.length +
-    " quizzes" +
-    "　·　" +
-    total +
-    " targets";
+  counter.textContent += "　·　" + total + " targets";
+}
+function render() {
+  renderTotals();
+  $("mine").hidden = !quizzes.length;
   $("cards").innerHTML = quizzes
     .map(
       (q, i) =>
@@ -692,4 +712,8 @@ $("backup").onclick = async () => {
   }
 };
 render();
+countBuiltins().then(total => {
+  builtinTargets = total;
+  renderTotals();
+}).catch(error => console.warn("Target total unavailable", error));
 </script></body></html>

@@ -17,7 +17,7 @@ for a standalone HTML file. This download embeds all models and any custom quizz
 
 ## Adding a bone
 
-Use an existing quiz with similar geometry as a template. Add the model, configuration, and view code with matching lowercase filenames. Verify redistribution rights and keep source credits in the quiz. Add a homepage card with class specimen and ID play3 followed by the bone name. Update the unique target count and check the card layout. The loader and offline exporter discover cards automatically.
+Use an existing quiz with similar geometry as a template. Add the model, configuration, and view code with matching lowercase filenames. Verify redistribution rights and keep source credits in the quiz. Add a homepage card with class specimen and ID play3 followed by the bone name. Check the card layout. The homepage counts each card’s playable labels automatically, including repeated targets in separate quizzes. Run node check-count.cjs to verify totals. The loader and offline exporter discover cards automatically.
 
 ## Before merging
 

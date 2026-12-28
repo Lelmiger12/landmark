@@ -1,0 +1,663 @@
+Quiz key,Index (zero based),Frame group,Target,Explanation,Pixels 395x360,Visible and hit 395x360,Pixels 375x320,Visible and hit 375x320,Review note
+skeleton,0,Skull,Occipital bone,This forms the back of the skull and surrounds the opening to the spinal canal.,16016,True,12629,True,
+skeleton,1,Skull,Right temporal bone,The ear canal and socket for the jaw are in this lateral bone.,7049,True,5562,True,
+skeleton,2,Skull,Left temporal bone,The ear canal and socket for the jaw are in this lateral bone.,6,True,2,False,Right view hides left bone at smaller size. Use Left.
+skeleton,3,Skull,Frontal bone,This forms the forehead and roofs of the eye sockets.,17868,True,14115,True,
+skeleton,4,Skull,Right parietal bone,These paired plates form much of the roof and sides of the cranium.,14846,True,11729,True,
+skeleton,5,Skull,Left parietal bone,These paired plates form much of the roof and sides of the cranium.,15125,True,11943,True,
+skeleton,6,Skull,Right maxilla,The upper jaw contributes to the orbital floor and front of the hard palate.,2449,True,1925,True,
+skeleton,7,Skull,Left maxilla,The upper jaw contributes to the orbital floor and front of the hard palate.,2502,True,1979,True,
+skeleton,8,Skull,Right lacrimal bone,This thin plate lies on the inner wall of each orbit near the tear drainage pathway.,33,True,29,True,Small anterior target. Compare same-side lateral view.
+skeleton,9,Skull,Left lacrimal bone,This thin plate lies on the inner wall of each orbit near the tear drainage pathway.,35,True,30,True,Small anterior target. Compare same-side lateral view.
+skeleton,10,Skull,Right nasal bone,These small paired plates form the bridge of the nose.,246,True,195,True,
+skeleton,11,Skull,Left nasal bone,These small paired plates form the bridge of the nose.,370,True,294,True,
+skeleton,12,Skull,Right zygomatic bone,The cheek prominence contributes to the outer orbital rim.,1643,True,1299,True,
+skeleton,13,Skull,Left zygomatic bone,The cheek prominence contributes to the outer orbital rim.,1661,True,1314,True,
+skeleton,14,Skull,Mandible,The mobile lower jaw meets the skull at two joints.,4672,True,3673,True,
+skeleton,15,Deep skull,Ethmoid bone,This central bone contributes to the nasal roof and both medial orbital walls.,6180,True,4884,True,
+skeleton,16,Deep skull,Vomer,This thin midline plate forms the lower posterior part of the nasal septum.,621,True,488,True,
+skeleton,17,Deep skull,Right inferior nasal concha,This curved shelf projects from the lateral nasal wall and increases surface area.,919,True,728,True,
+skeleton,18,Deep skull,Left inferior nasal concha,This curved shelf projects from the lateral nasal wall and increases surface area.,743,True,586,True,
+skeleton,19,Deep skull,Right palatine bone,The horizontal plates form the back of the hard palate.,3068,True,2426,True,
+skeleton,20,Deep skull,Left palatine bone,The horizontal plates form the back of the hard palate.,3167,True,2506,True,
+skeleton,21,Deep skull,Sphenoid bone,This winged bone spans the floor of the middle cranial fossa.,29085,True,22988,True,
+skeleton,22,Middle ears,Right malleus,The handle of this hammer-shaped bone connects to the eardrum.,1217,True,957,True,Enlarged schematic ossicle
+skeleton,23,Middle ears,Right incus,The middle bone passes vibrations between its two neighbors.,1234,True,974,True,Enlarged schematic ossicle
+skeleton,24,Middle ears,Right stapes,The footplate of this stirrup-shaped bone moves at the oval window.,510,True,410,True,Enlarged schematic ossicle
+skeleton,25,Middle ears,Left malleus,The handle of this hammer-shaped bone connects to the eardrum.,1217,True,957,True,Enlarged schematic ossicle
+skeleton,26,Middle ears,Left incus,The middle bone passes vibrations between its two neighbors.,1234,True,974,True,Enlarged schematic ossicle
+skeleton,27,Middle ears,Left stapes,The footplate of this stirrup-shaped bone moves at the oval window.,510,True,410,True,Enlarged schematic ossicle
+skeleton,28,Neck,C1,The highest bone of this region sits at its upper junction. The atlas supports the skull and allows nodding.,3422,True,2704,True,
+skeleton,29,Neck,C2,Look between C1 and C3. The dens of the axis provides the pivot for rotation of the atlas.,4510,True,3574,True,
+skeleton,30,Neck,C3,Look between C2 and C4. The neck balances mobility with support for the head.,3807,True,3009,True,
+skeleton,31,Neck,C4,Look between C3 and C5. The neck balances mobility with support for the head.,3776,True,2976,True,
+skeleton,32,Neck,C5,Look between C4 and C6. The neck balances mobility with support for the head.,3770,True,2976,True,
+skeleton,33,Neck,C6,Look between C5 and C7. The neck balances mobility with support for the head.,3910,True,3082,True,
+skeleton,34,Neck,C7,This is the lowest bone of the region. The vertebra prominens often has a long palpable spinous process.,4796,True,3777,True,
+skeleton,35,Neck,Hyoid,"The U-shaped hyoid sits anterior to the cervical spine near C3–C4. Muscles and ligaments suspend it below the jaw, where it helps support the tongue during swallowing.",1422,True,1122,True,
+skeleton,36,Thoracic spine,T1,The highest bone of this region sits at its upper junction. The first rib meets a complete facet on this body.,875,True,687,True,
+skeleton,37,Thoracic spine,T2,Look between T1 and T3. Rib 2 articulates with this vertebra.,818,True,651,True,
+skeleton,38,Thoracic spine,T3,Look between T2 and T4. Rib 3 articulates with this vertebra.,805,True,631,True,
+skeleton,39,Thoracic spine,T4,Look between T3 and T5. Rib 4 articulates with this vertebra.,865,True,694,True,
+skeleton,40,Thoracic spine,T5,Look between T4 and T6. Rib 5 articulates with this vertebra.,963,True,759,True,
+skeleton,41,Thoracic spine,T6,Look between T5 and T7. Rib 6 articulates with this vertebra.,986,True,776,True,
+skeleton,42,Thoracic spine,T7,Look between T6 and T8. Rib 7 articulates with this vertebra.,1025,True,814,True,
+skeleton,43,Thoracic spine,T8,Look between T7 and T9. Rib 8 articulates with this vertebra.,981,True,767,True,
+skeleton,44,Thoracic spine,T9,Look between T8 and T10. Rib 9 articulates with this vertebra.,1011,True,809,True,
+skeleton,45,Thoracic spine,T10,Look between T9 and T11. Rib 10 articulates with this vertebra.,1095,True,864,True,
+skeleton,46,Thoracic spine,T11,Look between T10 and T12. Rib 11 articulates with this vertebra.,927,True,735,True,
+skeleton,47,Thoracic spine,T12,This is the lowest bone of the region. This transitional vertebra meets the last rib and articulates with L1.,1261,True,995,True,
+skeleton,48,Lower spine,L1,The highest bone of this region sits at its upper junction. The large body helps carry compressive loads in the low back.,1459,True,1162,True,
+skeleton,49,Lower spine,L2,Look between L1 and L3. The large body helps carry compressive loads in the low back.,1605,True,1265,True,
+skeleton,50,Lower spine,L3,Look between L2 and L4. The large body helps carry compressive loads in the low back.,1624,True,1285,True,
+skeleton,51,Lower spine,L4,Look between L3 and L5. The large body helps carry compressive loads in the low back.,1875,True,1484,True,
+skeleton,52,Lower spine,L5,This is the lowest bone of the region. Its body transfers load to the sacrum at the lumbosacral junction.,2534,True,2012,True,
+skeleton,53,Lower spine,Sacrum,This fused wedge joins the spine to the two hip bones.,8280,True,6543,True,Reconstructed joint boundary
+skeleton,54,Lower spine,Coccyx,The lowest segment of the spine anchors part of the pelvic floor.,635,True,503,True,Reconstructed joint boundary
+skeleton,55,Thoracic cage,Right rib 1,The shortest and broadest upper rib lies beneath the clavicle. Each side connects directly to the sternum through its own cartilage.,670,True,526,True,
+skeleton,56,Thoracic cage,Left rib 1,The shortest and broadest upper rib lies beneath the clavicle. Each side connects directly to the sternum through its own cartilage.,685,True,545,True,
+skeleton,57,Thoracic cage,Right rib 2,Its cartilage meets the breastbone at the sternal angle. Each side connects directly to the sternum through its own cartilage.,956,True,753,True,
+skeleton,58,Thoracic cage,Left rib 2,Its cartilage meets the breastbone at the sternal angle. Each side connects directly to the sternum through its own cartilage.,960,True,756,True,
+skeleton,59,Thoracic cage,Right rib 3,Count one pair below the sternal angle level. Each side connects directly to the sternum through its own cartilage.,991,True,779,True,
+skeleton,60,Thoracic cage,Left rib 3,Count one pair below the sternal angle level. Each side connects directly to the sternum through its own cartilage.,999,True,784,True,
+skeleton,61,Thoracic cage,Right rib 4,Count two pairs below the sternal angle level. Each side connects directly to the sternum through its own cartilage.,1118,True,875,True,
+skeleton,62,Thoracic cage,Left rib 4,Count two pairs below the sternal angle level. Each side connects directly to the sternum through its own cartilage.,1098,True,857,True,
+skeleton,63,Thoracic cage,Right rib 5,This pair lies just above the sixth. Each side connects directly to the sternum through its own cartilage.,1127,True,890,True,
+skeleton,64,Thoracic cage,Left rib 5,This pair lies just above the sixth. Each side connects directly to the sternum through its own cartilage.,1114,True,879,True,
+skeleton,65,Thoracic cage,Right rib 6,This is the penultimate true pair. Each side connects directly to the sternum through its own cartilage.,1213,True,953,True,
+skeleton,66,Thoracic cage,Left rib 6,This is the penultimate true pair. Each side connects directly to the sternum through its own cartilage.,1210,True,950,True,
+skeleton,67,Thoracic cage,Right rib 7,The last true pair has its own cartilage connection to the sternum.,1207,True,958,True,
+skeleton,68,Thoracic cage,Left rib 7,The last true pair has its own cartilage connection to the sternum.,1195,True,951,True,
+skeleton,69,Thoracic cage,Right rib 8,This is the first false pair. Its cartilage usually connects indirectly through the cartilage above.,1010,True,802,True,
+skeleton,70,Thoracic cage,Left rib 8,This is the first false pair. Its cartilage usually connects indirectly through the cartilage above.,1002,True,789,True,
+skeleton,71,Thoracic cage,Right rib 9,This pair sits between the eighth and tenth. Its cartilage usually connects indirectly through the cartilage above.,1071,True,841,True,
+skeleton,72,Thoracic cage,Left rib 9,This pair sits between the eighth and tenth. Its cartilage usually connects indirectly through the cartilage above.,1067,True,839,True,
+skeleton,73,Thoracic cage,Right rib 10,This is the last pair before the floating ribs. Its cartilage usually connects indirectly through the cartilage above.,1206,True,951,True,
+skeleton,74,Thoracic cage,Left rib 10,This is the last pair before the floating ribs. Its cartilage usually connects indirectly through the cartilage above.,1215,True,951,True,
+skeleton,75,Thoracic cage,Right rib 11,This is the upper floating pair. Its front end has no sternal attachment.,995,True,788,True,
+skeleton,76,Thoracic cage,Left rib 11,This is the upper floating pair. Its front end has no sternal attachment.,991,True,787,True,
+skeleton,77,Thoracic cage,Right rib 12,This is the lowest floating pair. Its front end has no sternal attachment.,632,True,496,True,
+skeleton,78,Thoracic cage,Left rib 12,This is the lowest floating pair. Its front end has no sternal attachment.,634,True,504,True,
+skeleton,79,Thoracic cage,Sternum,This midline bone joins the clavicles and receives costal cartilages.,3803,True,3014,True,
+skeleton,80,Shoulders and arms,Right clavicle,This strut connects the sternum with the shoulder blade.,525,True,413,True,
+skeleton,81,Shoulders and arms,Right scapula,The shoulder blade bears the socket for the upper arm.,2473,True,1955,True,
+skeleton,82,Shoulders and arms,Right humerus,The long bone of the upper arm meets both forearm bones.,2424,True,1926,True,
+skeleton,83,Shoulders and arms,Right radius,The thumb-side forearm bone is broader at the wrist.,1069,True,853,True,
+skeleton,84,Shoulders and arms,Right ulna,This forearm bone forms the point of the elbow.,828,True,653,True,
+skeleton,85,Shoulders and arms,Left clavicle,This strut connects the sternum with the shoulder blade.,523,True,413,True,
+skeleton,86,Shoulders and arms,Left scapula,The shoulder blade bears the socket for the upper arm.,2473,True,1949,True,
+skeleton,87,Shoulders and arms,Left humerus,The long bone of the upper arm meets both forearm bones.,2428,True,1930,True,
+skeleton,88,Shoulders and arms,Left radius,The thumb-side forearm bone is broader at the wrist.,1068,True,843,True,
+skeleton,89,Shoulders and arms,Left ulna,This forearm bone forms the point of the elbow.,830,True,654,True,
+skeleton,90,Right hand,Right scaphoid,"Proximal row, thumb side. This boat-shaped bone meets the radius and links the two carpal rows.",489,True,389,True,
+skeleton,91,Right hand,Right lunate,"Proximal row, between the scaphoid and triquetrum. Its crescent-shaped surface cradles the head of the capitate.",441,True,350,True,
+skeleton,92,Right hand,Right triquetrum,"Proximal row, little-finger side. Look behind the pisiform in the dorsal view to see this three-sided bone.",129,True,99,True,
+skeleton,93,Right hand,Right pisiform,This pea-shaped bone sits in the flexor carpi ulnaris tendon on the palm side of the triquetrum.,268,True,217,True,
+skeleton,94,Right hand,Right trapezium,"Distal row, thumb side. Its saddle joint with the first metacarpal helps the thumb move across the palm.",559,True,440,True,
+skeleton,95,Right hand,Right trapezoid,"Distal row, between the trapezium and capitate. This small wedge supports the index metacarpal.",221,True,172,True,
+skeleton,96,Right hand,Right capitate,The largest carpal sits in the distal row in line with the middle finger. Its rounded head fits into the lunate.,733,True,574,True,
+skeleton,97,Right hand,Right hamate,"Distal row, little-finger side. Its hook projects toward the palm, and its distal surface meets the ring and little finger metacarpals.",459,True,363,True,
+skeleton,98,Right hand,Right metacarpal I,The thumb metacarpal meets the trapezium at a saddle joint that allows opposition.,1514,True,1194,True,
+skeleton,99,Right hand,Right metacarpal II,The index metacarpal meets the trapezoid at its base. Its head forms the index knuckle.,2271,True,1799,True,
+skeleton,100,Right hand,Right metacarpal III,The middle finger’s metacarpal aligns with the capitate and forms a stable central support.,2021,True,1594,True,
+skeleton,101,Right hand,Right metacarpal IV,The ring finger’s metacarpal moves slightly at its base to help cup the palm.,1483,True,1171,True,
+skeleton,102,Right hand,Right metacarpal V,The little finger’s metacarpal meets the hamate. Its mobility helps the palm wrap around objects.,1672,True,1319,True,
+skeleton,103,Right hand,Right thumb proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the thumb IP joint.,895,True,713,True,
+skeleton,104,Right hand,Right index finger proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,1287,True,1016,True,
+skeleton,105,Right hand,Right middle finger proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,1421,True,1134,True,
+skeleton,106,Right hand,Right ring finger proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,1201,True,954,True,
+skeleton,107,Right hand,Right little finger proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,934,True,740,True,
+skeleton,108,Right hand,Right index finger middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,487,True,382,True,
+skeleton,109,Right hand,Right middle finger middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,698,True,552,True,
+skeleton,110,Right hand,Right ring finger middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,610,True,476,True,
+skeleton,111,Right hand,Right little finger middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,460,True,365,True,
+skeleton,112,Right hand,Right thumb distal phalanx,The tip bone supports the nail bed and extends from the thumb IP joint.,502,True,394,True,
+skeleton,113,Right hand,Right index finger distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,276,True,217,True,
+skeleton,114,Right hand,Right middle finger distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,276,True,216,True,
+skeleton,115,Right hand,Right ring finger distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,169,True,134,True,
+skeleton,116,Right hand,Right little finger distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,216,True,166,True,
+skeleton,117,Left hand,Left scaphoid,"Proximal row, thumb side. This boat-shaped bone meets the radius and links the two carpal rows.",488,True,391,True,
+skeleton,118,Left hand,Left lunate,"Proximal row, between the scaphoid and triquetrum. Its crescent-shaped surface cradles the head of the capitate.",445,True,351,True,
+skeleton,119,Left hand,Left triquetrum,"Proximal row, little-finger side. Look behind the pisiform in the dorsal view to see this three-sided bone.",124,True,98,True,
+skeleton,120,Left hand,Left pisiform,This pea-shaped bone sits in the flexor carpi ulnaris tendon on the palm side of the triquetrum.,265,True,217,True,
+skeleton,121,Left hand,Left trapezium,"Distal row, thumb side. Its saddle joint with the first metacarpal helps the thumb move across the palm.",559,True,442,True,
+skeleton,122,Left hand,Left trapezoid,"Distal row, between the trapezium and capitate. This small wedge supports the index metacarpal.",220,True,172,True,
+skeleton,123,Left hand,Left capitate,The largest carpal sits in the distal row in line with the middle finger. Its rounded head fits into the lunate.,730,True,576,True,
+skeleton,124,Left hand,Left hamate,"Distal row, little-finger side. Its hook projects toward the palm, and its distal surface meets the ring and little finger metacarpals.",461,True,366,True,
+skeleton,125,Left hand,Left metacarpal I,The thumb metacarpal meets the trapezium at a saddle joint that allows opposition.,1513,True,1196,True,
+skeleton,126,Left hand,Left metacarpal II,The index metacarpal meets the trapezoid at its base. Its head forms the index knuckle.,2281,True,1810,True,
+skeleton,127,Left hand,Left metacarpal III,The middle finger’s metacarpal aligns with the capitate and forms a stable central support.,2018,True,1588,True,
+skeleton,128,Left hand,Left metacarpal IV,The ring finger’s metacarpal moves slightly at its base to help cup the palm.,1492,True,1176,True,
+skeleton,129,Left hand,Left metacarpal V,The little finger’s metacarpal meets the hamate. Its mobility helps the palm wrap around objects.,1670,True,1320,True,
+skeleton,130,Left hand,Left thumb proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the thumb IP joint.,896,True,711,True,
+skeleton,131,Left hand,Left index finger proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,1284,True,1016,True,
+skeleton,132,Left hand,Left middle finger proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,1423,True,1132,True,
+skeleton,133,Left hand,Left ring finger proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,1198,True,957,True,
+skeleton,134,Left hand,Left little finger proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,931,True,737,True,
+skeleton,135,Left hand,Left index finger middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,485,True,384,True,
+skeleton,136,Left hand,Left middle finger middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,696,True,552,True,
+skeleton,137,Left hand,Left ring finger middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,609,True,472,True,
+skeleton,138,Left hand,Left little finger middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,460,True,369,True,
+skeleton,139,Left hand,Left thumb distal phalanx,The tip bone supports the nail bed and extends from the thumb IP joint.,498,True,394,True,
+skeleton,140,Left hand,Left index finger distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,277,True,217,True,
+skeleton,141,Left hand,Left middle finger distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,274,True,215,True,
+skeleton,142,Left hand,Left ring finger distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,168,True,131,True,
+skeleton,143,Left hand,Left little finger distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,215,True,164,True,
+skeleton,144,Pelvis and legs,Right hip bone,"The ilium, ischium and pubis fuse to form this half of the pelvis.",1141,True,905,True,
+skeleton,145,Pelvis and legs,Right femur,The long bone of the thigh connects the hip and knee.,1581,True,1252,True,
+skeleton,146,Pelvis and legs,Right patella,This small bone sits in the quadriceps tendon in front of the knee.,116,True,93,True,
+skeleton,147,Pelvis and legs,Right tibia,This broad shin bone carries most of the load through the lower leg.,1038,True,809,True,
+skeleton,148,Pelvis and legs,Right fibula,This slender lateral bone forms the outside ankle prominence.,402,True,322,True,
+skeleton,149,Pelvis and legs,Left hip bone,"The ilium, ischium and pubis fuse to form this half of the pelvis.",1137,True,904,True,
+skeleton,150,Pelvis and legs,Left femur,The long bone of the thigh connects the hip and knee.,1578,True,1248,True,
+skeleton,151,Pelvis and legs,Left patella,This small bone sits in the quadriceps tendon in front of the knee.,116,True,93,True,
+skeleton,152,Pelvis and legs,Left tibia,This broad shin bone carries most of the load through the lower leg.,1037,True,807,True,
+skeleton,153,Pelvis and legs,Left fibula,This slender lateral bone forms the outside ankle prominence.,399,True,323,True,
+skeleton,154,Right foot,Right talus,This bone sits between the ankle mortise and the heel. Its dome transfers load from the tibia.,2783,True,2199,True,
+skeleton,155,Right foot,Right calcaneus,The heel bone anchors the Achilles tendon. It meets the talus above and the cuboid in front.,1861,True,1477,True,
+skeleton,156,Right foot,Right navicular,This boat-shaped bone lies between the talar head and three wedges. Its tuberosity receives the tibialis posterior tendon.,928,True,734,True,
+skeleton,157,Right foot,Right cuboid,This outer midfoot bone meets the fourth and fifth metatarsals. The fibularis longus tendon runs under it.,657,True,522,True,
+skeleton,158,Right foot,Right medial cuneiform,The largest of three wedges supports the first ray. Tibialis anterior inserts here and at the base of the first metatarsal.,685,True,544,True,
+skeleton,159,Right foot,Right intermediate cuneiform,The smallest wedge sits behind the second metatarsal. Its recessed position helps stabilize the midfoot.,369,True,289,True,
+skeleton,160,Right foot,Right lateral cuneiform,The third wedge aligns with the third metatarsal. It sits next to the cuboid.,447,True,356,True,
+skeleton,161,Right foot,Right metatarsal I,The stout bone behind the hallux carries load during push-off. Two sesamoids normally lie under its head.,1494,True,1167,True,
+skeleton,162,Right foot,Right metatarsal II,The base sits in a recess between the cuneiforms. It helps stabilize the Lisfranc joint complex.,931,True,740,True,
+skeleton,163,Right foot,Right metatarsal III,The central ray meets the lateral cuneiform at its base. Its head supports the ball of the foot.,884,True,694,True,
+skeleton,164,Right foot,Right metatarsal IV,This ray lies between the central and outer rays. Its base meets the cuboid.,818,True,643,True,
+skeleton,165,Right foot,Right metatarsal V,The outermost ray has a prominent tuberosity at its base. Fibularis brevis attaches there.,1164,True,917,True,
+skeleton,166,Right foot,Right great toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the innermost ray.,775,True,613,True,
+skeleton,167,Right foot,Right second toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray next to the hallux.,390,True,306,True,
+skeleton,168,Right foot,Right third toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the central ray.,307,True,239,True,
+skeleton,169,Right foot,Right fourth toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray beside the smallest digit.,307,True,242,True,
+skeleton,170,Right foot,Right little toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the outermost ray.,317,True,252,True,
+skeleton,171,Right foot,Right second toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the ray next to the hallux.,173,True,140,True,
+skeleton,172,Right foot,Right third toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the central ray.,168,True,133,True,
+skeleton,173,Right foot,Right fourth toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the ray beside the smallest digit.,138,True,109,True,
+skeleton,174,Right foot,Right little toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the outermost ray.,67,True,54,True,
+skeleton,175,Right foot,Right great toe distal phalanx,This terminal segment supports the nail and tip. Follow the innermost ray.,467,True,373,True,
+skeleton,176,Right foot,Right second toe distal phalanx,This terminal segment supports the nail and tip. Follow the ray next to the hallux.,127,True,102,True,
+skeleton,177,Right foot,Right third toe distal phalanx,This terminal segment supports the nail and tip. Follow the central ray.,97,True,78,True,
+skeleton,178,Right foot,Right fourth toe distal phalanx,This terminal segment supports the nail and tip. Follow the ray beside the smallest digit.,99,True,78,True,
+skeleton,179,Right foot,Right little toe distal phalanx,This terminal segment supports the nail and tip. Follow the outermost ray.,78,True,60,True,
+skeleton,180,Left foot,Left talus,This bone sits between the ankle mortise and the heel. Its dome transfers load from the tibia.,2778,True,2196,True,
+skeleton,181,Left foot,Left calcaneus,The heel bone anchors the Achilles tendon. It meets the talus above and the cuboid in front.,1863,True,1472,True,
+skeleton,182,Left foot,Left navicular,This boat-shaped bone lies between the talar head and three wedges. Its tuberosity receives the tibialis posterior tendon.,929,True,732,True,
+skeleton,183,Left foot,Left cuboid,This outer midfoot bone meets the fourth and fifth metatarsals. The fibularis longus tendon runs under it.,661,True,521,True,
+skeleton,184,Left foot,Left medial cuneiform,The largest of three wedges supports the first ray. Tibialis anterior inserts here and at the base of the first metatarsal.,684,True,542,True,
+skeleton,185,Left foot,Left intermediate cuneiform,The smallest wedge sits behind the second metatarsal. Its recessed position helps stabilize the midfoot.,367,True,290,True,
+skeleton,186,Left foot,Left lateral cuneiform,The third wedge aligns with the third metatarsal. It sits next to the cuboid.,446,True,358,True,
+skeleton,187,Left foot,Left metatarsal I,The stout bone behind the hallux carries load during push-off. Two sesamoids normally lie under its head.,1492,True,1166,True,
+skeleton,188,Left foot,Left metatarsal II,The base sits in a recess between the cuneiforms. It helps stabilize the Lisfranc joint complex.,928,True,738,True,
+skeleton,189,Left foot,Left metatarsal III,The central ray meets the lateral cuneiform at its base. Its head supports the ball of the foot.,892,True,695,True,
+skeleton,190,Left foot,Left metatarsal IV,This ray lies between the central and outer rays. Its base meets the cuboid.,819,True,648,True,
+skeleton,191,Left foot,Left metatarsal V,The outermost ray has a prominent tuberosity at its base. Fibularis brevis attaches there.,1161,True,921,True,
+skeleton,192,Left foot,Left great toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the innermost ray.,771,True,612,True,
+skeleton,193,Left foot,Left second toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray next to the hallux.,388,True,306,True,
+skeleton,194,Left foot,Left third toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the central ray.,304,True,238,True,
+skeleton,195,Left foot,Left fourth toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray beside the smallest digit.,302,True,240,True,
+skeleton,196,Left foot,Left little toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the outermost ray.,315,True,250,True,
+skeleton,197,Left foot,Left second toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the ray next to the hallux.,174,True,140,True,
+skeleton,198,Left foot,Left third toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the central ray.,168,True,133,True,
+skeleton,199,Left foot,Left fourth toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the ray beside the smallest digit.,139,True,108,True,
+skeleton,200,Left foot,Left little toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the outermost ray.,69,True,54,True,
+skeleton,201,Left foot,Left great toe distal phalanx,This terminal segment supports the nail and tip. Follow the innermost ray.,465,True,369,True,
+skeleton,202,Left foot,Left second toe distal phalanx,This terminal segment supports the nail and tip. Follow the ray next to the hallux.,127,True,104,True,
+skeleton,203,Left foot,Left third toe distal phalanx,This terminal segment supports the nail and tip. Follow the central ray.,97,True,78,True,
+skeleton,204,Left foot,Left fourth toe distal phalanx,This terminal segment supports the nail and tip. Follow the ray beside the smallest digit.,99,True,78,True,
+skeleton,205,Left foot,Left little toe distal phalanx,This terminal segment supports the nail and tip. Follow the outermost ray.,75,True,59,True,
+shoulderbones,0,,Clavicle,This curved strut connects the sternum to the acromion. It holds the shoulder away from the thorax.,799,True,628,True,
+shoulderbones,1,,Scapula,This flat triangular bone glides over the rib cage. Its socket receives the humeral head.,3756,True,2964,True,
+shoulderbones,2,,Humerus,This long bone connects shoulder and elbow. The rounded proximal end meets the scapula.,3680,True,2913,True,
+shoulderbones,3,,Sternal end of clavicle,The thicker medial end meets the manubrium at the sternoclavicular joint.,67,True,52,True,Local patch on parent bone
+shoulderbones,4,,Acromial end of clavicle,The flattened lateral end meets the scapula at the AC joint.,135,True,110,True,Local patch on parent bone
+shoulderbones,5,,Acromion,This roof over the humeral head continues from the scapular spine. It meets the clavicle.,106,True,78,True,Local patch on parent bone
+shoulderbones,6,,Coracoid process,This hook projects forward from the scapula. It anchors pectoralis minor and the short head of biceps.,62,True,49,True,Local patch on parent bone
+shoulderbones,7,,Spine of scapula,This posterior ridge separates the supraspinous and infraspinous fossae. The middle portion is marked.,393,True,314,True,Local patch on parent bone
+shoulderbones,8,,Inferior angle of scapula,The medial and lateral borders meet at this lower tip. It moves laterally with upward rotation.,179,True,139,True,Local patch on parent bone
+shoulderbones,9,,Head of humerus,The rounded proximal articular surface fits into the glenoid cavity.,68,True,58,True,Local patch on parent bone
+shoulderbones,10,,Greater tubercle,This lateral projection receives three rotator cuff tendons.,204,True,159,True,Local patch on parent bone
+shoulderbones,11,,Medial epicondyle,This inner elbow prominence anchors the common flexor tendon. The ulnar nerve passes behind it.,171,True,136,True,Local patch on parent bone
+shoulderbones,12,,Lateral epicondyle,This outer elbow prominence anchors the common extensor tendon.,103,True,84,True,Local patch on parent bone
+scapula,0,,Acromion,The acromion is the broad end of the scapular spine. It forms the bony roof over the shoulder joint.,6597,True,5221,True,
+scapula,1,,Articular facet for clavicle,A facet is a small joint surface. The outer end of the clavicle meets this facet to form the acromioclavicular (AC) joint.,3081,True,2437,True,
+scapula,2,,Coracoid process,"Coracoid means beak-shaped. The short head of biceps and coracobrachialis start here, and pectoralis minor attaches here.",8108,True,6425,True,
+scapula,3,,Glenoid cavity,This shallow socket meets the head of the humerus at the shoulder joint. The lateral view shows the full articular surface.,14528,True,11475,True,
+scapula,4,,Infraglenoid tubercle,"Infra means below, and a tubercle is a small bump. The long head of triceps begins here.",1633,True,1288,True,
+scapula,5,,Scapular notch,"Also called the suprascapular notch, this opening carries the suprascapular nerve beneath the superior transverse scapular ligament.",1639,True,1290,True,
+scapula,6,,Lateral margin,The lateral or axillary border runs from below the socket toward the inferior angle. The teres muscles attach along this side.,3605,True,2839,True,
+scapula,7,,Superior margin,Superior means toward the top. This short border runs from the superior angle toward the base of the coracoid process.,2710,True,2146,True,
+scapula,8,,Superior angle,An angle is where two borders meet. The superior and medial borders meet here near the attachment of levator scapulae.,3445,True,2724,True,
+scapula,9,,Subscapular fossa,A fossa is a hollow in a bone. Subscapularis begins in this one and helps rotate the upper arm inward.,38853,True,30761,True,
+scapula,10,,Oblique ridge,Oblique means slanting. Ridges on the front of the blade give attachment to tendinous fibers of subscapularis.,3434,True,2714,True,One representative band
+scapula,11,,Medial margin,The medial or vertebral border is the edge nearest the spine. Serratus anterior attaches along its rib-facing side and holds the scapula against the chest wall.,4041,True,3118,True,
+scapula,12,,Inferior angle,The medial and lateral borders converge here. This tip swings outward as the scapula rotates upward during an overhead reach.,5758,True,4548,True,
+scapula,13,,Supraspinous fossa,"Supra means above. This hollow above the scapular spine is where supraspinatus begins, helping lift the arm out to the side.",6184,True,4888,True,
+scapula,14,,Spine of scapula,This raised ridge divides the posterior surface into two fossae. It anchors parts of the trapezius and deltoid muscles.,11808,True,9318,True,
+scapula,15,,Infraspinous fossa,Infra means below. Infraspinatus originates in this fossa below the scapular spine and rotates the upper arm outward.,36080,True,28528,True,
+scapula,16,,Lateral angle,The lateral angle is the thickened outer corner of the scapula. It supports the glenoid cavity and transfers force from the upper arm to the blade.,16351,True,12909,True,
+scapula,17,,Spinoglenoid notch,This notch lies between the scapular spine and the glenoid. The suprascapular nerve passes through it on its way to infraspinatus.,2737,True,2164,True,
+scapula,18,,Supraglenoid tubercle,This small prominence above the socket anchors the long head of biceps brachii.,1804,True,1436,True,
+scapula,19,,Neck of scapula,This narrowed region connects the glenoid to the blade. Look immediately around the socket.,4714,True,3731,True,
+clavicle,0,,Acromial facet,A facet is a joint surface. This one meets the acromion of the scapula to form the acromioclavicular joint.,4126,True,3720,True,
+clavicle,1,,Body of clavicle,"The body, or shaft, acts as a strut between the sternum and shoulder blade. Its S-shaped curve helps hold the shoulder out from the chest.",7914,True,7129,True,
+clavicle,2,,Sternal articular surface,"Sternal means toward the breastbone. This surface meets the manubrium at the sternoclavicular joint, the upper limb’s bony connection to the trunk.",17651,True,15874,True,
+clavicle,3,,Posterior margin,A margin is a border. The trapezius attaches to the posterior margin of the outer third of the clavicle.,4851,True,4376,True,
+clavicle,4,,Anterior margin,The deltoid attaches along the front of the outer third. Pectoralis major attaches farther toward the sternum.,4205,True,3790,True,
+clavicle,5,,Trapezoid line,The trapezoid part of the coracoclavicular ligament attaches along this line. It extends forward and outward from the conoid tubercle.,3739,True,3363,True,Approximate line or groove
+clavicle,6,,Conoid tubercle,"A tubercle is a small bony prominence. The conoid part of the coracoclavicular ligament attaches here, just behind and medial to the trapezoid line.",2901,True,2617,True,
+clavicle,7,,Groove for subclavius muscle,The subclavian groove is a shallow channel where subclavius inserts. This muscle helps steady the clavicle against the pull of the upper limb.,9969,True,8971,True,Approximate line or groove
+clavicle,8,,Impression for costoclavicular ligament,"An impression is a marked area on the bone. The costoclavicular ligament connects this area to the first rib and its cartilage, limiting upward movement of the clavicle.",8509,True,7667,True,
+humerus,0,,Head,The head forms the ball of the shoulder joint. It fits into the glenoid cavity you studied on the scapula.,11446,True,9041,True,
+humerus,1,,Anatomical neck,The anatomical neck borders the articular surface of the head. Much of the shoulder joint capsule attaches along this margin.,1766,True,1405,True,
+humerus,2,,Surgical neck,The surgical neck is where the upper end narrows into the shaft. The axillary nerve passes close behind it.,3393,True,2667,True,Geometric boundary
+humerus,3,,Greater tubercle,"A tubercle is a raised bump. Supraspinatus, infraspinatus and teres minor insert on this one.",10544,True,8359,True,
+humerus,4,,Lesser tubercle,The subscapularis tendon attaches here. That rotator cuff muscle turns the upper arm inward.,2053,True,1634,True,
+humerus,5,,Intertubercular sulcus,"A sulcus is a groove. The tendon of the long head of biceps runs through this channel, also called the bicipital groove.",1517,True,1196,True,
+humerus,6,,Anteromedial surface,"Anteromedial means toward the front and midline. Coracobrachialis attaches near the middle of the inner shaft, and brachialis arises farther down.",3892,True,3057,True,
+humerus,7,,Anterolateral surface,"Anterolateral means toward the front and outside. The lower part of this surface gives origin to brachialis, an elbow flexor.",7005,True,5559,True,
+humerus,8,,Medial border,The medial border separates the anteromedial and posterior surfaces. It gives attachment to the medial intermuscular septum.,3357,True,2662,True,
+humerus,9,,Anterior border,The anterior border separates the two forward-facing surfaces of the shaft. Its upper part continues from the lateral lip of the bicipital groove.,2907,True,2304,True,
+humerus,10,,Deltoid tuberosity,A tuberosity is a roughened prominence. The deltoid inserts here and pulls on the humerus to help lift the arm.,2652,True,2096,True,
+humerus,11,,Nutrient foramen,"A small opening lets a blood vessel enter the shaft. This marker shows a typical location on the anteromedial surface, since the exact opening varies and is difficult to see on this scan.",202,True,162,True,Typical site only
+humerus,12,,Medial supracondylar ridge,Supracondylar means above a condyle. This ridge continues down from the medial border toward the medial epicondyle.,2650,True,2076,True,
+humerus,13,,Lateral supracondylar ridge,This ridge runs toward the lateral epicondyle. Brachioradialis and extensor carpi radialis longus originate along it.,3219,True,2564,True,
+humerus,14,,Coronoid fossa,A fossa is a hollow. The coronoid process of the ulna moves into this space as the elbow bends.,2152,True,1698,True,
+humerus,15,,Radial fossa,The front edge of the head of the radius enters this hollow when you bend your elbow.,1368,True,1076,True,
+humerus,16,,Medial epicondyle,An epicondyle is a projection above a condyle. Many wrist and finger flexors share a tendon that originates here.,2669,True,2110,True,
+humerus,17,,Lateral epicondyle,Several forearm extensor muscles share a common tendon that attaches to this outer prominence.,1053,True,834,True,
+humerus,18,,Trochlea,Trochlea means pulley. It fits into the trochlear notch of the ulna to form the hinge of the elbow.,5724,True,4503,True,Geometric boundary
+humerus,19,,Capitulum,"Capitulum means little head. It meets the head of the radius, which turns during forearm rotation.",4861,True,3882,True,Geometric boundary
+humerus,20,,Posterior surface,"The lateral and medial heads of triceps originate on the back of the humerus, above and below the radial groove respectively.",19683,True,15595,True,
+humerus,21,,Radial groove,The radial nerve travels with the deep artery of the arm in this groove. Its course is marked approximately because the groove is subtle in this photograph.,3580,True,2825,True,Approximate groove. Replace photograph wording.
+humerus,22,,Olecranon fossa,"This deep hollow receives the olecranon when you straighten your elbow. The small opening here resembles an olecranon aperture, a variation that can connect this fossa to the coronoid fossa.",4250,True,3359,True,Do not infer an anatomical variant from mesh alone.
+humerus,23,,Ulnar nerve groove,The nerve passes behind the medial epicondyle here on its way to the forearm.,1516,True,1203,True,
+humerus,24,,Crest of greater tubercle,The lateral lip of the bicipital groove provides insertion for pectoralis major.,2681,True,2114,True,Geometric boundary
+humerus,25,,Crest of lesser tubercle,The medial lip of the bicipital groove provides insertion for teres major.,1779,True,1400,True,Geometric boundary
+radius,0,,Head of radius,"The disc-shaped head meets the capitulum of the humerus. Its rim, the articular circumference, turns against the radial notch of the ulna inside the annular ligament.",2981,True,2355,True,
+radius,1,,Neck of radius,The neck is the narrow segment between the head and radial tuberosity. The supinator wraps around the proximal radius just below the head.,2872,True,2242,True,
+radius,2,,Radial tuberosity,"A tuberosity is a roughened attachment area. The biceps brachii tendon inserts here, helping bend the elbow and turn the palm upward.",3676,True,2896,True,
+radius,3,,Shaft of radius,"The shaft, or diaphysis, bows away from the ulna. This curve leaves room for the radius to cross over the ulna during pronation.",9901,True,7830,True,
+radius,4,,Interosseous border of radius,This medial edge faces the ulna. The interosseous membrane attaches along it and helps transfer load between the bones.,3547,True,2809,True,
+radius,5,,Ulnar notch of radius,This shallow depression on the medial side of the distal radius meets the ulnar head.,1551,True,1221,True,
+radius,6,,Radial styloid process,"Styloid means pointed. Feel this projection on the thumb side of the wrist, just distal to the brachioradialis insertion.",1185,True,929,True,
+radius,7,,Dorsal tubercle of radius (Lister’s),This bump on the back of the wrist redirects the extensor pollicis longus tendon as it travels toward the thumb.,1827,True,1443,True,
+radius,8,,Posterior border of radius,This ridge separates the lateral and posterior surfaces of the shaft. The interosseous border lies farther toward the ulna.,3638,True,2870,True,
+radius,9,,Articular circumference of radial head,The smooth rim turns against the radial notch and annular ligament during forearm rotation.,2751,True,2136,True,
+radius,10,,Fovea of radial head,The shallow cup on top receives the capitulum of the humerus.,3123,True,2463,True,
+radius,11,,Carpal articular surface,The distal joint surface meets the scaphoid and lunate at the wrist.,5518,True,4364,True,
+ulna,0,,Olecranon,This projection forms the point of your elbow. Triceps brachii pulls here to straighten the elbow.,10909,True,8642,True,
+ulna,1,,Trochlear notch,This deep C-shaped surface fits around the trochlea of the humerus. Its central ridge guides elbow flexion and extension.,6652,True,5303,True,
+ulna,2,,Coronoid process,This forward projection forms the lower lip of the trochlear notch. It helps resist backward displacement of the ulna at the elbow.,4062,True,3173,True,
+ulna,3,,Radial notch of ulna,This small lateral hollow receives the rim of the radial head. The annular ligament attaches to its edges and holds the head as it rotates.,3260,True,2572,True,
+ulna,4,,Ulnar tuberosity,This rough area lies just below the coronoid process. Brachialis inserts here and on the coronoid process to flex the elbow.,3570,True,2774,True,
+ulna,5,,Shaft of ulna,"The shaft, or diaphysis, narrows toward the wrist. The radius moves around the relatively stable ulna during forearm rotation.",12198,True,9645,True,
+ulna,6,,Interosseous border of ulna,This lateral edge faces the radius and anchors the interosseous membrane. The membrane joins the shafts while allowing forearm rotation.,8549,True,6749,True,
+ulna,7,,Head of ulna,The ulnar head is at the wrist. Its rounded articular circumference meets the ulnar notch of the radius at the distal radioulnar joint.,4790,True,3778,True,
+ulna,8,,Ulnar styloid process,This pointed projection sits beside the ulnar head on the little-finger side. Ligaments of the triangular fibrocartilage complex attach near its base and help stabilize the joint.,2074,True,1683,True,
+ulna,9,,Posterior border of ulna,You can trace this ridge under the skin from the olecranon toward the wrist. It separates the medial and posterior surfaces.,4425,True,3502,True,
+ulna,10,,Supinator crest of ulna,This ridge descends from the back edge of the radial notch. Part of the supinator muscle originates here and helps rotate the palm upward.,2654,True,2097,True,
+ulna,11,,Supinator fossa,This depression below the radial notch lies beside the crest where the supinator attaches.,1958,True,1552,True,
+ulna,12,,Articular circumference of ulnar head,The smooth rim of the distal head meets the ulnar notch of the radius.,3201,True,2528,True,
+both,0,,Head of radius,"The disc-shaped head meets the capitulum of the humerus. Its rim, the articular circumference, turns against the radial notch of the ulna inside the annular ligament.",2981,True,2355,True,
+both,1,,Neck of radius,The neck is the narrow segment between the head and radial tuberosity. The supinator wraps around the proximal radius just below the head.,2872,True,2242,True,
+both,2,,Radial tuberosity,"A tuberosity is a roughened attachment area. The biceps brachii tendon inserts here, helping bend the elbow and turn the palm upward.",3676,True,2896,True,
+both,3,,Shaft of radius,"The shaft, or diaphysis, bows away from the ulna. This curve leaves room for the radius to cross over the ulna during pronation.",9901,True,7830,True,
+both,4,,Interosseous border of radius,This medial edge faces the ulna. The interosseous membrane attaches along it and helps transfer load between the bones.,3547,True,2809,True,
+both,5,,Ulnar notch of radius,This shallow depression on the medial side of the distal radius meets the ulnar head.,1551,True,1221,True,
+both,6,,Radial styloid process,"Styloid means pointed. Feel this projection on the thumb side of the wrist, just distal to the brachioradialis insertion.",1185,True,929,True,
+both,7,,Dorsal tubercle of radius (Lister’s),This bump on the back of the wrist redirects the extensor pollicis longus tendon as it travels toward the thumb.,1827,True,1443,True,
+both,8,,Posterior border of radius,This ridge separates the lateral and posterior surfaces of the shaft. The interosseous border lies farther toward the ulna.,3638,True,2870,True,
+both,9,,Articular circumference of radial head,The smooth rim turns against the radial notch and annular ligament during forearm rotation.,2751,True,2136,True,
+both,10,,Fovea of radial head,The shallow cup on top receives the capitulum of the humerus.,3123,True,2463,True,
+both,11,,Carpal articular surface,The distal joint surface meets the scaphoid and lunate at the wrist.,5518,True,4364,True,
+both,12,,Olecranon,This projection forms the point of your elbow. Triceps brachii pulls here to straighten the elbow.,10909,True,8642,True,
+both,13,,Trochlear notch,This deep C-shaped surface fits around the trochlea of the humerus. Its central ridge guides elbow flexion and extension.,6652,True,5303,True,
+both,14,,Coronoid process,This forward projection forms the lower lip of the trochlear notch. It helps resist backward displacement of the ulna at the elbow.,4062,True,3173,True,
+both,15,,Radial notch of ulna,This small lateral hollow receives the rim of the radial head. The annular ligament attaches to its edges and holds the head as it rotates.,3260,True,2572,True,
+both,16,,Ulnar tuberosity,This rough area lies just below the coronoid process. Brachialis inserts here and on the coronoid process to flex the elbow.,3570,True,2774,True,
+both,17,,Shaft of ulna,"The shaft, or diaphysis, narrows toward the wrist. The radius moves around the relatively stable ulna during forearm rotation.",12198,True,9645,True,
+both,18,,Interosseous border of ulna,This lateral edge faces the radius and anchors the interosseous membrane. The membrane joins the shafts while allowing forearm rotation.,8549,True,6749,True,
+both,19,,Head of ulna,The ulnar head is at the wrist. Its rounded articular circumference meets the ulnar notch of the radius at the distal radioulnar joint.,4790,True,3778,True,
+both,20,,Ulnar styloid process,This pointed projection sits beside the ulnar head on the little-finger side. Ligaments of the triangular fibrocartilage complex attach near its base and help stabilize the joint.,2074,True,1683,True,
+both,21,,Posterior border of ulna,You can trace this ridge under the skin from the olecranon toward the wrist. It separates the medial and posterior surfaces.,4425,True,3502,True,
+both,22,,Supinator crest of ulna,This ridge descends from the back edge of the radial notch. Part of the supinator muscle originates here and helps rotate the palm upward.,2654,True,2097,True,
+both,23,,Supinator fossa,This depression below the radial notch lies beside the crest where the supinator attaches.,1958,True,1552,True,
+both,24,,Articular circumference of ulnar head,The smooth rim of the distal head meets the ulnar notch of the radius.,3201,True,2528,True,
+carpals,0,,Scaphoid,"Proximal row, thumb side. This boat-shaped bone meets the radius and links the two carpal rows.",495,True,393,True,
+carpals,1,,Lunate,"Proximal row, between the scaphoid and triquetrum. Its crescent-shaped surface cradles the head of the capitate.",403,True,326,True,
+carpals,2,,Triquetrum,"Proximal row, little-finger side. Look behind the pisiform in the dorsal view to see this three-sided bone.",314,True,248,True,
+carpals,3,,Pisiform,This pea-shaped bone sits in the flexor carpi ulnaris tendon on the palm side of the triquetrum.,236,True,183,True,
+carpals,4,,Trapezium,"Distal row, thumb side. Its saddle joint with the first metacarpal helps the thumb move across the palm.",438,True,348,True,
+carpals,5,,Trapezoid,"Distal row, between the trapezium and capitate. This small wedge supports the index metacarpal.",314,True,247,True,
+carpals,6,,Capitate,The largest carpal sits in the distal row in line with the middle finger. Its rounded head fits into the lunate.,665,True,524,True,
+carpals,7,,Hamate,"Distal row, little-finger side. Its hook projects toward the palm, and its distal surface meets the ring and little finger metacarpals.",388,True,303,True,
+carpals,8,,Scaphoid tubercle,This palmar projection near the thumb anchors part of the flexor retinaculum.,835,True,662,True,
+carpals,9,,Scaphoid waist,This narrowed middle portion connects the two poles and is a common fracture site.,1102,True,867,True,
+carpals,10,,Hook of hamate,This curved palmar projection borders the carpal tunnel on its ulnar side.,951,True,755,True,
+carpals,11,,Trapezium tubercle,This palmar prominence near the base of the thumb gives attachment to the flexor retinaculum.,860,True,685,True,
+hand,0,,Metacarpal I,The thumb metacarpal meets the trapezium at a saddle joint that allows opposition.,1283,True,1017,True,
+hand,1,,Metacarpal II,The index metacarpal meets the trapezoid at its base. Its head forms the index knuckle.,1941,True,1540,True,
+hand,2,,Metacarpal III,The middle finger’s metacarpal aligns with the capitate and forms a stable central support.,1698,True,1354,True,
+hand,3,,Metacarpal IV,The ring finger’s metacarpal moves slightly at its base to help cup the palm.,1266,True,1006,True,
+hand,4,,Metacarpal V,The little finger’s metacarpal meets the hamate. Its mobility helps the palm wrap around objects.,1406,True,1109,True,
+hand,5,,Thumb proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the thumb IP joint.,774,True,609,True,
+hand,6,,Index proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,1089,True,861,True,
+hand,7,,Middle proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,1209,True,948,True,
+hand,8,,Ring proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,1039,True,821,True,
+hand,9,,Little proximal phalanx,The first bone beyond the knuckle. It extends from the MCP joint to the PIP joint.,799,True,627,True,
+hand,10,,Index middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,423,True,332,True,
+hand,11,,Middle middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,595,True,473,True,
+hand,12,,Ring middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,512,True,410,True,
+hand,13,,Little middle phalanx,This bone sits between the PIP and DIP joints. The thumb has no middle phalanx.,400,True,319,True,
+hand,14,,Thumb distal phalanx,The tip bone supports the nail bed and extends from the thumb IP joint.,446,True,355,True,
+hand,15,,Index distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,245,True,198,True,
+hand,16,,Middle distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,249,True,191,True,
+hand,17,,Ring distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,150,True,120,True,
+hand,18,,Little distal phalanx,The tip bone supports the nail bed and extends from the DIP joint.,191,True,152,True,
+hand,19,,Thumb MCP joint,The metacarpophalangeal joint connects the metacarpal head to the base of the proximal phalanx. This is the knuckle.,401,True,322,True,Adjacent joint ends
+hand,20,,Index MCP joint,The metacarpophalangeal joint connects the metacarpal head to the base of the proximal phalanx. This is the knuckle.,601,True,472,True,Adjacent joint ends
+hand,21,,Middle MCP joint,The metacarpophalangeal joint connects the metacarpal head to the base of the proximal phalanx. This is the knuckle.,575,True,453,True,Adjacent joint ends
+hand,22,,Ring MCP joint,The metacarpophalangeal joint connects the metacarpal head to the base of the proximal phalanx. This is the knuckle.,459,True,369,True,Adjacent joint ends
+hand,23,,Little MCP joint,The metacarpophalangeal joint connects the metacarpal head to the base of the proximal phalanx. This is the knuckle.,395,True,309,True,Adjacent joint ends
+hand,24,,Thumb IP joint,"The thumb has one interphalangeal joint, between its proximal and distal phalanges.",146,True,117,True,Adjacent joint ends
+hand,25,,Index PIP joint,The proximal interphalangeal joint is the hinge between the proximal and middle phalanges.,168,True,136,True,Adjacent joint ends
+hand,26,,Middle PIP joint,The proximal interphalangeal joint is the hinge between the proximal and middle phalanges.,224,True,179,True,Adjacent joint ends
+hand,27,,Ring PIP joint,The proximal interphalangeal joint is the hinge between the proximal and middle phalanges.,201,True,161,True,Adjacent joint ends
+hand,28,,Little PIP joint,The proximal interphalangeal joint is the hinge between the proximal and middle phalanges.,135,True,108,True,Adjacent joint ends
+hand,29,,Index DIP joint,"The distal interphalangeal joint connects the middle and distal phalanges, closest to the nail.",55,True,43,True,Adjacent joint ends
+hand,30,,Middle DIP joint,"The distal interphalangeal joint connects the middle and distal phalanges, closest to the nail.",80,True,64,True,Adjacent joint ends
+hand,31,,Ring DIP joint,"The distal interphalangeal joint connects the middle and distal phalanges, closest to the nail.",47,True,36,True,Adjacent joint ends
+hand,32,,Little DIP joint,"The distal interphalangeal joint connects the middle and distal phalanges, closest to the nail.",76,True,63,True,Adjacent joint ends
+hand,33,,Metacarpal II · base,The proximal end meets the wrist at the trapezoid.,476,True,381,True,Representative second ray only
+hand,34,,Metacarpal II · shaft,The shaft is the elongated middle portion between the base and head.,989,True,782,True,Representative second ray only
+hand,35,,Metacarpal II · head,The distal end forms part of the index MCP joint.,476,True,377,True,Representative second ray only
+hand,36,,Index proximal phalanx · base,The proximal end meets the second metacarpal head at the MCP joint.,311,True,241,True,Representative second ray only
+hand,37,,Index proximal phalanx · shaft,The shaft is the elongated middle portion between the base and head.,624,True,498,True,Representative second ray only
+hand,38,,Index proximal phalanx · head,The distal end forms part of the index PIP joint.,154,True,122,True,Representative second ray only
+hip,0,,Iliac crest,The curved upper rim spans the front and back spines. It provides attachment for the abdominal wall.,3246,True,2562,True,
+hip,1,,Anterior superior iliac spine,This palpable front point anchors sartorius and the inguinal ligament.,775,True,614,True,
+hip,2,,Anterior inferior iliac spine,The straight head of rectus femoris originates just above the hip socket.,473,True,377,True,
+hip,3,,Posterior superior iliac spine,This rear projection lies deep to a common lower-back dimple.,444,True,355,True,
+hip,4,,Posterior inferior iliac spine,This smaller rear projection sits just above the greater sciatic notch.,209,True,161,True,
+hip,5,,Greater sciatic notch,The larger indentation above the ischial spine becomes a passage for the piriformis and sciatic nerve when bridged by ligaments.,592,True,467,True,
+hip,6,,Ischial spine,This sharp projection separates the two sciatic notches. The sacrospinous ligament attaches here.,136,True,108,True,
+hip,7,,Lesser sciatic notch,The smaller indentation below the spine guides the obturator internus tendon.,187,True,151,True,
+hip,8,,Ischial tuberosity,This rough sitting surface bears weight when seated and anchors most hamstrings.,2143,True,1688,True,
+hip,9,,Acetabulum,The cup on the outer surface receives the femoral head. All three parts of the hip bone contribute to it.,3864,True,3057,True,
+hip,10,,Iliac fossa,"This broad internal concavity gives origin to iliacus, a hip flexor.",10076,True,7976,True,
+hip,11,,Auricular surface,This ear-shaped area meets the sacrum at the sacroiliac joint.,2880,True,2278,True,
+hip,12,,Pubic symphyseal surface,This medial face meets the opposite pubis across a fibrocartilaginous disc.,704,True,557,True,
+hip,13,,Superior pubic ramus,The upper bar of the pubis links its body to the hip socket.,863,True,685,True,
+hip,14,,Inferior pubic ramus,The lower branch runs from the pubic body toward the ischium.,782,True,621,True,
+hip,15,,Obturator foramen,The highlighted rim outlines a large opening between the pubis and ischium. A membrane covers most of it.,1359,True,1062,True,Rim only
+hip,16,,Gluteal surface of ilium,The broad outer wing provides origins for the gluteal muscles.,10123,True,8004,True,
+femur,0,,Femoral head,"The head is the rounded ball of the hip joint. It fits into the acetabulum, the socket in the pelvis.",3913,True,3113,True,
+femur,1,,Femoral neck,The neck is the narrower bridge between the head and shaft. It transfers load from the hip joint to the shaft.,2327,True,1841,True,
+femur,2,,Greater trochanter,A trochanter is a large projection found on the femur. Gluteus medius and minimus attach here and help keep the pelvis level when you stand on one leg.,2780,True,2162,True,
+femur,3,,Lesser trochanter,This smaller trochanter is the attachment site for the iliopsoas tendon. The iliopsoas helps lift your thigh toward your trunk.,891,True,711,True,
+femur,4,,Intertrochanteric line,Intertrochanteric means “between the trochanters.” This ridge on the front of the femur anchors part of the hip joint capsule.,972,True,770,True,"Approximate ridge, groove or prominence"
+femur,5,,Intertrochanteric crest,"A crest is a prominent ridge. This one connects the two trochanters on the back of the femur, opposite the intertrochanteric line on the front.",1555,True,1236,True,"Approximate ridge, groove or prominence"
+femur,6,,Gluteal tuberosity,A tuberosity is a roughened prominence where tissue attaches. Part of the gluteus maximus inserts here and helps extend the hip.,1832,True,1440,True,
+femur,7,,Linea aspera,"Linea aspera means “rough line.” Several thigh muscles, including the adductors, attach along this ridge.",4336,True,3552,True,
+femur,8,,Popliteal surface,Popliteal refers to the back of the knee. This triangular surface between the two supracondylar lines forms part of the floor of the popliteal fossa.,3526,True,2807,True,
+femur,9,,Lateral epicondyle,An epicondyle is a projection above a condyle. The lateral collateral ligament (LCL) attaches here and helps stabilize the outer side of the knee.,587,True,467,True,
+femur,10,,Medial epicondyle,An epicondyle is a projection above a condyle. The medial collateral ligament (MCL) attaches near this prominence and helps stabilize the inner knee.,845,True,703,True,
+femur,11,,Patellar surface,"The patella, or kneecap, glides along this smooth groove as the knee bends and straightens.",2565,True,2013,True,
+femur,12,,Intercondylar fossa,"A fossa is a hollow, and intercondylar means “between the condyles.” The ACL and PCL attach to opposite walls of this deep notch.",1704,True,1343,True,
+femur,13,,Lateral condyle,A condyle is a rounded joint surface. This outer condyle meets the tibia as the knee bends and straightens.,2675,True,2127,True,
+femur,14,,Medial condyle,A condyle is a rounded joint surface. This inner condyle meets the tibia and transmits load across the knee.,2922,True,2318,True,
+femur,15,,Fovea capitis,"Fovea means a small pit, and capitis means “of the head.” The ligament of the femoral head attaches in this pit.",539,True,428,True,
+femur,16,,Trochanteric fossa,"A fossa is a depression or hollow in a bone. The obturator externus tendon attaches here, helping turn the thigh outward.",1591,True,1251,True,
+femur,17,,Obturator externus groove,A groove is a narrow channel. The obturator externus tendon follows this channel on its way to the trochanteric fossa.,1440,True,1143,True,"Approximate ridge, groove or prominence"
+femur,18,,Quadrate tubercle,A tubercle is a small raised bump. The quadratus femoris muscle attaches here and helps rotate the thigh outward.,881,True,702,True,"Approximate ridge, groove or prominence"
+femur,19,,Pectineal line,"This ridge below the lesser trochanter anchors the pectineus muscle, which helps flex the hip and draw the thigh inward.",2397,True,1903,True,"Approximate ridge, groove or prominence"
+femur,20,,Spiral line,This ridge curves around the upper shaft toward the linea aspera. Its winding course gives the spiral line its name.,3825,True,3027,True,"Approximate ridge, groove or prominence"
+femur,21,,Medial supracondylar line,Supracondylar means “above a condyle.” This inner branch of the linea aspera forms the medial edge of the popliteal surface.,4251,True,3357,True,"Approximate ridge, groove or prominence"
+femur,22,,Lateral supracondylar line,Supracondylar means “above a condyle.” This outer branch of the linea aspera forms the lateral edge of the popliteal surface.,4168,True,3294,True,"Approximate ridge, groove or prominence"
+patella,0,,Base of patella,The broad upper edge receives the quadriceps tendon.,5723,True,4541,True,
+patella,1,,Apex of patella,"The pointed lower pole anchors the patellar ligament, which continues to the tibial tuberosity.",3027,True,2393,True,
+patella,2,,Anterior surface,This rough convex face lies just beneath the skin and the prepatellar bursa.,33003,True,26075,True,
+patella,3,,Medial border,The inner edge receives fibers of vastus medialis and the medial retinaculum.,7417,True,5856,True,
+patella,4,,Lateral border,The outer edge receives fibers of vastus lateralis and the lateral retinaculum.,6400,True,5062,True,
+patella,5,,Medial articular facet,The smaller inner joint surface glides against the femoral trochlea.,10482,True,8307,True,Formula-based division
+patella,6,,Lateral articular facet,The larger outer joint surface contacts the lateral side of the femoral trochlea.,24237,True,19112,True,Formula-based division
+patella,7,,Vertical ridge,The raised divider between the two facets tracks in the trochlear groove.,3718,True,2962,True,Formula-based division
+tibia,0,,Medial tibial condyle,The broad inner part of the proximal tibia supports the medial side of the knee. Its upper surface meets the medial femoral condyle.,9138,True,7203,True,Box-like boundary
+tibia,1,,Lateral tibial condyle,This outer expansion supports the lateral knee. The fibular head meets a small facet on its posterolateral side.,7946,True,6250,True,Box-like boundary
+tibia,2,,Medial tibial plateau,The upper articular surface of the medial condyle supports the medial meniscus and bears load from the femur.,4279,True,3371,True,Box-like boundary
+tibia,3,,Lateral tibial plateau,The lateral meniscus rests on this upper surface of the lateral condyle.,8343,True,6608,True,Box-like boundary
+tibia,4,,Intercondylar eminence,This raised area between the plateaus projects into the space between the femoral condyles. The cruciate ligaments attach in the areas in front of and behind it.,6208,True,4845,True,Box-like boundary
+tibia,5,,Tibial tuberosity,"The patellar ligament attaches to this rough prominence below the knee, transmitting the pull of the quadriceps to extend the knee.",5778,True,4563,True,
+tibia,6,,Fibular articular facet of tibia,This small facet on the back and outer side of the lateral condyle meets the fibular head at the proximal tibiofibular joint.,823,True,642,True,Box-like boundary
+tibia,7,,Anterior border of tibia,The sharp crest along the front of the shin is easy to feel beneath the skin.,1562,True,1247,True,
+tibia,8,,Interosseous border of tibia,This lateral ridge anchors the interosseous membrane that connects the tibia and fibula.,7961,True,6373,True,
+tibia,9,,Tibial shaft,"The shaft, or diaphysis, is the long load-bearing part of the shinbone. Its medial surface lies just under the skin.",11843,True,9374,True,
+tibia,10,,Soleal line,This oblique ridge runs down and inward across the posterior tibia. Part of the soleus muscle originates here.,3758,True,2974,True,
+tibia,11,,Fibular notch of tibia,The fibular notch receives the lower fibula. Strong ligaments hold the two bones together at the distal tibiofibular syndesmosis.,5133,True,4058,True,
+tibia,12,,Medial malleolus,The downward projection on the inner ankle forms the medial wall of the ankle mortise and anchors the deltoid ligament.,3016,True,2391,True,
+tibia,13,,Inferior articular surface of tibia,"Also called the tibial plafond, this surface forms the roof of the ankle joint and bears on the dome of the talus.",10092,True,7943,True,Box-like boundary
+fibula,0,,Head of fibula,The expanded upper end of the fibula lies just below the outer knee. The biceps femoris tendon attaches here.,4907,True,3898,True,
+fibula,1,,Apex of fibular head,"Also called the styloid process, this projection rises from the posterolateral part of the fibular head.",558,True,445,True,
+fibula,2,,Tibial articular facet of fibula,"This upper, medial facet on the fibular head meets the tibia at the proximal tibiofibular joint.",1763,True,1377,True,Approximate facet margin
+fibula,3,,Neck of fibula,"The common fibular nerve winds around this narrow region below the head, where it lies close to the skin.",3758,True,2935,True,
+fibula,4,,Fibular shaft,"This slender central segment provides attachment for muscles of the leg, including the fibularis muscles.",5519,True,4340,True,
+fibula,5,,Interosseous border of fibula,This ridge faces the tibia and anchors the fibular side of the interosseous membrane.,4810,True,3891,True,
+fibula,6,,Lateral malleolus,This outer ankle prominence extends farther down than the medial malleolus. It forms the lateral wall of the ankle mortise.,5745,True,4541,True,
+fibula,7,,Talar facet of lateral malleolus,The smooth inner face of the lateral malleolus meets the lateral surface of the talus.,4027,True,3215,True,Approximate facet margin
+leg,0,,Medial tibial condyle,The broad inner part of the proximal tibia supports the medial side of the knee. Its upper surface meets the medial femoral condyle.,9138,True,7203,True,Box-like boundary
+leg,1,,Lateral tibial condyle,This outer expansion supports the lateral knee. The fibular head meets a small facet on its posterolateral side.,7946,True,6250,True,Box-like boundary
+leg,2,,Medial tibial plateau,The upper articular surface of the medial condyle supports the medial meniscus and bears load from the femur.,4279,True,3371,True,Box-like boundary
+leg,3,,Lateral tibial plateau,The lateral meniscus rests on this upper surface of the lateral condyle.,8343,True,6608,True,Box-like boundary
+leg,4,,Intercondylar eminence,This raised area between the plateaus projects into the space between the femoral condyles. The cruciate ligaments attach in the areas in front of and behind it.,6208,True,4845,True,Box-like boundary
+leg,5,,Tibial tuberosity,"The patellar ligament attaches to this rough prominence below the knee, transmitting the pull of the quadriceps to extend the knee.",5778,True,4563,True,
+leg,6,,Fibular articular facet of tibia,This small facet on the back and outer side of the lateral condyle meets the fibular head at the proximal tibiofibular joint.,823,True,642,True,Box-like boundary
+leg,7,,Anterior border of tibia,The sharp crest along the front of the shin is easy to feel beneath the skin.,1562,True,1247,True,
+leg,8,,Interosseous border of tibia,This lateral ridge anchors the interosseous membrane that connects the tibia and fibula.,7961,True,6373,True,
+leg,9,,Tibial shaft,"The shaft, or diaphysis, is the long load-bearing part of the shinbone. Its medial surface lies just under the skin.",11843,True,9374,True,
+leg,10,,Soleal line,This oblique ridge runs down and inward across the posterior tibia. Part of the soleus muscle originates here.,3758,True,2974,True,
+leg,11,,Fibular notch of tibia,The fibular notch receives the lower fibula. Strong ligaments hold the two bones together at the distal tibiofibular syndesmosis.,5133,True,4058,True,
+leg,12,,Medial malleolus,The downward projection on the inner ankle forms the medial wall of the ankle mortise and anchors the deltoid ligament.,3016,True,2391,True,
+leg,13,,Inferior articular surface of tibia,"Also called the tibial plafond, this surface forms the roof of the ankle joint and bears on the dome of the talus.",10092,True,7943,True,Box-like boundary
+leg,14,,Head of fibula,The expanded upper end of the fibula lies just below the outer knee. The biceps femoris tendon attaches here.,4266,True,3407,True,
+leg,15,,Apex of fibular head,"Also called the styloid process, this projection rises from the posterolateral part of the fibular head.",558,True,445,True,
+leg,16,,Tibial articular facet of fibula,"This upper, medial facet on the fibular head meets the tibia at the proximal tibiofibular joint.",1763,True,1377,True,Approximate facet margin
+leg,17,,Neck of fibula,"The common fibular nerve winds around this narrow region below the head, where it lies close to the skin.",3758,True,2935,True,
+leg,18,,Fibular shaft,"This slender central segment provides attachment for muscles of the leg, including the fibularis muscles.",5519,True,4340,True,
+leg,19,,Interosseous border of fibula,This ridge faces the tibia and anchors the fibular side of the interosseous membrane.,4810,True,3891,True,
+leg,20,,Lateral malleolus,This outer ankle prominence extends farther down than the medial malleolus. It forms the lateral wall of the ankle mortise.,5137,True,4053,True,
+leg,21,,Talar facet of lateral malleolus,The smooth inner face of the lateral malleolus meets the lateral surface of the talus.,4027,True,3215,True,Approximate facet margin
+tarsals,0,,Talus,This bone sits between the ankle mortise and the heel. Its dome transfers load from the tibia.,3316,True,2612,True,
+tarsals,1,,Calcaneus,The heel bone anchors the Achilles tendon. It meets the talus above and the cuboid in front.,4462,True,3518,True,
+tarsals,2,,Navicular,This boat-shaped bone lies between the talar head and three wedges. Its tuberosity receives the tibialis posterior tendon.,1104,True,877,True,
+tarsals,3,,Cuboid,This outer midfoot bone meets the fourth and fifth metatarsals. The fibularis longus tendon runs under it.,793,True,627,True,
+tarsals,4,,Medial cuneiform,The largest of three wedges supports the first ray. Tibialis anterior inserts here and at the base of the first metatarsal.,816,True,642,True,
+tarsals,5,,Intermediate cuneiform,The smallest wedge sits behind the second metatarsal. Its recessed position helps stabilize the midfoot.,436,True,339,True,
+tarsals,6,,Lateral cuneiform,The third wedge aligns with the third metatarsal. It sits next to the cuboid.,536,True,424,True,
+foot,0,,Metatarsal I,The stout bone behind the hallux carries load during push-off. Two sesamoids normally lie under its head.,1782,True,1392,True,
+foot,1,,Metatarsal II,The base sits in a recess between the cuneiforms. It helps stabilize the Lisfranc joint complex.,1119,True,889,True,
+foot,2,,Metatarsal III,The central ray meets the lateral cuneiform at its base. Its head supports the ball of the foot.,1053,True,830,True,
+foot,3,,Metatarsal IV,This ray lies between the central and outer rays. Its base meets the cuboid.,969,True,766,True,
+foot,4,,Metatarsal V,The outermost ray has a prominent tuberosity at its base. Fibularis brevis attaches there.,1387,True,1096,True,
+foot,5,,Great toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the innermost ray.,910,True,728,True,
+foot,6,,Second toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray next to the hallux.,461,True,367,True,
+foot,7,,Third toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the central ray.,358,True,284,True,
+foot,8,,Fourth toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the ray beside the smallest digit.,359,True,282,True,
+foot,9,,Little toe proximal phalanx,The first segment beyond the ball of the foot meets the metatarsal head. Follow the outermost ray.,376,True,296,True,
+foot,10,,Second toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the ray next to the hallux.,209,True,161,True,
+foot,11,,Third toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the central ray.,196,True,156,True,
+foot,12,,Fourth toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the ray beside the smallest digit.,165,True,133,True,
+foot,13,,Little toe middle phalanx,This short segment sits between two interphalangeal joints. Follow the outermost ray.,81,True,63,True,
+foot,14,,Great toe distal phalanx,This terminal segment supports the nail and tip. Follow the innermost ray.,552,True,438,True,
+foot,15,,Second toe distal phalanx,This terminal segment supports the nail and tip. Follow the ray next to the hallux.,150,True,115,True,
+foot,16,,Third toe distal phalanx,This terminal segment supports the nail and tip. Follow the central ray.,115,True,90,True,
+foot,17,,Fourth toe distal phalanx,This terminal segment supports the nail and tip. Follow the ray beside the smallest digit.,117,True,94,True,
+foot,18,,Little toe distal phalanx,This terminal segment supports the nail and tip. Follow the outermost ray.,93,True,74,True,
+foot,19,,Great toe MTP joint,"This joint is at the ball of the foot, where a long bone meets the first toe segment. Extension here helps tension the plantar fascia during push-off.",384,True,308,True,Adjacent joint ends
+foot,20,,Second toe MTP joint,"This joint is at the ball of the foot, where a long bone meets the first toe segment.",282,True,225,True,Adjacent joint ends
+foot,21,,Third toe MTP joint,"This joint is at the ball of the foot, where a long bone meets the first toe segment.",244,True,191,True,Adjacent joint ends
+foot,22,,Fourth toe MTP joint,"This joint is at the ball of the foot, where a long bone meets the first toe segment.",292,True,231,True,Adjacent joint ends
+foot,23,,Little toe MTP joint,"This joint is at the ball of the foot, where a long bone meets the first toe segment.",389,True,308,True,Adjacent joint ends
+foot,24,,Great toe IP joint,The hallux has only one hinge between its two phalanges.,216,True,171,True,Adjacent joint ends
+foot,25,,Second toe PIP joint,This hinge joins the first and middle segments of a lesser digit.,110,True,85,True,Adjacent joint ends
+foot,26,,Third toe PIP joint,This hinge joins the first and middle segments of a lesser digit.,96,True,75,True,Adjacent joint ends
+foot,27,,Fourth toe PIP joint,This hinge joins the first and middle segments of a lesser digit.,60,True,48,True,Adjacent joint ends
+foot,28,,Little toe PIP joint,This hinge joins the first and middle segments of a lesser digit.,60,True,47,True,Adjacent joint ends
+foot,29,,Second toe DIP joint,This hinge joins the middle and terminal segments of a lesser digit.,62,True,49,True,Adjacent joint ends
+foot,30,,Third toe DIP joint,This hinge joins the middle and terminal segments of a lesser digit.,47,True,43,True,Adjacent joint ends
+foot,31,,Fourth toe DIP joint,This hinge joins the middle and terminal segments of a lesser digit.,56,True,43,True,Adjacent joint ends
+foot,32,,Little toe DIP joint,This hinge joins the middle and terminal segments of a lesser digit.,25,True,21,True,Adjacent joint ends
+foot,33,,Metatarsal II · base,The proximal end faces the heel. It meets the intermediate cuneiform.,322,True,261,True,Representative second ray only
+foot,34,,Metatarsal II · shaft,The elongated central portion connects the two expanded ends.,549,True,430,True,Representative second ray only
+foot,35,,Metatarsal II · head,The rounded distal end faces the tip of the toe. It meets the proximal phalanx.,248,True,198,True,Representative second ray only
+foot,36,,Second toe proximal phalanx · base,The proximal end faces the heel. It meets the second metatarsal head.,127,True,102,True,Representative second ray only
+foot,37,,Second toe proximal phalanx · shaft,The elongated central portion connects the two expanded ends.,227,True,180,True,Representative second ray only
+foot,38,,Second toe proximal phalanx · head,The rounded distal end faces the tip of the toe. It meets the middle phalanx.,107,True,85,True,Representative second ray only
+skull,0,Skull bones,Frontal bone,This forms the forehead and roofs of the eye sockets.,18809,True,14852,True,
+skull,1,Skull bones,Parietal bone,These paired plates form much of the roof and sides of the cranium.,31558,True,24957,True,
+skull,2,Skull bones,Temporal bone,The ear canal and socket for the jaw are in this lateral bone.,7414,True,5854,True,
+skull,3,Skull bones,Occipital bone,This forms the back of the skull and surrounds the opening to the spinal canal.,16841,True,13309,True,
+skull,4,Skull bones,Zygomatic bone,The cheek prominence contributes to the outer orbital rim.,3480,True,2762,True,
+skull,5,Skull bones,Maxilla,The upper jaw contributes to the orbital floor and front of the hard palate.,5162,True,4072,True,
+skull,6,Skull bones,Nasal bone,These small paired plates form the bridge of the nose.,651,True,509,True,
+skull,7,Skull bones,Lacrimal bone,This thin plate lies on the inner wall of each orbit near the tear drainage pathway.,88,True,69,True,
+skull,8,Skull bones,Mandible,The mobile lower jaw meets the skull at two joints.,4906,True,3887,True,
+skull,9,Deep bones,Ethmoid bone,This central bone contributes to the nasal roof and both medial orbital walls.,6519,True,5150,True,
+skull,10,Deep bones,Sphenoid bone,This winged bone spans the floor of the middle cranial fossa.,30632,True,24194,True,
+skull,11,Nasal cavity,Vomer,This thin midline plate forms the lower posterior part of the nasal septum.,2897,True,2273,True,
+skull,12,Nasal cavity,Palatine bone,The horizontal plates form the back of the hard palate.,20814,True,16445,True,
+skull,13,Nasal cavity,Inferior nasal concha,This curved shelf projects from the lateral nasal wall and increases surface area.,5377,True,4237,True,
+skull,14,Sutures,Coronal suture,This junction crosses the vault between the forehead and the paired roof bones.,2356,True,1860,True,Approximate suture band
+skull,15,Sutures,Sagittal suture,This midline junction separates the two parietal bones.,3147,True,2485,True,Approximate suture band
+skull,16,Sutures,Lambdoid suture,This posterior junction separates the occipital and parietal bones.,3462,True,2726,True,Approximate suture band
+skull,17,Sutures,Squamous suture,This arched junction separates the temporal and parietal bones.,2132,True,1687,True,Approximate suture band
+skull,18,Face and side,Glabella,The smooth midline area sits between the eyebrows.,343,True,272,True,
+skull,19,Face and side,Supraorbital margin,The upper orbital rim shields the eye from above.,607,True,476,True,
+skull,20,Face and side,Zygomatic arch,The bridge above the jaw gives origin to the masseter.,804,True,637,True,
+skull,21,Face and side,External acoustic meatus,The bony ear canal lies behind the jaw joint.,256,True,196,True,
+skull,22,Face and side,Mastoid process,The prominence behind the ear anchors sternocleidomastoid.,435,True,345,True,
+skull,23,Face and side,Styloid process,This slender spike gives attachment to the stylohyoid ligament.,360,True,276,True,
+skull,24,Cranial base,Foramen magnum,The brainstem continues into the spinal canal through this opening. Select the rim.,992,True,784,True,Rim only
+skull,25,Cranial base,Occipital condyle,These rounded surfaces articulate with the atlas during nodding.,1830,True,1448,True,
+skull,26,Cranial base,External occipital protuberance,The nuchal ligament attaches at this midline bump on the back of the head.,701,True,555,True,
+skull,27,Cranial base,Sella turcica,The pituitary sits in a depression in this saddle-shaped part of the sphenoid.,772,True,607,True,
+skull,28,Cranial base,Crista galli,The falx cerebri attaches to this midline ethmoid projection.,165,True,137,True,
+skull,29,Hard palate,Palatine process of maxilla,These horizontal shelves form the front of the bony roof of the mouth.,1923,True,1512,True,
+skull,30,Hard palate,Horizontal plate of palatine bone,This paired plate completes the back of the bony roof of the mouth.,1053,True,831,True,
+skull,31,Hard palate,Anterior nasal spine,This midline projection sits at the base of the opening for the nose.,111,True,89,True,
+mandible,0,Lower jaw,Body of mandible,This horizontal arch forms the lower jaw and supports the lower teeth.,7908,True,6221,True,
+mandible,1,Lower jaw,Ramus,This upright plate rises behind the molars and provides attachment for chewing muscles.,9308,True,7359,True,
+mandible,2,Lower jaw,Angle of mandible,The ascending plate meets the horizontal jaw here. The masseter attaches on the outside.,2613,True,2058,True,
+mandible,3,Lower jaw,Alveolar part,The sockets along this upper edge hold the lower teeth.,3947,True,3149,True,
+mandible,4,Lower jaw,Mental protuberance,This midline prominence forms the front of the chin.,1881,True,1491,True,
+mandible,5,Lower jaw,Mental foramen,A sensory nerve emerges here to supply the chin and lower lip.,828,True,657,True,Check opening on original scan
+mandible,6,Lower jaw,Coronoid process,The temporalis inserts on this anterior peak.,920,True,732,True,
+mandible,7,Lower jaw,Head of mandible,This rounded articular surface meets the temporal bone at the TMJ.,869,True,685,True,
+mandible,8,Lower jaw,Neck of mandible,This narrowing lies just below the articular head.,622,True,496,True,
+mandible,9,Lower jaw,Mandibular notch,This dip separates the two upward projections of the jaw.,340,True,266,True,
+hyoid,0,Anterior neck,Body of hyoid,The central segment anchors tongue and neck muscles. This bone has no direct joint with another bone.,10474,True,8273,True,
+hyoid,1,Anterior neck,Greater horn,The longer projections extend backward on either side of the throat.,8138,True,6426,True,
+hyoid,2,Anterior neck,Lesser horn,The small upward projections anchor the stylohyoid ligaments.,1463,True,1158,True,
+ossicles,0,Middle ear · schematic,Malleus,The handle of this hammer-shaped bone connects to the eardrum.,7767,True,6146,True,Schematic shape and scale
+ossicles,1,Middle ear · schematic,Incus,The middle bone passes vibrations between its two neighbors.,7846,True,6207,True,Schematic shape and scale
+ossicles,2,Middle ear · schematic,Stapes,The footplate of this stirrup-shaped bone moves at the oval window.,3245,True,2594,True,Schematic shape and scale
+sternum,0,Breastbone,Manubrium,The broad upper segment meets the clavicles and the first costal cartilages.,4317,True,3427,True,
+sternum,1,Breastbone,Body of sternum,This long central segment forms most of the breastbone.,10669,True,8417,True,
+sternum,2,Breastbone,Xiphoid process,The small lower tip gives attachment to the diaphragm and abdominal muscles.,623,True,480,True,
+sternum,3,Breastbone,Jugular notch,Feel this central dip between the inner ends of the collarbones.,392,True,307,True,
+sternum,4,Breastbone,Clavicular notch,A collarbone meets the upper outer edge here.,430,True,335,True,
+sternum,5,Breastbone,Sternal angle,This junction helps locate the second costal cartilage when counting ribs.,789,True,618,True,
+sternum,6,Breastbone,Xiphisternal joint,The lowest segment joins the main breastbone here.,493,True,401,True,
+sternum,7,Breastbone,Costal notch,These indentations along the sides receive rib cartilage. One pair is marked.,433,True,344,True,Representative pair
+ribs,0,Rib pairs,Rib 1,The shortest and broadest upper rib lies beneath the clavicle. Each side connects directly to the sternum through its own cartilage.,1412,True,1122,True,
+ribs,1,Rib pairs,Rib 2,Its cartilage meets the breastbone at the sternal angle. Each side connects directly to the sternum through its own cartilage.,2009,True,1599,True,
+ribs,2,Rib pairs,Rib 3,Count one pair below the sternal angle level. Each side connects directly to the sternum through its own cartilage.,2108,True,1657,True,
+ribs,3,Rib pairs,Rib 4,Count two pairs below the sternal angle level. Each side connects directly to the sternum through its own cartilage.,2499,True,1972,True,
+ribs,4,Rib pairs,Rib 5,This pair lies just above the sixth. Each side connects directly to the sternum through its own cartilage.,2392,True,1883,True,
+ribs,5,Rib pairs,Rib 6,This is the penultimate true pair. Each side connects directly to the sternum through its own cartilage.,2574,True,2045,True,
+ribs,6,Rib pairs,Rib 7,The last true pair has its own cartilage connection to the sternum.,2591,True,2058,True,
+ribs,7,Rib pairs,Rib 8,This is the first false pair. Its cartilage usually connects indirectly through the cartilage above.,2207,True,1742,True,
+ribs,8,Rib pairs,Rib 9,This pair sits between the eighth and tenth. Its cartilage usually connects indirectly through the cartilage above.,2287,True,1800,True,
+ribs,9,Rib pairs,Rib 10,This is the last pair before the floating ribs. Its cartilage usually connects indirectly through the cartilage above.,2521,True,2011,True,
+ribs,10,Rib pairs,Rib 11,This is the upper floating pair. Its front end has no sternal attachment.,2083,True,1661,True,
+ribs,11,Rib pairs,Rib 12,This is the lowest floating pair. Its front end has no sternal attachment.,1332,True,1045,True,
+ribs,12,Right rib 6,Shaft of rib,The curved main segment forms the lateral chest wall.,6392,True,5057,True,Right sixth rib example
+ribs,13,Right rib 6,Head of rib,The rounded vertebral end articulates with vertebral bodies.,245,True,195,True,Right sixth rib example
+ribs,14,Right rib 6,Neck of rib,The narrowed region connects the head to the tubercle.,285,True,228,True,Right sixth rib example
+ribs,15,Right rib 6,Tubercle of rib,This bump meets the transverse process of the corresponding vertebra.,318,True,252,True,Right sixth rib example
+ribs,16,Right rib 6,Angle of rib,The strongest bend is lateral to the tubercle.,761,True,610,True,Right sixth rib example
+ribs,17,Right rib 6,Sternal end,The anterior tip joins costal cartilage in this typical rib.,933,True,737,True,Right sixth rib example
+ribs,18,Right rib 6,Costal groove,"A vein, artery and nerve travel along this inner channel near the lower edge.",581,True,452,True,Right sixth rib example
+cervical,0,Levels,C1,The highest bone of this region sits at its upper junction. The atlas supports the skull and allows nodding.,6144,True,4856,True,
+cervical,1,Levels,C2,Look between C1 and C3. The dens of the axis provides the pivot for rotation of the atlas.,5975,True,4726,True,
+cervical,2,Levels,C3,Look between C2 and C4. The neck balances mobility with support for the head.,5112,True,4036,True,
+cervical,3,Levels,C4,Look between C3 and C5. The neck balances mobility with support for the head.,5189,True,4104,True,
+cervical,4,Levels,C5,Look between C4 and C6. The neck balances mobility with support for the head.,5911,True,4657,True,
+cervical,5,Levels,C6,Look between C5 and C7. The neck balances mobility with support for the head.,5991,True,4737,True,
+cervical,6,Levels,C7,This is the lowest bone of the region. The vertebra prominens often has a long palpable spinous process.,5596,True,4430,True,
+cervical,7,C1,Anterior arch,The short front arc of C1 bears a facet for the dens on its inner face.,1292,True,1026,True,
+cervical,8,C1,Posterior arch,This longer arc passes behind the spinal cord and supports the groove for the vertebral artery.,2700,True,2124,True,
+cervical,9,C1,Superior articular facet,This concavity receives an occipital condyle and helps the head nod.,2793,True,2205,True,Read with vertebral level
+cervical,10,C1,Transverse foramen,The vertebral artery normally emerges through this lateral opening before curving behind the lateral mass.,606,True,491,True,Read with vertebral level
+cervical,11,C1,Transverse process,This lateral projection provides leverage for muscles that turn the head.,821,True,646,True,Read with vertebral level
+cervical,12,C1,Posterior tubercle,This midline bump takes the place of a typical spinous process on C1.,131,True,109,True,
+cervical,13,C2,Dens,This tooth-like pivot projects upward into the ring of C1.,4347,True,3426,True,
+cervical,14,C2,Superior articular facet,The lateral mass of C1 rotates on this surface.,4141,True,3273,True,Read with vertebral level
+cervical,15,C2,Spinous process,This posterior projection gives attachment to deep neck muscles including rectus capitis posterior major.,1768,True,1396,True,Read with vertebral level
+cervical,16,C2,Vertebral body,The weight-bearing block below the dens meets the disc above C3.,2984,True,2349,True,Read with vertebral level
+cervical,17,C5,Vertebral body,The anterior block bears compressive load and meets the intervertebral discs.,3575,True,2822,True,Read with vertebral level
+cervical,18,C5,Spinous process,This posterior midline projection provides a lever for muscles and ligaments. It is often bifid in the mid-cervical region.,1271,True,1009,True,Read with vertebral level
+cervical,19,C5,Transverse process,This lateral projection provides leverage for muscles acting on the spine.,1512,True,1193,True,Read with vertebral level
+cervical,20,C5,Lamina,This plate forms the posterior arch between the spinous and articular processes.,140,True,107,True,
+cervical,21,C5,Pedicle,This short bridge connects the body to the posterior arch. Its notches help form the openings for spinal nerves.,137,True,109,True,
+cervical,22,C5,Vertebral foramen,The marked inner rim borders the central opening. Stacked openings form the vertebral canal.,272,True,209,True,
+cervical,23,C5,Transverse foramen,The vertebral artery usually passes through this lateral opening at C5.,571,True,451,True,Read with vertebral level
+cervical,24,C5,Superior articular facet,This smooth surface meets the inferior facet of the vertebra above.,844,True,667,True,Read with vertebral level
+thoracic,0,Levels,T1,The highest bone of this region sits at its upper junction. The first rib meets a complete facet on this body.,912,True,715,True,
+thoracic,1,Levels,T2,Look between T1 and T3. Rib 2 articulates with this vertebra.,859,True,679,True,
+thoracic,2,Levels,T3,Look between T2 and T4. Rib 3 articulates with this vertebra.,845,True,680,True,
+thoracic,3,Levels,T4,Look between T3 and T5. Rib 4 articulates with this vertebra.,919,True,726,True,
+thoracic,4,Levels,T5,Look between T4 and T6. Rib 5 articulates with this vertebra.,1010,True,798,True,
+thoracic,5,Levels,T6,Look between T5 and T7. Rib 6 articulates with this vertebra.,1037,True,821,True,
+thoracic,6,Levels,T7,Look between T6 and T8. Rib 7 articulates with this vertebra.,1080,True,859,True,
+thoracic,7,Levels,T8,Look between T7 and T9. Rib 8 articulates with this vertebra.,1032,True,821,True,
+thoracic,8,Levels,T9,Look between T8 and T10. Rib 9 articulates with this vertebra.,1067,True,837,True,
+thoracic,9,Levels,T10,Look between T9 and T11. Rib 10 articulates with this vertebra.,1158,True,913,True,
+thoracic,10,Levels,T11,Look between T10 and T12. Rib 11 articulates with this vertebra.,986,True,775,True,
+thoracic,11,Levels,T12,This is the lowest bone of the region. This transitional vertebra meets the last rib and articulates with L1.,1320,True,1053,True,
+thoracic,12,T7,Vertebral body,The anterior block bears compressive load and meets the intervertebral discs.,8921,True,7053,True,
+thoracic,13,T7,Spinous process,This posterior midline projection provides a lever for muscles and ligaments. In the mid-back it slopes sharply downward.,1013,True,806,True,
+thoracic,14,T7,Transverse process,This lateral projection provides leverage for muscles acting on the spine.,2142,True,1692,True,
+thoracic,15,T7,Lamina,This plate forms the posterior arch between the spinous and articular processes.,456,True,360,True,
+thoracic,16,T7,Pedicle,This short bridge connects the body to the posterior arch. Its notches help form the openings for spinal nerves.,295,True,233,True,
+thoracic,17,T7,Vertebral foramen,The marked inner rim borders the central opening. Stacked openings form the vertebral canal.,1351,True,1076,True,
+thoracic,18,T7,Transverse costal facet,This small surface on the transverse process meets the tubercle of the same-numbered rib.,369,True,295,True,
+thoracic,19,T7,Superior costal demifacet,This upper side of the body meets part of the head of the same-numbered rib.,424,True,333,True,
+lumbar,0,Levels,L1,The highest bone of this region sits at its upper junction. The large body helps carry compressive loads in the low back.,4563,True,3609,True,
+lumbar,1,Levels,L2,Look between L1 and L3. The large body helps carry compressive loads in the low back.,5006,True,3947,True,
+lumbar,2,Levels,L3,Look between L2 and L4. The large body helps carry compressive loads in the low back.,5063,True,3998,True,
+lumbar,3,Levels,L4,Look between L3 and L5. The large body helps carry compressive loads in the low back.,5875,True,4631,True,
+lumbar,4,Levels,L5,This is the lowest bone of the region. Its body transfers load to the sacrum at the lumbosacral junction.,7982,True,6313,True,
+lumbar,5,L3,Vertebral body,The anterior block bears compressive load and meets the intervertebral discs.,7980,True,6295,True,
+lumbar,6,L3,Spinous process,This posterior midline projection provides a lever for muscles and ligaments. In the low back it is broad and blunt.,760,True,601,True,
+lumbar,7,L3,Transverse process,This lateral projection provides leverage for muscles acting on the spine.,1672,True,1330,True,
+lumbar,8,L3,Lamina,This plate forms the posterior arch between the spinous and articular processes.,352,True,283,True,
+lumbar,9,L3,Pedicle,This short bridge connects the body to the posterior arch. Its notches help form the openings for spinal nerves.,529,True,416,True,
+lumbar,10,L3,Vertebral foramen,The marked inner rim borders the central opening. Stacked openings form the vertebral canal.,949,True,747,True,
+lumbar,11,L3,Superior articular process,This upward projection bears a medially facing surface for the vertebra above.,573,True,459,True,
+sacrum,0,Sacrum,Sacral promontory,The projecting front edge of S1 forms the posterior limit of the pelvic inlet.,899,True,716,True,
+sacrum,1,Sacrum,Ala of sacrum,This wing beside S1 forms part of the posterior pelvic brim.,5204,True,4119,True,
+sacrum,2,Sacrum,Base of sacrum,The broad superior end supports L5 through the lumbosacral disc.,3732,True,2945,True,
+sacrum,3,Sacrum,Superior articular process,This projection meets the inferior articular process of L5.,726,True,570,True,
+sacrum,4,Sacrum,Anterior sacral foramina,Four pairs of pelvic openings transmit anterior rami of sacral nerves. One rim is marked here.,679,True,538,True,Representative rim
+sacrum,5,Sacrum,Transverse ridges,These horizontal lines mark fusion between the original vertebral bodies.,473,True,371,True,
+sacrum,6,Sacrum,Auricular surface,This ear-shaped lateral area meets the ilium at the sacroiliac joint.,4067,True,3213,True,
+sacrum,7,Sacrum,Median sacral crest,The posterior midline ridge forms from fused spinous processes.,3751,True,2946,True,
+sacrum,8,Sacrum,Posterior sacral foramina,These dorsal openings transmit posterior rami of sacral nerves. One rim is marked here.,767,True,602,True,Representative rim
+sacrum,9,Sacrum,Sacral cornu,This small paired projection flanks the lower end of the canal near the coccyx.,568,True,453,True,Approximate lower sacral anatomy
+sacrum,10,Sacrum,Sacral hiatus,The inferior opening of the canal lies between the sacral cornua. The model shows its approximate position.,595,True,468,True,Approximate lower sacral anatomy
+sacrum,11,Sacrum,Apex of sacrum,The narrow lower end meets the coccyx. This model approximates the joint boundary.,872,True,681,True,Approximate lower sacral anatomy
+coccyx,0,Coccyx,Base of coccyx,The broad upper end meets the sacrum. This joint boundary is reconstructed.,4928,True,3907,True,Reconstructed joint region
+coccyx,1,Coccyx,Transverse process,This lateral projection on the first segment helps anchor the lateral sacrococcygeal ligament.,6933,True,5478,True,
+coccyx,2,Coccyx,Body of first coccygeal vertebra,The largest segment lies between the two lateral projections.,6103,True,4823,True,
+coccyx,3,Coccyx,Apex of coccyx,The terminal tip points toward the pelvic floor and anchors the anococcygeal ligament.,2373,True,1880,True,
+coccyx,4,Coccyx,Coccygeal cornu,This paired upward projection approaches the sacral cornu. Its upper limit is approximate in this model.,1213,True,962,True,Reconstructed joint region
