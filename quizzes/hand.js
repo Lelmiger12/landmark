@@ -82,7 +82,7 @@ function handStatus() {
     ][layer];
     $("hint").textContent = [
       "Select the whole bone. Rotate or zoom for a closer look.",
-      "Select where the two bones meet. Either side of the joint counts.",
+      "Select either bone end at the joint. Zoom to separate nearby dots.",
       foot ? "Choose the base, shaft or head along the second ray." : "Choose the base, shaft or head on the index finger or its metacarpal.",
     ][layer];
   } else if (state === "study") {
@@ -90,7 +90,7 @@ function handStatus() {
     selected = config.initial;
     $("hint").textContent = [
       "Tap a bone or choose a practice set. Blue-gray bones are guides.",
-      foot ? "Choose where two bones meet. Practice MTP, PIP, DIP and great toe IP joints." : "Choose where two bones meet. MCP, PIP, DIP and thumb IP joints are included.",
+      foot ? "The highlighted bone ends approximate each joint. Select a joint for a close-up." : "The highlighted bone ends approximate each joint. Select a joint for a close-up.",
       foot ? "Explore the second metatarsal and the proximal phalanx of the second toe." : "Explore the base, shaft and head of metacarpal II and the index proximal phalanx.",
     ][layer];
   }
@@ -118,6 +118,7 @@ function show(i) {
   selected = last = i;
   preview(-1);
   draw();
+  if (layer === 1) closeup(i, config.name === "foot" ? 2.8 : 2);
   list();
 }
 // Keep dots inside the visible silhouette, even on overlapping bones.

@@ -99,6 +99,7 @@ function show(i) {
   selected = last = i;
   preview(-1);
   draw();
+  if (config.name === "mandible" && i === 5) closeup(i, 2);
   list();
 }
 // Keep dots inside the visible silhouette, even on overlapping bones.

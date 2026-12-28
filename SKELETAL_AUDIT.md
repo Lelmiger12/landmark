@@ -2,7 +2,20 @@
 
 Reviewed against main at `b1d9696`. [Open the 662-row inventory](skeletal-targets.csv) for labels, explanations, frame groups, marker tests and selected review notes. Each row represents a playable entry. Repeated anatomy across cards counts again. The mixed shoulder card reuses the 13 shoulder bone entries and is excluded from the 29 skeletal cards.
 
-## First correction to make
+## Follow-up results after corrections
+
+All 662 entries now have visible markers that return the intended target in Study at both 375 × 320 and 395 × 360. The 33 simulated quizzes completed 733 questions in each mode. Run `node check-landmarks.cjs` from the repository root to repeat the two-size marker check. The CSV and tables below preserve the original findings for comparison.
+
+- Full Skeleton now shows each temporal and lacrimal bone from its own side. At 375 × 320 the left temporal highlight grew from two pixels to 5,542. Study and Locate magnify the lacrimals, mental foramen, shoulder landmarks and finger and toe joints. The little toe DIP increased from 25 to 198 pixels at 395 × 360.
+- The right patella uses sampled cross sections along its posterior ridge. The lower leg uses surface direction and curved boundaries for the plateaus, eminence, plafond and facets. The separate and combined quizzes use identical rules.
+- Upper and lower limb changes refine the humeral joint surfaces and grooves, femoral ridges and posterior neck, scapular oblique ridge and clavicular markings. The elbow explanation no longer suggests a variant from an apparent hole.
+- The cervical note heading now includes the specimen level. Notes clarify reconstructed boundaries and ossicle scale. The source mandible mesh (FMA52748) has a depression near each marker without a clearly resolved canal. The explanation now says so.
+
+### Limits of this follow-up
+
+Surface boundaries are estimates on the existing meshes. Joint highlights represent neighboring bone ends. Approximate openings, reconstructed sacrococcygeal surfaces, schematic ossicles and omitted costal cartilage remain limitations. No new mesh details were fabricated. The tests verify selection and visibility, not anatomical certification.
+
+## Original camera finding before correction
 
 In Full Skeleton, choosing **Left temporal bone** in Study or using Locate aims at the **right** side of the skull. The model assigns the bone to the correct half of the skull. Its preset camera obscures it. In `quizzes/skeleton.json` change only `side[2]` from 2 (Right) to 3 (Left). Keep `side[1]` at 2 for the right temporal bone. This audit leaves quiz data unchanged.
 

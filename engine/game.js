@@ -357,8 +357,20 @@ function size() {
   config.onZoom?.();
   draw();
 }
+// Use the projected marker after the profile has drawn its preset view.
+function closeup(i, factor) {
+  const a = pins[i];
+  if (a < 0 || V[a] < 0) return;
+  config.closeup = state === "quiz";
+  zoom = factor;
+  dx = (W / 2 - V[a]) * factor;
+  dy = (H / 2 - V[a + 1]) * factor;
+  draw();
+}
 function explain(i) {
-  $("term").textContent = i < 0 ? "Landmark notes" : labels[i];
+  const level = i >= 0 && config.name === "cervical" && section(i) > 0
+    ? config.groupNames[section(i)] + " · " : "";
+  $("term").textContent = i < 0 ? "Landmark notes" : level + labels[i];
   $("note").textContent =
     i < 0
       ? "Hover over a region to preview its function. Move away to return to your last correct answer."
@@ -471,6 +483,10 @@ function status() {
         : "Practice missed (" +
           finished.filter((i) => scores[i] > 1).length +
           ")　→";
+  if (config.closeup) {
+    config.closeup = false;
+    if (state === "quiz") view();
+  }
   if (typeof handStatus === "function") handStatus();
   hardStatus();
   list();

@@ -80,6 +80,7 @@ function show(i) {
   selected=last=i;
   preview(-1);
   draw();
+  if (i === 8 || i === 9) closeup(i, 2.3);
   list();
 }
 function updateAngle() {

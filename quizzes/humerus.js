@@ -1,7 +1,8 @@
 function zone(x, y, z) {
   if (z < -5 && ((x+25)/5)**2 + ((y-427)/14)**2 < 1) return 23;
-  if (y>49 && y<106 && z>6 && Math.abs(x-1-(y-49)*.19)<3.4) return 24;
-  if (y>47 && y<90 && z>5 && Math.abs(x+13-(y-47)*.25)<3) return 25;
+  // Follow the two lips of the bicipital groove as they converge distally.
+  if (z > 6 && ((x-5-.17*(y-75)+.0016*(y-75)**2)/3.2)**2 + ((y-75)/30)**4 < 1) return 24;
+  if (z > 5 && ((x+8-.23*(y-67)-.002*(y-67)**2)/2.9)**2 + ((y-67)/23)**4 < 1) return 25;
   if (y < 92) {
     let h = -0.68 * x - 0.62 * (y - 32) - 0.4 * (z + 6);
     if (h > 9) return 0;
@@ -10,14 +11,17 @@ function zone(x, y, z) {
       return 5;
     if (y < 58 && y > 24 && z > 10 && x < -12) return 4;
     if (y < 56 && x > -8 && z > -27) return 3;
-    if (y >= 60 && y < 84) return 2;
+    if (Math.abs(y - 72 + .17*x + .08*z) < 10) return 2;
     return -1;
   }
   if (y > 352) {
     if (x < -26 && y >= 414 && y < 444) return 16;
     if (x > 30 && y >= 416 && y < 439) return 17;
-    if (y >= 426 && x > 5 && z > 1) return 19;
-    if (y >= 426 && x >= -28 && x <= 6 && (z > 2 || y > 433)) return 18;
+    // Separate the rounded lateral capitulum and medial trochlear spool.
+    const seam = 5 + .011*(y-441)**2;
+    if (x > seam && z > 1 && ((x-17)/13.5)**2 + ((y-440)/15)**2 < 1) return 19;
+    if (x <= seam && (z > 2 || y > 434) &&
+        ((x+10)/17)**4 + ((y-441+.18*x)/15)**2 < 1) return 18;
     if (
       z < -0.25 - Math.max(0, 424 - y) * 0.32 &&
       ((x + 4) / 16) ** 2 + ((y - 421) / 13) ** 2 < 1
@@ -36,7 +40,7 @@ function zone(x, y, z) {
   if ((x + 2) ** 2 + (y - 260) ** 2 + (z + 7) ** 2 < 25) return 11;
   if (y > 169 && y < 239 && u > 7 + Math.abs(y - 185) * 0.075 && v > -5)
     return 10;
-  if (v < -2 && Math.abs(y - 199 - 2.8 * u) < 12) return 21;
+  if (v < -2 && ((y-199-2.8*u-.037*u*u)/10)**2 + ((y-199)/47)**4 < 1) return 21;
   if (u < -8 && Math.abs(v) < 4) return 8;
   if (v < -3) return 20;
   if (Math.abs(u - 1) < 2.5 && v > 5) return 9;
